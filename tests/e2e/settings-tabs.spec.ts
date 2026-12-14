@@ -17,6 +17,8 @@ test('settings open in a dedicated backend page and remain usable on laptop and 
   await optionsPage.keyboard.press('ArrowRight');
   await expect(optionsPage.getByLabel('每日一句分類')).toBeVisible();
   await expect(optionsPage.locator('#history-sources')).toBeVisible();
+  const contentPanel = optionsPage.locator('#settings-panel-content');
+  await expect(contentPanel).toHaveCSS('grid-template-columns', /^\S+ \S+$/);
 
   await optionsPage.keyboard.press('ArrowRight');
   await expect(optionsPage.locator('#google-apps-settings-list li')).toHaveCount(41);
@@ -41,6 +43,8 @@ test('settings open in a dedicated backend page and remain usable on laptop and 
     }
   }
 
+  await optionsPage.getByRole('tab', { name: '內容', exact: true }).click();
+  await expect(contentPanel).toHaveCSS('grid-template-columns', /^\S+$/);
   await optionsPage.getByRole('tab', { name: '資料管理', exact: true }).click();
   await expect(optionsPage.locator('#personal-history-file')).toBeVisible();
   await expect(optionsPage.getByRole('link', { name: /前往官網下載範本/ })).toHaveAttribute('href', 'https://today.stack-base.com/#templates');

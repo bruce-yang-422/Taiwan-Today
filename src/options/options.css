@@ -257,7 +257,7 @@ button, input, select { font: inherit; color: inherit; }
 
 /* Display switches */
 #display-options,
-#history-sources { border: 0; margin: 16px 0 0; padding: 0; }
+#history-sources { border: 0; margin: 16px 0 0; padding: 0; min-inline-size: 0; }
 #history-sources { margin-top: 0; }
 #display-options legend,
 #history-sources legend { font-size: 16px; font-weight: 650; padding: 0; }
@@ -266,7 +266,6 @@ button, input, select { font: inherit; color: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  max-width: 440px;
   padding: 10px 0;
   border-bottom: 1px solid var(--line);
   font-size: var(--reading-control);
@@ -305,7 +304,6 @@ button, input, select { font: inherit; color: inherit; }
   padding: 0;
   display: grid;
   gap: 8px;
-  max-width: 440px;
 }
 #google-apps-settings-list {
   list-style: none;
@@ -393,7 +391,6 @@ button, input, select { font: inherit; color: inherit; }
   margin-top: 14px;
 }
 #google-apps-filter { flex: 1 1 220px; max-width: 340px; }
-#quote-category { max-width: 340px; }
 .google-apps-toolbar-actions { display: flex; gap: 8px; flex-shrink: 0; }
 .google-apps-toolbar-actions button,
 .options-secondary-button,
@@ -504,6 +501,13 @@ button:disabled { opacity: .45; cursor: not-allowed; }
   box-shadow: 0 10px 30px #00000024;
   font-size: var(--reading-small);
   z-index: 50;
+}
+
+@media (min-width: 1000px) {
+  #settings-panel-content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
 }
 
 @media (max-width: 860px) {
