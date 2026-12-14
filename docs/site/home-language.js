@@ -50,7 +50,7 @@ language.addEventListener('change', () => {
   else url.searchParams.set('lang', language.value);
   location.assign(url);
 });
-for (const link of document.querySelectorAll('a[href="./privacy.html"]')) {
-  if (locale !== 'zh-Hant') link.href = './privacy.html?lang=' + locale;
+for (const link of document.querySelectorAll('a[href="./privacy.html"], a[href="./copyright.html"]')) {
+  if (locale !== 'zh-Hant') link.href = link.getAttribute('href') + '?lang=' + locale;
 }
 language.hidden = false;

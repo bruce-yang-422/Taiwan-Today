@@ -7,9 +7,24 @@ import { setPersonalHistory } from '../calendar/dailyCalendar';
 import { historyDatasets, type HistoryEntry } from '../calendar/history';
 import { readStorage, writeStorage, extensionStorage } from '../shortcuts/storage';
 
-export function initializePersonalHistory(refresh: () => void) {
+export function initializePersonalHistorySync(refresh: () => void) {
+  let loadRevision = 0;
+  async function load() {
+    const token = ++loadRevision;
+    try {
+      const value = await readStorage('personalHistory');
+      if (token !== loadRevision) return;
+      setPersonalHistory(value === undefined ? undefined : parsePersonalHistory(value));
+      refresh();
+    } catch { /* Keep current history if storage cannot be read. */ }
+  }
+  if (extensionStorage()) chrome.storage.onChanged.addListener((changes, area) => { if (area === 'local' && changes.personalHistory) void load(); });
+  else window.addEventListener('storage', event => { if (event.key === 'personalHistory' || event.key === null) void load(); });
+  void load();
+}
+
+export function initializePersonalHistorySettings() {
   const el = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
-  const dialog = el<HTMLDialogElement>('personal-history-dialog');
   const file = el<HTMLInputElement>('personal-history-file');
   const save = el<HTMLButtonElement>('personal-history-save');
   const exportButton = el<HTMLButtonElement>('personal-history-export');
@@ -37,14 +52,13 @@ export function initializePersonalHistory(refresh: () => void) {
     current = parsed ?? historyDatasets.find(d => d.id === 'personal')!.entries;
     setPersonalHistory(parsed); ready = true;
     el('personal-history-count').textContent = t("目前 {0} 筆個人／家族紀事", [current.length]);
-    controls(); refresh();
+    controls();
   }
   async function load() {
     const token = ++loadRevision;
     try { const value = await readStorage('personalHistory'); if (token === loadRevision) apply(value); }
     catch { if (token === loadRevision) { status.textContent = t("無法讀取已儲存的個人紀事，請重新整理後再試。"); ready = false; controls(); } }
   }
-  el<HTMLButtonElement>('personal-history-open').onclick = () => { el<HTMLDialogElement>('settings-dialog').close(); dialog.showModal(); };
   file.onchange = async () => {
     const token = ++revision; pending = undefined; sheets = []; sheetPicker.replaceChildren(); sheetField.hidden = true; preview.replaceChildren(); controls();
     const selected = file.files?.[0]; if (!selected) { status.textContent = t("請選擇 CSV、XLSX、ODS 或 JSON 檔案。"); return; }
@@ -59,9 +73,9 @@ export function initializePersonalHistory(refresh: () => void) {
         sheetField.hidden = false;
         showPreview(parseHistorySheet(sheets[0]));
       } else {
-      const content = await selected.text(); if (token !== revision) return;
-      const entries = parsePersonalHistoryFile(selected.name, content);
-      showPreview(entries);
+        const content = await selected.text(); if (token !== revision) return;
+        const entries = parsePersonalHistoryFile(selected.name, content);
+        showPreview(entries);
       }
     } catch (error) { if (token !== revision) return; status.textContent = error instanceof SyntaxError ? t("JSON 格式錯誤，請確認檔案內容。") : error instanceof Error ? errorMessage(error.message) : t("讀取失敗。"); }
     controls();

@@ -54,11 +54,13 @@ describe('language selection and message safety', () => {
       expect(parameters(en), source).toEqual(parameters(source));
       expect(parameters(japanese[source as keyof typeof japanese]), source).toEqual(parameters(source));
     }
-    const html = readFileSync('newtab.html', 'utf8');
-    const authored = [...html.matchAll(/>([^<>]+)</g)].map(match => match[1].trim())
-      .concat([...html.matchAll(/(?:aria-label|title|placeholder|alt)="([^"]+)"/g)].map(match => match[1]));
-    for (const source of authored.filter(text => /[\u3400-\u9fff]/u.test(text) && !['繁體中文', '日本語'].includes(text))) {
-      expect(english, source).toHaveProperty(source);
+    for (const file of ['newtab.html', 'options.html']) {
+      const html = readFileSync(file, 'utf8');
+      const authored = [...html.matchAll(/>([^<>]+)</g)].map(match => match[1].trim())
+        .concat([...html.matchAll(/(?:aria-label|title|placeholder|alt)="([^"]+)"/g)].map(match => match[1]));
+      for (const source of authored.filter(text => /[\u3400-\u9fff]/u.test(text) && !['繁體中文', '日本語'].includes(text))) {
+        expect(english, `${file}: ${source}`).toHaveProperty(source);
+      }
     }
     for (const category of websiteCategories) expect(english, category.name).toHaveProperty(category.name);
   });

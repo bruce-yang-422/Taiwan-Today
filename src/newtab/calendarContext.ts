@@ -2,6 +2,18 @@ import { t } from '../i18n';
 import { defaultContext, getCalendarContext, parseContext, setCalendarContext } from '../calendar/context';
 import { extensionStorage, readStorage, writeStorage } from '../shortcuts/storage';
 
+export function initializeCalendarContextSync() {
+  async function load() {
+    try { setCalendarContext(parseContext(await readStorage('calendarContext'))); }
+    catch { setCalendarContext(defaultContext); }
+    document.documentElement.dataset.calendarMode = getCalendarContext().mode;
+  }
+  if (extensionStorage()) chrome.storage.onChanged.addListener((changes, area) => { if (area === 'local' && changes.calendarContext) void load(); });
+  else window.addEventListener('storage', event => { if (event.key === 'calendarContext' || event.key === null) void load(); });
+  document.documentElement.dataset.calendarMode = getCalendarContext().mode;
+  void load();
+}
+
 export function initializeCalendarContext() {
   const mode = document.getElementById('calendar-mode') as HTMLSelectElement;
   const zone = document.getElementById('calendar-timezone') as HTMLSelectElement;

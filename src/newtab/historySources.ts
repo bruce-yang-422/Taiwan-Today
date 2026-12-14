@@ -8,6 +8,11 @@ export function createHistorySourceControls(save: (sources: HistorySourceSetting
     sources.forEach((source, index) => {
       const dataset = historyDatasets.find(d => d.id === source.id)!;
       const row = document.createElement('li'); row.dataset.source = source.id;
+      const orderBadge = document.createElement('span');
+      orderBadge.className = 'order-index';
+      orderBadge.setAttribute('aria-hidden', 'true');
+      orderBadge.textContent = String(index + 1);
+      row.append(orderBadge);
       const label = document.createElement('label');
       const check = document.createElement('input'); check.type = 'checkbox'; check.checked = source.enabled;
       check.id = `history-source-${source.id}`;

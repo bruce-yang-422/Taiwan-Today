@@ -23,7 +23,7 @@
             <p>在新分頁開啟 Google 服務</p>
           </nav>
         </div>
-        <button id="settings-open" class="quiet-button" aria-label="開啟設定">設定 <span aria-hidden="true">☷</span></button>
+        <button id="settings-open" type="button" class="quiet-button" aria-label="開啟設定">設定 <span aria-hidden="true">↗</span></button>
       </div>
     </header>
     <main class="mx-auto w-full max-w-2xl px-6 text-center">
@@ -100,76 +100,5 @@
         </div>
       </form>
     </dialog>
-    <dialog id="personal-history-dialog" aria-labelledby="personal-history-heading">
-<h2 id="personal-history-heading">我的歷史上的今天</h2>
-<p id="personal-history-count">正在讀取…</p>
-<p class="settings-note">選擇填好的 CSV、Excel 或 ODS 表格，或之前下載的 JSON 備份，系統會自動讀取，紀事只儲存在這台裝置。匯入成功後立即生效，預設私人 → 台灣 → 國際，可在「紀事來源與順序」調整，預設顯示三則，可按「顯示更多」查看當天全部紀事。移除擴充功能會刪除本機資料。</p>
-<button id="personal-history-export" type="button" disabled>匯出目前紀事備份</button>
-<div class="personal-history-tool">
-<a href="https://today.stack-base.com/#templates" target="_blank" rel="noopener noreferrer">前往官網下載範本 <span aria-hidden="true">↗</span></a>
-<p>下載 CSV、XLSX 或 ODS 範本，填寫後直接在這裡匯入，不用先轉檔。</p>
-</div>
-<label for="personal-history-file">選擇紀事檔案（CSV／XLSX／ODS／JSON，最大 5 MB）</label>
-<input id="personal-history-file" type="file" accept=".csv,.xlsx,.ods,.json,text/csv,application/json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.oasis.opendocument.spreadsheet" disabled>
-<div id="personal-history-sheet-field" hidden><label for="personal-history-sheet">選擇工作表</label><select id="personal-history-sheet"></select><p class="settings-note">只匯入目前選取的工作表，請先確認下方預覽。</p></div>
-<ul id="personal-history-preview" aria-label="前五筆紀事預覽"></ul>
-<p id="personal-history-status" role="status" aria-live="polite">選取檔案後可先預覽，再決定是否取代。也可匯入空陣列 [] 清空個人紀事。</p>
-<div class="dialog-actions"><button type="button" data-close="personal-history-dialog">關閉</button><button class="primary" id="personal-history-save" type="button" disabled>匯入並取代</button></div>
-</dialog>
-<dialog id="weather-settings-dialog" aria-labelledby="weather-settings-title"><h2 id="weather-settings-title">設定天氣地點</h2><p class="settings-note">臺灣選縣市與鄉鎮市區；也可輸入 GPS，不改變日曆模式。</p><div id="weather-settings-controls"><label for="weather-location">縣市／自訂地點</label><select id="weather-location" disabled></select><div id="weather-district-field"><label for="weather-district">鄉鎮市區</label><select id="weather-district" disabled></select></div><button id="weather-gps-edit" type="button" hidden>編輯 GPS 座標</button><form id="weather-gps-form" class="weather-gps" hidden><p>輸入 GPS 座標</p><div><label for="weather-latitude">緯度</label><input id="weather-latitude" type="number" min="-90" max="90" step="any" required placeholder="35.6812" /><label for="weather-longitude">經度</label><input id="weather-longitude" type="number" min="-180" max="180" step="any" required placeholder="139.7671" /></div><div class="weather-gps-actions"><button type="button" id="weather-gps-cancel">取消</button><button type="submit">套用座標</button></div></form><p class="settings-note">行政區使用中心點座標，山區、沿海與住家天氣可能不同；可改用 GPS。即時天氣為模式估算，並非現場測站觀測。</p><p class="settings-note">行政區名稱：中央氣象署；中心點座標：中華郵政（政府資料開放授權條款第 1 版）。</p><p id="weather-settings-status" class="settings-note" role="status" aria-live="polite"></p></div><div class="dialog-actions"><button type="button" data-close="weather-settings-dialog">完成</button></div></dialog>
-<dialog id="settings-dialog" aria-labelledby="settings-title">
-<h2 id="settings-title">留一頁，喜歡的樣子</h2>
-<div class="settings-tabs" role="tablist" aria-label="設定分類">
-<button type="button" role="tab" id="settings-tab-appearance" aria-controls="settings-panel-appearance" aria-selected="true" tabindex="0">外觀</button>
-<button type="button" role="tab" id="settings-tab-content" aria-controls="settings-panel-content" aria-selected="false" tabindex="-1">內容</button>
-<button type="button" role="tab" id="settings-tab-data" aria-controls="settings-panel-data" aria-selected="false" tabindex="-1">資料管理</button>
-<button type="button" role="tab" id="settings-tab-about" aria-controls="settings-panel-about" aria-selected="false" tabindex="-1">關於</button>
-</div>
-<div class="settings-panels">
-<section class="settings-column" role="tabpanel" id="settings-panel-appearance" aria-labelledby="settings-tab-appearance" tabindex="0">      <fieldset id="appearance" disabled>
-        <legend>外觀</legend>
-        <div class="appearance-segments">
-          <span class="appearance-slider" aria-hidden="true"></span>
-          <label><input type="radio" name="appearance" value="system" checked /><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>系統</span></label>
-          <label><input type="radio" name="appearance" value="light" /><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>亮色</span></label>
-          <label><input type="radio" name="appearance" value="dark" /><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>暗色</span></label>
-        </div>
-      </fieldset>
-      <label for="language">語言</label><select id="language" aria-describedby="language-note"><option value="auto">自動（依瀏覽器）</option><option value="zh-TW">繁體中文</option><option value="en">English</option><option value="ja">日本語</option></select><p id="language-note" class="settings-note">切換語言會重新載入分頁。歷史紀事、語錄與私人內容保留原文。</p><label for="calendar-mode">日曆使用情境</label><select id="calendar-mode" disabled aria-describedby="calendar-mode-note"><option value="taiwan">國內使用（臺灣日曆）</option><option value="travel">短期出差（保留臺灣日曆）</option><option value="international">長期海外（當地西曆）</option></select><p id="calendar-mode-note" class="settings-note">日曆模式與天氣地點分開設定。海外模式只顯示西曆，不套用臺灣假期。</p><div id="travel-clock-field" hidden><label for="travel-clock">出差時鐘</label><select id="travel-clock" disabled><option value="taiwan">臺灣時間</option><option value="gps">依天氣 GPS 地點時間</option></select></div><div id="calendar-timezone-field" hidden><label for="calendar-timezone">日曆與時鐘時區</label><select id="calendar-timezone" disabled><option value="system">跟隨裝置當地時區</option></select></div><button type="button" id="weather-settings-open" aria-haspopup="dialog" aria-controls="weather-settings-dialog" aria-label="設定天氣地點"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="weather-settings-copy"><strong>設定天氣地點</strong><span id="weather-settings-current"></span></span><span class="weather-settings-arrow" aria-hidden="true">›</span></button><p id="calendar-context-status" role="status" class="settings-note"></p><label for="calendar-style">日曆樣式</label><select id="calendar-style"><option value="classic">留白日常</option><option value="modern">日常方格</option><option value="traditional">歲月紙曆</option><option value="workspace">月序手帖</option><option value="reading">時光讀本</option></select><label for="text-size">文字大小</label><select id="text-size" disabled><option value="standard">標準</option><option value="large">大字</option></select><label for="week-start">月曆每週起始日</label><select id="week-start" disabled><option value="0">星期日（預設）</option><option value="1">星期一</option></select></section>
-<section class="settings-column" role="tabpanel" id="settings-panel-content" aria-labelledby="settings-tab-content" tabindex="0" hidden><label for="quote-category">每日一句分類</label><select id="quote-category" disabled><option value="daily">每日提醒</option><option value="sheng-yen">佛家智慧</option><option value="negative">負能量（幽默）</option><option value="classics">四書五經</option><option value="famous">名人語錄</option><option value="literature">文學短句</option><option value="bible">聖經</option><option value="screen">影視佳句</option></select><fieldset id="display-options" disabled>
-<legend>顯示內容</legend>
-<p class="display-description">五種樣式共用；關閉顯示不會刪除資料。</p>
-<label><span>歷史上的今天</span><input id="show-history" type="checkbox" role="switch" checked /></label>
-<label><span>每日一句</span><input id="show-quote" type="checkbox" role="switch" checked /></label>
-<label><span>今日待辦</span><input id="show-todos" type="checkbox" role="switch" checked /></label>
-<label><span>指針時鐘秒針</span><input id="show-second-hand" type="checkbox" role="switch" checked /></label>
-</fieldset><fieldset id="history-sources" disabled><legend>紀事來源與順序</legend><p class="display-description">勾選要顯示的來源，以箭頭調整優先順序。前三則與展開列表皆依此排列，關閉不會刪除紀事。</p><ol id="history-sources-list"></ol></fieldset></section>
-<section class="settings-column" role="tabpanel" id="settings-panel-data" aria-labelledby="settings-tab-data" tabindex="0" hidden><section class="data-update-settings" aria-labelledby="data-update-heading">
-<h3 id="data-update-heading">公共資料更新</h3>
-<p class="display-description">從 Taiwan-Today 的 GitHub 下載歷史、語錄、節日與年度日曆。只更新公共 JSON，不上傳或覆蓋私人紀事。</p>
-<label class="data-update-auto"><input id="data-update-auto" type="checkbox" disabled />每日自動檢查（開啟新分頁時）</label>
-<button id="data-update-now" type="button" disabled>立即更新</button>
-<p id="data-update-version" class="display-description">目前使用隨插件附帶的資料</p>
-<p id="data-update-status" class="display-description" role="status" aria-live="polite"></p>
-</section><button id="personal-history-open" class="personal-history-open" type="button" aria-label="匯入個人歷史 CSV、XLSX、ODS 或 JSON" aria-describedby="personal-history-open-hint">
-<span class="import-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-4 4 4-4 4 4M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></svg></span>
-<span class="import-copy"><span class="import-title">匯入個人歷史 <span class="import-format">CSV / XLSX / ODS / JSON</span></span><span id="personal-history-open-hint" class="import-hint">從檔案加入你與家人的紀事</span></span>
-<svg class="import-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
-</button>
-<p class="settings-note">設定、捷徑與待辦只儲存在這台裝置，不傳送搜尋或瀏覽紀錄。</p></section>
-<section class="settings-column" role="tabpanel" id="settings-panel-about" aria-labelledby="settings-tab-about" tabindex="0" hidden>
-<p class="display-description">Taiwan Today · 留一頁，給今天。</p>
-<dl class="about-info">
-<div><dt>作者</dt><dd id="about-author"></dd></div>
-<div><dt>插件版本</dt><dd id="about-version"></dd></div>
-<div><dt>資料發布時間</dt><dd id="about-data-updated"></dd></div>
-<div><dt>授權</dt><dd>ISC License</dd></div>
-<div><dt>官網</dt><dd><a href="https://today.stack-base.com/" target="_blank" rel="noopener noreferrer">today.stack-base.com ↗</a></dd></div>
-</dl>
-<p class="about-links"><a href="https://github.com/bruce-yang-422/Taiwan-Today" target="_blank" rel="noopener noreferrer">專案首頁 ↗</a><a href="https://github.com/bruce-yang-422/Taiwan-Today/issues" target="_blank" rel="noopener noreferrer">問題回報 ↗</a></p>
-<details class="about-file-details"><summary>各資料檔版本 <span id="about-data-files-count"></span></summary><dl id="about-data-files" class="about-info"><div><dt>資料版本</dt><dd>正在載入…</dd></div></dl><p id="about-data-files-note" class="display-description" hidden>目前資料缺少逐檔版本資訊。請至「資料管理」按「立即更新」；遠端資料提供版本後即可顯示。</p></details>
-</section>
-</div>
-<div class="dialog-actions"><button class="primary" data-close="settings-dialog">完成</button></div></dialog>
   </body>
 </html>

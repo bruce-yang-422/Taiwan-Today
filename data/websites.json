@@ -53,7 +53,9 @@
         { "id": "ltn", "name": "自由時報", "url": "https://www.ltn.com.tw/", "icon": "icons/websites/ltn.png" },
         { "id": "pts", "name": "公視新聞網", "url": "https://news.pts.org.tw/", "icon": "icons/websites/pts.png" },
         { "id": "tvbs", "name": "TVBS 新聞網", "url": "https://news.tvbs.com.tw/", "icon": "icons/websites/tvbs.png" },
-        { "id": "bbc", "name": "BBC 中文", "url": "https://www.bbc.com/zhongwen/trad", "icon": "icons/websites/bbc.png" }
+        { "id": "bbc", "name": "BBC 中文", "url": "https://www.bbc.com/zhongwen/trad", "icon": "icons/websites/bbc.png" },
+        { "id": "reuters", "name": "Reuters", "url": "https://www.reuters.com/", "icon": "icons/websites/reuters.ico" },
+        { "id": "medium", "name": "Medium", "url": "https://medium.com/", "icon": "icons/websites/medium.png" }
       ]
     },
     {
@@ -63,7 +65,8 @@
         { "id": "claude", "name": "Claude", "url": "https://claude.ai/", "icon": "icons/websites/claude.ico" },
         { "id": "gemini", "name": "Gemini", "url": "https://gemini.google.com/", "matchPaths": ["/app", "/u/*", "/u/*/app"], "icon": "icons/google/gemini.png" },
         { "id": "perplexity", "name": "Perplexity", "url": "https://www.perplexity.ai/", "icon": "icons/websites/perplexity.png" },
-        { "id": "copilot", "name": "Microsoft Copilot", "url": "https://copilot.microsoft.com/", "icon": "icons/websites/copilot.ico" },
+        { "id": "copilot", "name": "Microsoft Copilot", "url": "https://copilot.cloud.microsoft/", "matchHosts": ["copilot.microsoft.com"], "icon": "icons/websites/copilot.ico" },
+        { "id": "meta-ai", "name": "Meta AI", "url": "https://www.meta.ai/", "icon": "icons/websites/meta-ai.ico" },
         { "id": "notebooklm", "name": "NotebookLM", "url": "https://notebooklm.google.com/", "icon": "icons/google/notebook-symbol.svg" },
         { "id": "napkin", "name": "Napkin AI", "url": "https://app.napkin.ai/", "icon": "icons/websites/napkin.png" }
       ]
@@ -72,14 +75,45 @@
       "id": "work", "name": "工作與學習",
       "sites": [
         { "id": "gmail", "name": "Gmail", "url": "https://mail.google.com/", "icon": "icons/google/gmail.webp" },
-        { "id": "outlook", "name": "Outlook", "url": "https://outlook.live.com/", "icon": "icons/websites/outlook.ico" },
+        { "id": "outlook", "name": "Outlook 郵件", "url": "https://outlook.live.com/mail/", "matchPaths": ["/"], "icon": "icons/websites/outlook.ico" },
+        { "id": "outlook-calendar", "name": "Outlook 行事曆", "url": "https://outlook.live.com/calendar/", "icon": "icons/websites/outlook.ico" },
+        { "id": "onedrive", "name": "OneDrive", "url": "https://onedrive.live.com/", "icon": "icons/websites/onedrive.ico" },
+        { "id": "teams", "name": "Microsoft Teams", "url": "https://teams.live.com/", "icon": "icons/websites/teams.ico" },
+        { "id": "forms", "name": "Microsoft Forms", "url": "https://forms.cloud.microsoft/", "icon": "icons/websites/forms.ico" },
+        { "id": "to-do", "name": "Microsoft To Do", "url": "https://to-do.live.com/tasks/", "icon": "icons/websites/to-do.png" },
+        { "id": "designer", "name": "Microsoft Designer", "url": "https://designer.microsoft.com/", "icon": "icons/websites/designer.png" },
         { "id": "drive", "name": "Google 雲端硬碟", "url": "https://drive.google.com/", "icon": "icons/google/drive.webp" },
+        { "id": "dropbox", "name": "Dropbox", "url": "https://www.dropbox.com/", "icon": "icons/websites/dropbox.ico" },
+        { "id": "box", "name": "Box", "url": "https://app.box.com/", "icon": "icons/websites/box.ico" },
+        { "id": "wetransfer", "name": "WeTransfer", "url": "https://wetransfer.com/", "icon": "icons/websites/wetransfer.ico" },
         { "id": "docs", "name": "Google 文件", "url": "https://docs.google.com/", "icon": "icons/google/docs.webp" },
         { "id": "apps-script", "name": "Google Apps Script", "url": "https://script.google.com/", "icon": "icons/websites/apps-script.png" },
         { "id": "notion", "name": "Notion", "url": "https://www.notion.so/", "icon": "icons/websites/notion.ico" },
+        { "id": "trello", "name": "Trello", "url": "https://trello.com/", "icon": "icons/websites/trello.ico" },
+        { "id": "asana", "name": "Asana", "url": "https://app.asana.com/", "icon": "icons/websites/asana.ico" },
+        { "id": "miro", "name": "Miro", "url": "https://miro.com/", "icon": "icons/websites/miro.png" },
+        { "id": "figma", "name": "Figma", "url": "https://www.figma.com/", "icon": "icons/websites/figma.ico" },
         { "id": "canva", "name": "Canva", "url": "https://www.canva.com/", "icon": "icons/websites/canva.ico" },
+        { "id": "ilovepdf", "name": "iLovePDF", "url": "https://www.ilovepdf.com/zh-tw", "icon": "icons/websites/ilovepdf.png" },
+        { "id": "piliapp-symbol", "name": "PiliApp 特殊符號", "url": "https://tw.piliapp.com/symbol/", "icon": "icons/websites/piliapp.ico" },
+        { "id": "piliapp-emoji", "name": "PiliApp Emoji 大全", "url": "https://tw.piliapp.com/emoji/list/", "icon": "icons/websites/piliapp.ico" },
+        { "id": "grammarly", "name": "Grammarly", "url": "https://app.grammarly.com/", "icon": "icons/websites/grammarly.png" },
         { "id": "github", "name": "GitHub", "url": "https://github.com/", "icon": "icons/github.ico" },
+        { "id": "cloudflare", "name": "Cloudflare", "url": "https://www.cloudflare.com/zh-tw/", "icon": "icons/websites/cloudflare.png" },
         { "id": "coursera", "name": "Coursera", "url": "https://www.coursera.org/", "icon": "icons/websites/coursera.png" }
+      ]
+    },
+    {
+      "id": "finance", "name": "投資與財經",
+      "sites": [
+        { "id": "yahoo-stock", "name": "Yahoo 奇摩股市", "url": "https://tw.stock.yahoo.com/", "icon": "icons/websites/yahoo-stock.png" },
+        { "id": "cnyes", "name": "鉅亨網 Anue", "url": "https://www.cnyes.com/", "icon": "icons/websites/cnyes.ico" },
+        { "id": "mops", "name": "公開資訊觀測站 MOPS", "url": "https://mops.twse.com.tw/", "icon": "icons/websites/mops.ico" },
+        { "id": "twse", "name": "臺灣證券交易所 TWSE", "url": "https://www.twse.com.tw/", "icon": "icons/websites/twse.ico" },
+        { "id": "tpex", "name": "櫃檯買賣中心 TPEx", "url": "https://www.tpex.org.tw/", "icon": "icons/websites/tpex.png" },
+        { "id": "taifex", "name": "台灣期貨交易所 TAIFEX", "url": "https://www.taifex.com.tw/", "icon": "icons/websites/taifex.ico" },
+        { "id": "tradingview", "name": "TradingView", "url": "https://www.tradingview.com/", "icon": "icons/websites/tradingview.ico" },
+        { "id": "investing", "name": "Investing.com", "url": "https://tw.investing.com/", "icon": "icons/websites/investing.png" }
       ]
     },
     {

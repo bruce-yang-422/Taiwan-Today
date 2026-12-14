@@ -44,6 +44,7 @@ export const homeTranslations = {
     '#privacy-title': ['Your data stays on your device'],
     '.privacy-summary p:not(.eyebrow)': ['Personal events, to-dos, and settings are stored locally. The converter does not upload files. See the full privacy policy for details on updates, search, and external sites.'],
     'a[href="./privacy.html"]': ['Privacy Policy ↗', 'Privacy Policy'],
+    'a[href="./copyright.html"]': ['Copyright & Attributions'],
     'footer span, footer a:last-child': ['Taiwan Today', 'Taiwan Today on GitHub ↗'],
   },
   ja: {
@@ -87,6 +88,7 @@ export const homeTranslations = {
     '#privacy-title': ['日常のデータは自分の端末に'],
     '.privacy-summary p:not(.eyebrow)': ['個人の記録、ToDo、設定は端末に保存されます。変換ツールはファイルをアップロードしません。更新、検索、外部サイトへの接続についてはポリシーをご覧ください。'],
     'a[href="./privacy.html"]': ['プライバシーポリシー ↗', 'プライバシーポリシー'],
+    'a[href="./copyright.html"]': ['著作権・出典表示'],
     'footer span, footer a:last-child': ['台湾今日暦', 'GitHub でソースコードを見る ↗'],
   },
 };

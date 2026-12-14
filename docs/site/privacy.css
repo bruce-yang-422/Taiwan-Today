@@ -71,6 +71,12 @@
 }
 .privacy-document .privacy-page { padding-block-start: 1.5rem; }
 .privacy-page article > :first-child { margin-block-start: 0; }
+.privacy-page details { margin: 14px 0; padding: 14px 0; }
+.privacy-page details + details { border-top: 0; margin-top: 0; }
+.privacy-page summary { font-size: 14px; line-height: 1.7; }
+.privacy-page table { margin-top: 12px; font-size: 13px; }
+.privacy-page th, .privacy-page td { padding: 10px 10px; vertical-align: top; }
+.privacy-page td:first-child { min-width: 140px; }
 
 @media (max-width: 650px) {
   .home-header-actions { flex-direction: column; align-items: flex-end; gap: .5rem; }

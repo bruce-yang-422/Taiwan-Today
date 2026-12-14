@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-loading>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <style>html[data-loading] body { visibility: hidden; }</style>
+    <title>後台設定｜台灣今日曆</title>
+    <link rel="icon" href="/icons/taiwan-today.ico" type="image/x-icon" />
+    <script type="module" src="/src/options/bootstrap.ts"></script>
+  </head>
+  <body>
+    <div class="options-shell">
+      <aside class="options-sidebar">
+        <div class="options-brand">
+          <img class="brand-logo" src="/icons/taiwan-today.png" width="38" height="38" alt="" />
+          <div>
+            <strong>台灣今日曆</strong>
+            <span>後台設定</span>
+          </div>
+        </div>
+        <nav class="options-nav" role="tablist" aria-label="設定分類">
+          <button type="button" role="tab" id="settings-tab-appearance" aria-controls="settings-panel-appearance" aria-selected="true" tabindex="0">外觀</button>
+          <button type="button" role="tab" id="settings-tab-content" aria-controls="settings-panel-content" aria-selected="false" tabindex="-1">內容</button>
+          <button type="button" role="tab" id="settings-tab-google-apps" aria-controls="settings-panel-google-apps" aria-selected="false" tabindex="-1">Google 應用程式</button>
+          <button type="button" role="tab" id="settings-tab-data" aria-controls="settings-panel-data" aria-selected="false" tabindex="-1">資料管理</button>
+          <button type="button" role="tab" id="settings-tab-about" aria-controls="settings-panel-about" aria-selected="false" tabindex="-1">關於</button>
+        </nav>
+        <div class="options-sidebar-footer">
+          <p class="options-sync-note">變更自動儲存並同步至新分頁</p>
+          <a class="options-open-newtab" href="./newtab.html">返回新分頁 ↗</a>
+        </div>
+      </aside>
+
+      <main class="options-main">
+        <header class="options-header">
+          <h1 id="options-page-title">留一頁，喜歡的樣子</h1>
+          <p class="options-subtitle">調整日曆外觀、內容顯示、Google 應用程式順序與個人紀事資料。</p>
+        </header>
+
+        <div class="options-panels">
+          <section class="options-panel" role="tabpanel" id="settings-panel-appearance" aria-labelledby="settings-tab-appearance" tabindex="0">
+            <div class="options-card">
+              <h2>外觀與版面</h2>
+              <fieldset id="appearance" disabled>
+                <legend>外觀</legend>
+                <div class="appearance-segments">
+                  <span class="appearance-slider" aria-hidden="true"></span>
+                  <label><input type="radio" name="appearance" value="system" checked /><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>系統</span></label>
+                  <label><input type="radio" name="appearance" value="light" /><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>亮色</span></label>
+                  <label><input type="radio" name="appearance" value="dark" /><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>暗色</span></label>
+                </div>
+              </fieldset>
+              <div class="options-grid">
+                <div class="options-field">
+                  <label for="calendar-style">日曆樣式</label>
+                  <select id="calendar-style" disabled>
+                    <option value="classic">留白日常</option>
+                    <option value="modern">日常方格</option>
+                    <option value="traditional">歲月紙曆</option>
+                    <option value="workspace">月序手帖</option>
+                    <option value="reading">時光讀本</option>
+                  </select>
+                </div>
+                <div class="options-field">
+                  <label for="text-size">文字大小</label>
+                  <select id="text-size" disabled>
+                    <option value="standard">標準</option>
+                    <option value="large">大字</option>
+                  </select>
+                </div>
+                <div class="options-field">
+                  <label for="week-start">月曆每週起始日</label>
+                  <select id="week-start" disabled>
+                    <option value="0">星期日（預設）</option>
+                    <option value="1">星期一</option>
+                  </select>
+                </div>
+                <div class="options-field">
+                  <label for="language">語言</label>
+                  <select id="language" aria-describedby="language-note">
+                    <option value="auto">自動（依瀏覽器）</option>
+                    <option value="zh-TW">繁體中文</option>
+                    <option value="en">English</option>
+                    <option value="ja">日本語</option>
+                  </select>
+                </div>
+              </div>
+              <p id="language-note" class="settings-note">切換語言會重新載入分頁。歷史紀事、語錄與私人內容保留原文。</p>
+            </div>
+
+            <div class="options-card">
+              <h2>日曆使用情境與時區</h2>
+              <div class="options-grid">
+                <div class="options-field">
+                  <label for="calendar-mode">日曆使用情境</label>
+                  <select id="calendar-mode" disabled aria-describedby="calendar-mode-note">
+                    <option value="taiwan">國內使用（臺灣日曆）</option>
+                    <option value="travel">短期出差（保留臺灣日曆）</option>
+                    <option value="international">長期海外（當地西曆）</option>
+                  </select>
+                </div>
+                <div id="travel-clock-field" class="options-field" hidden>
+                  <label for="travel-clock">出差時鐘</label>
+                  <select id="travel-clock" disabled>
+                    <option value="taiwan">臺灣時間</option>
+                    <option value="gps">依天氣 GPS 地點時間</option>
+                  </select>
+                </div>
+                <div id="calendar-timezone-field" class="options-field" hidden>
+                  <label for="calendar-timezone">日曆與時鐘時區</label>
+                  <select id="calendar-timezone" disabled>
+                    <option value="system">跟隨裝置當地時區</option>
+                  </select>
+                </div>
+              </div>
+              <p id="calendar-mode-note" class="settings-note">日曆模式與天氣地點分開設定。海外模式只顯示西曆，不套用臺灣假期。</p>
+              <p id="calendar-context-status" role="status" class="settings-note"></p>
+            </div>
+
+            <div class="options-card">
+              <div class="options-card-head">
+                <h2>設定天氣地點</h2>
+                <span id="weather-settings-current" class="options-badge"></span>
+              </div>
+              <p class="settings-note">臺灣選縣市與鄉鎮市區；也可輸入 GPS，不改變日曆模式。</p>
+              <div id="weather-settings-controls">
+                <div class="options-grid">
+                  <div class="options-field">
+                    <label for="weather-location">縣市／自訂地點</label>
+                    <select id="weather-location" disabled></select>
+                  </div>
+                  <div id="weather-district-field" class="options-field">
+                    <label for="weather-district">鄉鎮市區</label>
+                    <select id="weather-district" disabled></select>
+                  </div>
+                </div>
+                <button id="weather-gps-edit" class="options-secondary-button" type="button" hidden>編輯 GPS 座標</button>
+                <form id="weather-gps-form" class="weather-gps" hidden>
+                  <p>輸入 GPS 座標</p>
+                  <div>
+                    <label for="weather-latitude">緯度</label>
+                    <input id="weather-latitude" type="number" min="-90" max="90" step="any" required placeholder="35.6812" />
+                    <label for="weather-longitude">經度</label>
+                    <input id="weather-longitude" type="number" min="-180" max="180" step="any" required placeholder="139.7671" />
+                  </div>
+                  <div class="weather-gps-actions">
+                    <button type="button" id="weather-gps-cancel">取消</button>
+                    <button type="submit">套用座標</button>
+                  </div>
+                </form>
+                <p class="settings-note">行政區使用中心點座標，山區、沿海與住家天氣可能不同；可改用 GPS。即時天氣為模式估算，並非現場測站觀測。</p>
+                <p class="settings-note">行政區名稱：中央氣象署；中心點座標：中華郵政（政府資料開放授權條款第 1 版）。</p>
+                <p id="weather-settings-status" class="settings-note" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+          </section>
+
+          <section class="options-panel" role="tabpanel" id="settings-panel-content" aria-labelledby="settings-tab-content" tabindex="0" hidden>
+            <div class="options-card">
+              <h2>每日一句與顯示內容</h2>
+              <div class="options-field">
+                <label for="quote-category">每日一句分類</label>
+                <select id="quote-category" disabled>
+                  <option value="daily">每日提醒</option>
+                  <option value="sheng-yen">佛家智慧</option>
+                  <option value="negative">負能量（幽默）</option>
+                  <option value="classics">四書五經</option>
+                  <option value="famous">名人語錄</option>
+                  <option value="literature">文學短句</option>
+                  <option value="bible">聖經</option>
+                  <option value="screen">影視佳句</option>
+                </select>
+              </div>
+              <fieldset id="display-options" disabled>
+                <legend>顯示內容</legend>
+                <p class="display-description">五種樣式共用；關閉顯示不會刪除資料。</p>
+                <label><span>歷史上的今天</span><input id="show-history" type="checkbox" role="switch" checked /></label>
+                <label><span>每日一句</span><input id="show-quote" type="checkbox" role="switch" checked /></label>
+                <label><span>今日待辦</span><input id="show-todos" type="checkbox" role="switch" checked /></label>
+                <label><span>指針時鐘秒針</span><input id="show-second-hand" type="checkbox" role="switch" checked /></label>
+                <label><span>Google 應用程式</span><input id="show-google-apps" type="checkbox" role="switch" checked /></label>
+              </fieldset>
+            </div>
+
+            <div class="options-card">
+              <fieldset id="history-sources" disabled>
+                <legend>紀事來源與順序</legend>
+                <p class="display-description">勾選要顯示的來源，以箭頭調整優先順序。前三則與展開列表皆依此排列，關閉不會刪除紀事。</p>
+                <ol id="history-sources-list"></ol>
+              </fieldset>
+            </div>
+          </section>
+
+          <section class="options-panel" role="tabpanel" id="settings-panel-google-apps" aria-labelledby="settings-tab-google-apps" tabindex="0" hidden>
+            <div class="options-card">
+              <div class="options-card-head">
+                <h2>Google 應用程式排序與顯示</h2>
+                <span id="google-apps-settings-summary" class="options-badge"></span>
+              </div>
+              <p class="settings-note">勾選會使用的服務，可拖曳或以箭頭調整順序；右上角快速捷徑會顯示前三個啟用項目。</p>
+              <div class="google-apps-toolbar">
+                <label class="sr-only" for="google-apps-filter">搜尋 Google 服務</label>
+                <input id="google-apps-filter" type="search" placeholder="搜尋 Google 服務" autocomplete="off" />
+                <div class="google-apps-toolbar-actions">
+                  <button type="button" id="google-apps-enable-all" disabled>全部開啟</button>
+                  <button type="button" id="google-apps-reset" disabled>恢復預設</button>
+                </div>
+              </div>
+              <fieldset id="google-apps-settings-fieldset" disabled>
+                <legend class="sr-only">Google 應用程式排序與顯示</legend>
+                <ol id="google-apps-settings-list"></ol>
+                <p id="google-apps-settings-empty" class="settings-note" hidden>找不到符合的 Google 服務。</p>
+              </fieldset>
+              <p id="google-apps-settings-status" class="settings-note" role="status" aria-live="polite"></p>
+            </div>
+          </section>
+
+          <section class="options-panel" role="tabpanel" id="settings-panel-data" aria-labelledby="settings-tab-data" tabindex="0" hidden>
+            <div class="options-card">
+              <section class="data-update-settings" aria-labelledby="data-update-heading">
+                <h2 id="data-update-heading">公共資料更新</h2>
+                <p class="display-description">從 Taiwan-Today 的 GitHub 下載歷史、語錄、節日與年度日曆。只更新公共 JSON，不上傳或覆蓋私人紀事。</p>
+                <label class="data-update-auto"><input id="data-update-auto" type="checkbox" disabled />每日自動檢查（開啟新分頁時）</label>
+                <div class="options-actions-row">
+                  <button id="data-update-now" class="options-secondary-button" type="button" disabled>立即更新</button>
+                </div>
+                <p id="data-update-version" class="display-description">目前使用隨插件附帶的資料</p>
+                <p id="data-update-status" class="display-description" role="status" aria-live="polite"></p>
+              </section>
+            </div>
+
+            <div class="options-card">
+              <div class="options-card-head">
+                <h2 id="personal-history-heading">我的歷史上的今天</h2>
+                <span id="personal-history-count" class="options-badge">正在讀取…</span>
+              </div>
+              <p class="settings-note">選擇填好的 CSV、Excel 或 ODS 表格，或之前下載的 JSON 備份，系統會自動讀取，紀事只儲存在這台裝置。匯入成功後立即生效，預設私人 → 台灣 → 國際，可在「紀事來源與順序」調整，預設顯示三則，可按「顯示更多」查看當天全部紀事。移除擴充功能會刪除本機資料。</p>
+              <div class="options-actions-row">
+                <button id="personal-history-export" class="options-secondary-button" type="button" disabled>匯出目前紀事備份</button>
+                <a class="options-secondary-link" href="https://today.stack-base.com/#templates" target="_blank" rel="noopener noreferrer">前往官網下載範本 <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="options-field">
+                <label for="personal-history-file">選擇紀事檔案（CSV／XLSX／ODS／JSON，最大 5 MB）</label>
+                <input id="personal-history-file" type="file" accept=".csv,.xlsx,.ods,.json,text/csv,application/json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.oasis.opendocument.spreadsheet" disabled />
+              </div>
+              <div id="personal-history-sheet-field" class="options-field" hidden>
+                <label for="personal-history-sheet">選擇工作表</label>
+                <select id="personal-history-sheet"></select>
+                <p class="settings-note">只匯入目前選取的工作表，請先確認下方預覽。</p>
+              </div>
+              <ul id="personal-history-preview" aria-label="前五筆紀事預覽"></ul>
+              <p id="personal-history-status" class="settings-note" role="status" aria-live="polite">選取檔案後可先預覽，再決定是否取代。也可匯入空陣列 [] 清空個人紀事。</p>
+              <div class="options-actions-row">
+                <button class="options-primary-button" id="personal-history-save" type="button" disabled>匯入並取代</button>
+              </div>
+              <p class="settings-note">設定、捷徑與待辦只儲存在這台裝置，不傳送搜尋或瀏覽紀錄。</p>
+            </div>
+          </section>
+
+          <section class="options-panel" role="tabpanel" id="settings-panel-about" aria-labelledby="settings-tab-about" tabindex="0" hidden>
+            <div class="options-card">
+              <h2>關於台灣今日曆</h2>
+              <p class="display-description">Taiwan Today · 留一頁，給今天。</p>
+              <dl class="about-info">
+                <div><dt>作者</dt><dd id="about-author"></dd></div>
+                <div><dt>插件版本</dt><dd id="about-version"></dd></div>
+                <div><dt>資料發布時間</dt><dd id="about-data-updated"></dd></div>
+                <div><dt>授權</dt><dd>ISC License</dd></div>
+                <div><dt>官網</dt><dd><a href="https://today.stack-base.com/" target="_blank" rel="noopener noreferrer">today.stack-base.com ↗</a></dd></div>
+              </dl>
+              <p class="about-links">
+                <a href="https://github.com/bruce-yang-422/Taiwan-Today" target="_blank" rel="noopener noreferrer">專案首頁 ↗</a>
+                <a href="https://github.com/bruce-yang-422/Taiwan-Today/issues" target="_blank" rel="noopener noreferrer">問題回報 ↗</a>
+                <a href="https://today.stack-base.com/privacy.html" target="_blank" rel="noopener noreferrer">隱私權政策 ↗</a>
+                <a href="https://today.stack-base.com/copyright.html" target="_blank" rel="noopener noreferrer">版權與圖片來源 ↗</a>
+              </p>
+              <details class="about-file-details">
+                <summary>各資料檔版本 <span id="about-data-files-count"></span></summary>
+                <dl id="about-data-files" class="about-info"><div><dt>資料版本</dt><dd>正在載入…</dd></div></dl>
+                <p id="about-data-files-note" class="display-description" hidden>目前資料缺少逐檔版本資訊。請至「資料管理」按「立即更新」；遠端資料提供版本後即可顯示。</p>
+              </details>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <p id="status" role="status" class="status" hidden></p>
+  </body>
+</html>

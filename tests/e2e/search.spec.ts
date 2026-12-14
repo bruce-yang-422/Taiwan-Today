@@ -6,6 +6,7 @@ import { resolve, dirname, basename } from 'node:path';
 for (const style of ['classic', 'modern', 'traditional', 'workspace', 'reading']) {
   test(`${style} routes text and history searches through Chrome Search API`, async ({ page }) => {
     await page.clock.install({ time: new Date('2026-09-21T12:00:00+08:00') });
+    await page.addInitScript(targetStyle => { localStorage.setItem('preferences', JSON.stringify({ style: targetStyle })); }, style);
     await page.goto('/newtab.html');
     await expect(page.locator('#day')).not.toBeEmpty();
     await page.evaluate(() => {
@@ -13,9 +14,6 @@ for (const style of ['classic', 'modern', 'traditional', 'workspace', 'reading']
       (window as any).searchCalls = [];
       (window as any).chrome.search = { query: async (info: unknown) => { (window as any).searchCalls.push(info); } };
     });
-    await page.locator('#settings-open').click();
-    await page.locator('#calendar-style').selectOption(style);
-    await page.keyboard.press('Escape');
     await expect(page.getByLabel('搜尋網頁', { exact: true })).toBeVisible();
     await expect(page.locator('#search-form')).not.toHaveAttribute('action', /google/);
     await page.locator('#search-input').fill('  台灣 & 日曆  ');

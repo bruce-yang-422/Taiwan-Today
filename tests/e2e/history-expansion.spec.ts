@@ -1,17 +1,17 @@
 import { test, expect } from '@playwright/test';
 
-test('all styles reveal public history beyond three personal entries', async ({ page }) => {
+test('all styles reveal public history beyond three personal entries', async ({ page, context }) => {
   await page.clock.install({ time: new Date('2026-09-21T12:00:00+08:00') });
   await page.addInitScript(() => localStorage.setItem('personalHistory', JSON.stringify([
     ...[1, 2, 3].map(i => ({ date: '09-21', year: 2000 + i, title: `家庭紀事 ${i}`, summary: '值得記住的一天', region: '家族' })),
     { date: '09-21', year: 2030, title: '未來紀事', summary: '尚未發生', region: '個人' },
   ])));
   await page.goto('/newtab.html');
+  const options = await context.newPage();
+  await options.goto('/options.html');
   for (const style of ['classic', 'modern', 'traditional', 'reading', 'workspace']) {
-    await page.locator('#settings-open').click();
-    await page.getByLabel('日曆樣式').selectOption(style);
-    await expect(page.locator('#calendar-style')).toBeEnabled();
-    await page.keyboard.press('Escape');
+    await options.getByLabel('日曆樣式').selectOption(style);
+    await expect(page.locator('html')).toHaveAttribute('data-style', style);
     await expect(page.locator('#history .history-card')).toHaveCount(3);
     await expect(page.locator('#history')).not.toContainText('九二一');
     await expect(page.locator('#history-show-more')).toHaveText('顯示更多（另 3 則）');

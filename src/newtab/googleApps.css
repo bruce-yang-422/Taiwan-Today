@@ -19,6 +19,42 @@
 .google-apps-grid a:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
 .google-apps-panel { overscroll-behavior:contain; scrollbar-width:thin; }
 .google-apps-panel>p { margin:14px 0 0; font-size:var(--reading-small,12px); text-align:center; color:var(--muted); }
+.google-apps-empty { grid-column:1 / -1; margin:8px 6px; font-size:var(--reading-small,13px); line-height:1.6; text-align:center; color:var(--muted); }
+.google-quick-links[hidden], .google-apps[hidden] { display:none; }
+#settings-dialog #google-apps-settings-open {
+  display:grid; grid-template-columns:24px minmax(0,1fr) 16px; align-items:center; gap:12px;
+  width:100%; min-height:64px; margin:16px 0 4px; padding:12px 14px;
+  border:1px solid var(--accent); border-radius:12px; background:var(--soft); color:var(--accent);
+  text-align:left; cursor:pointer; box-shadow:0 2px 4px #0000000d;
+}
+#google-apps-settings-open svg { width:22px; height:22px; }
+#google-apps-settings-open .google-apps-settings-copy { display:grid; gap:3px; min-width:0; overflow-wrap:anywhere; }
+#google-apps-settings-open strong { font-size:var(--reading-control,14px); font-weight:650; }
+#google-apps-settings-summary { font-size:12px; line-height:1.5; }
+#google-apps-settings-open .google-apps-settings-arrow { font-size:26px; line-height:1; }
+#settings-dialog #google-apps-settings-open:hover:not(:disabled) { background:var(--accent); color:var(--paper); }
+#settings-dialog #google-apps-settings-open:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+#settings-dialog #google-apps-settings-open:active:not(:disabled) { transform:translateY(1px); box-shadow:none; }
+#google-apps-settings-dialog { width:min(500px,calc(100% - 24px)); max-height:min(84dvh,720px); border-radius:20px; padding:20px 22px; }
+#google-apps-settings-dialog[open] { display:flex; flex-direction:column; gap:12px; }
+#google-apps-settings-dialog h2 { margin:0; font-size:18px; font-weight:600; }
+#google-apps-settings-dialog > .settings-note { margin:0; }
+.google-apps-toolbar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+#google-apps-filter { flex:1 1 180px; min-width:0; padding:8px 11px; border:1px solid var(--line); border-radius:10px; background:var(--paper); color:var(--ink); font:inherit; font-size:var(--reading-control,13px); }
+.google-apps-toolbar-actions { display:flex; gap:6px; flex-shrink:0; }
+.google-apps-toolbar-actions button { padding:7px 12px; border:1px solid var(--line); border-radius:8px; background:var(--soft); color:var(--ink); font-size:var(--reading-small,12px); cursor:pointer; }
+.google-apps-toolbar-actions button:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); }
+#google-apps-settings-fieldset { border:0; margin:0; padding:0; min-height:0; flex:1 1 auto; overflow-y:auto; overscroll-behavior:contain; }
+#google-apps-settings-list { list-style:none; margin:0; padding:0; display:grid; gap:6px; }
+#google-apps-settings-list li { display:flex; align-items:center; gap:10px; padding:7px 10px; border:1px solid var(--line); border-radius:10px; background:var(--paper); cursor:grab; }
+#google-apps-settings-list li.dragging { opacity:.45; }
+#google-apps-settings-list li.drag-over { border-color:var(--accent); background:var(--soft); }
+#google-apps-settings-list li label { display:flex; align-items:center; gap:10px; flex:1; min-width:0; margin:0; cursor:pointer; font-size:var(--reading-control,14px); color:var(--ink); }
+#google-apps-settings-list li input[type=checkbox] { width:16px; height:16px; margin:0; flex-shrink:0; accent-color:var(--accent); }
+#google-apps-settings-list li img { width:20px; height:20px; flex-shrink:0; object-fit:contain; }
+#google-apps-settings-list li span.google-app-label { min-width:0; overflow-wrap:anywhere; }
+#google-apps-settings-list li[data-enabled=false] label { opacity:.6; }
+#google-apps-settings-dialog .dialog-actions { margin-top:4px; }
 @media(max-width:480px) {
   :root body>header { flex-wrap:wrap; gap:8px; }
   .header-actions { margin-left:auto; }
@@ -26,4 +62,5 @@
   :root .brand { font-size:14px; letter-spacing:.03em; }
   :root .brand-logo { width:30px; height:30px; }
   :root .header-actions .quiet-button { padding:8px; }
+  #google-apps-settings-dialog { padding:16px; }
 }

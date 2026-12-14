@@ -7,7 +7,7 @@ test('categorized selection adds once, persists, handles failures and fits mobil
   const profile = await mkdtemp(resolve(tmpdir(), 'taiwan-catalog-test-'));
   const extension = resolve('dist');
   const context = await chromium.launchPersistentContext(profile, {
-    channel: 'chromium', headless: true, viewport: { width: 1280, height: 900 },
+    channel: 'chromium', headless: true, locale: 'zh-TW', viewport: { width: 1280, height: 900 },
     args: [`--disable-extensions-except=${extension}`, `--load-extension=${extension}`],
   });
   try {
@@ -23,9 +23,9 @@ test('categorized selection adds once, persists, handles failures and fits mobil
     });
     expect(center.x).toBeLessThan(1); expect(center.y).toBeLessThan(1);
     await open.click();
-    await expect(dialog.locator('.catalog-site')).toHaveCount(52);
+    await expect(dialog.locator('.catalog-site')).toHaveCount(81);
     const logos = dialog.locator('.catalog-site-symbol img');
-    await expect(logos).toHaveCount(52);
+    await expect(logos).toHaveCount(81);
     await expect.poll(() => logos.evaluateAll(images => images.every(image =>
       (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0))).toBe(true);
     await expect(dialog.locator('input[value=youtube]')).toBeChecked();
@@ -38,8 +38,20 @@ test('categorized selection adds once, persists, handles failures and fits mobil
     await expect(dialog.locator('.catalog-site').first()).toContainText('蝦皮購物');
     await categories.getByRole('button', { name: 'AI 工具', exact: true }).click();
     await expect(dialog.locator('input[value=napkin]')).toBeVisible();
+    await expect(dialog.locator('input[value=meta-ai]')).toBeVisible();
     await categories.getByRole('button', { name: '工作與學習', exact: true }).click();
     await expect(dialog.locator('input[value=apps-script]')).toBeVisible();
+    for (const id of ['outlook', 'outlook-calendar', 'onedrive', 'teams', 'forms', 'to-do', 'designer', 'dropbox', 'box', 'wetransfer', 'trello', 'asana', 'miro', 'figma', 'canva', 'ilovepdf', 'piliapp-symbol', 'piliapp-emoji', 'grammarly', 'cloudflare']) {
+      await expect(dialog.locator(`input[value=${id}]`)).toBeVisible();
+    }
+    await categories.getByRole('button', { name: '新聞與資訊', exact: true }).click();
+    for (const id of ['reuters', 'medium']) {
+      await expect(dialog.locator(`input[value=${id}]`)).toBeVisible();
+    }
+    await categories.getByRole('button', { name: '投資與財經', exact: true }).click();
+    for (const id of ['yahoo-stock', 'cnyes', 'mops', 'twse', 'tpex', 'taifex', 'tradingview', 'investing']) {
+      await expect(dialog.locator(`input[value=${id}]`)).toBeVisible();
+    }
     await categories.getByRole('button', { name: '搜尋與入口', exact: true }).click();
     await dialog.locator('input[value=duckduckgo]').check();
     await dialog.getByRole('button', { name: '還原變更', exact: true }).click();
@@ -152,6 +164,14 @@ test('categorized selection adds once, persists, handles failures and fits mobil
     await expect(page.getByRole('link', { name: '我的 Gemini', exact: true })).toHaveAttribute('href', 'https://gemini.google.com/u/0/app?hl=zh-TW');
     await page.reload();
     await expect(page.locator('#shortcuts a[href^="https://gemini.google.com/"]')).toHaveCount(1);
+    await open.click();
+    await dialog.locator('input[value=outlook]').check();
+    await dialog.locator('input[value=outlook-calendar]').check();
+    await dialog.getByRole('button', { name: '新增 2 個捷徑', exact: true }).click();
+    await expect(dialog).not.toBeVisible();
+    await page.reload();
+    await expect(page.getByRole('link', { name: 'Outlook 郵件', exact: true })).toHaveAttribute('href', 'https://outlook.live.com/mail/');
+    await expect(page.getByRole('link', { name: 'Outlook 行事曆', exact: true })).toHaveAttribute('href', 'https://outlook.live.com/calendar/');
   } finally {
     await context.close();
     if (dirname(resolve(profile)) !== resolve(tmpdir()) || !basename(profile).startsWith('taiwan-catalog-test-')) throw new Error('Unexpected profile path');

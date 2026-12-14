@@ -11,27 +11,22 @@ import './readability.css';
 import './compact.css';
 import './traditionalLayout.css';
 import './googleApps.css';
-import './settingsTabs.css';
 import './websiteCatalog.css';
 import './weather.css';
-import { initializeWeather } from './weather';
-import { initializeCalendarContext } from './calendarContext';
+import { initializeWeatherDisplay } from './weather';
+import { initializeCalendarContextSync } from './calendarContext';
 import { getCalendarContext, usesTaiwanCalendar } from '../calendar/context';
 import { initializeWebsiteCatalog } from './websiteCatalog';
 import { websiteGridIcon } from './websiteIcon';
 import { updateCatalogSites, websiteKey } from '../shortcuts/websiteCatalog';
-import { initializeSettingsTabs } from './settingsTabs';
-import { initializeAbout } from './about';
-import { initializeDataUpdates } from './dataUpdates';
-import { initializeGoogleApps } from './googleApps';
+import { initializePublicDataSync } from './dataUpdates';
+import { initializeGoogleAppsLauncher } from './googleApps';
 import { createConceptLayouts } from './concepts';
-
+import { defaultPreferences, isDarkAppearance, parsePreferences, type Preferences } from './preferences';
 import { initializeClock } from './clock';
 import { isPaperRedDay, renderPaperMonth } from './paperMonth';
 import { initializeTodos } from './todos';
-import { initializePersonalHistory } from './personalHistory';
-import { createHistorySourceControls } from './historySources';
-import { normalizeHistorySources, type HistorySourceSetting } from '../calendar/history';
+import { initializePersonalHistorySync } from './personalHistory';
 import { dailyCalendar, setHistorySources } from '../calendar/dailyCalendar';
 import { normalizeUrl, searchWeb, initializeSearch } from '../search/search';
 import { defaults, parseShortcuts, loadShortcuts, shortcutIcon, validIcon, type Shortcut } from '../shortcuts/shortcuts';
@@ -41,15 +36,16 @@ import { applyIconContrast } from '../shortcuts/iconContrast';
 import { extensionStorage, readStorage, writeStorage } from '../shortcuts/storage';
 
 const el = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
-const weather = initializeWeather();
-initializeAbout();
+const weather = initializeWeatherDisplay();
 const node = <K extends keyof HTMLElementTagNameMap>(tag: K, className = '', text = '') => {
   const element = document.createElement(tag); element.className = className; element.textContent = text; return element;
 };
 function notify(message: string) { el('status').textContent = message; el('status').hidden = false; }
+
 let lastDate = '';
 let historyExpanded = false, historyDate = '';
 let selectedDate: Date | undefined;
+
 function renderCalendar() {
   const date = localizedCalendar(dailyCalendar(selectedDate));
   el('history-heading').textContent = selectedDate ? t("{0} 月 {1} 日的歷史", [date.month, date.day]) : t("歷史上的今天");
@@ -111,56 +107,31 @@ el('history-show-more').addEventListener('click', () => {
   historyExpanded = !historyExpanded; lastDate = ''; renderCalendar();
 });
 
-type Preferences = { historySources: HistorySourceSetting[]; showHistory: boolean; showQuote: boolean; showTodos: boolean; showSecondHand: boolean; textSize: 'standard' | 'large'; appearance: 'system' | 'light' | 'dark'; style: 'classic' | 'modern' | 'traditional' | 'workspace' | 'reading'; weekStart: 0 | 1; quoteCategory: 'daily' | 'sheng-yen' | 'negative' | 'classics' | 'famous' | 'literature' | 'bible' | 'screen' };
-let preferences: Preferences = { historySources: normalizeHistorySources(undefined), showHistory: true, showQuote: true, showTodos: true, showSecondHand: true, textSize: 'standard', appearance: 'system', style: 'modern', weekStart: 0, quoteCategory: 'daily' };
-const displayOptions = [['show-history', 'showHistory'], ['show-quote', 'showQuote'], ['show-todos', 'showTodos'], ['show-second-hand', 'showSecondHand']] as const;
+let preferences: Preferences = defaultPreferences();
 const media = matchMedia('(prefers-color-scheme: dark)');
-function parsePreferences(value: unknown): Preferences {
-  const p = value as Partial<Preferences> | null;
-  return { historySources: normalizeHistorySources(p?.historySources), showHistory: p?.showHistory !== false, showQuote: p?.showQuote !== false, showTodos: p?.showTodos !== false, showSecondHand: p?.showSecondHand !== false, textSize: p?.textSize === 'large' ? 'large' : 'standard', appearance: p && ['system', 'light', 'dark'].includes(p.appearance ?? '') ? p.appearance! : 'system', style: p && ['classic', 'modern', 'traditional', 'workspace', 'reading'].includes(p.style ?? '') ? p.style! : 'modern', weekStart: p?.weekStart === 1 ? 1 : 0, quoteCategory: p && ['daily', 'sheng-yen', 'negative', 'classics', 'famous', 'literature', 'bible', 'screen'].includes(p.quoteCategory ?? '') ? p.quoteCategory! : 'daily' };
-}
-const renderHistorySources = createHistorySourceControls(sources => savePreferences(sources));
+const googleApps = initializeGoogleAppsLauncher();
+
 function applyPreferences() {
   if (setHistorySources(preferences.historySources)) { lastDate = ''; historyExpanded = false; renderCalendar(); }
-  renderHistorySources(preferences.historySources);
-  document.documentElement.classList.toggle('dark', preferences.appearance === 'dark' || (preferences.appearance === 'system' && media.matches));
+  googleApps.render(preferences.googleApps, preferences.showGoogleApps);
+  document.documentElement.classList.toggle('dark', isDarkAppearance(preferences.appearance, media.matches));
   document.documentElement.dataset.style = preferences.style;
   weather.setVisible(preferences.style === 'traditional');
   document.documentElement.dataset.textSize = preferences.textSize;
-  el<HTMLSelectElement>('text-size').value = preferences.textSize;
   concepts.setWeekStart(preferences.weekStart);
   concepts.setQuoteCategory(preferences.quoteCategory);
-  el<HTMLSelectElement>('quote-category').value = preferences.quoteCategory;
   concepts.setStyle(preferences.style);
   document.querySelector<HTMLElement>('.history-section')!.hidden = !preferences.showHistory;
   el('daily-quote').hidden = !preferences.showQuote;
   document.querySelector<HTMLElement>('.todo-note')!.hidden = !preferences.showTodos;
   document.documentElement.dataset.showSecondHand = String(preferences.showSecondHand);
-  for (const [id, key] of displayOptions) el<HTMLInputElement>(id).checked = preferences[key];
-  document.querySelectorAll<HTMLInputElement>('input[name="appearance"]').forEach(input => input.checked = input.value === preferences.appearance);
-  el('appearance').style.setProperty('--selected', String(['system', 'light', 'dark'].indexOf(preferences.appearance)));
-  el<HTMLSelectElement>('calendar-style').value = preferences.style;
-  el<HTMLSelectElement>('week-start').value = String(preferences.weekStart);
 }
 media.addEventListener('change', applyPreferences);
-let preferencesReady = false;
-async function savePreferences(historySources = preferences.historySources) {
-  if (!preferencesReady) return;
-  const next = { historySources, showHistory: el<HTMLInputElement>('show-history').checked, showQuote: el<HTMLInputElement>('show-quote').checked, showTodos: el<HTMLInputElement>('show-todos').checked, showSecondHand: el<HTMLInputElement>('show-second-hand').checked, textSize: el<HTMLSelectElement>('text-size').value, appearance: document.querySelector<HTMLInputElement>('input[name="appearance"]:checked')!.value, style: el<HTMLSelectElement>('calendar-style').value, weekStart: Number(el<HTMLSelectElement>('week-start').value), quoteCategory: el<HTMLSelectElement>('quote-category').value } as Preferences;
-  const selectors = [el<HTMLFieldSetElement>('history-sources'), el<HTMLFieldSetElement>('display-options'), el<HTMLSelectElement>('text-size'), el<HTMLFieldSetElement>('appearance'), el<HTMLSelectElement>('calendar-style'), el<HTMLSelectElement>('week-start'), el<HTMLSelectElement>('quote-category')];
-  selectors.forEach(s => s.disabled = true);
-  try { await writeStorage('preferences', next); preferences = next; }
-  catch { notify(t("設定無法儲存，請稍後重試。")); }
-  finally { applyPreferences(); selectors.forEach(s => s.disabled = false); }
-}
-el('display-options').addEventListener('change', () => void savePreferences());
-el('text-size').addEventListener('change', () => void savePreferences());
-el('appearance').addEventListener('change', () => void savePreferences());
-el('calendar-style').addEventListener('change', () => void savePreferences());
-el('week-start').addEventListener('change', () => void savePreferences());
-el('quote-category').addEventListener('change', () => void savePreferences());
-initializeSettingsTabs();
-el('settings-open').addEventListener('click', () => el<HTMLDialogElement>('settings-dialog').showModal());
+
+el('settings-open').addEventListener('click', () => {
+  const url = typeof chrome !== 'undefined' && chrome.runtime?.getURL ? chrome.runtime.getURL('options.html') : './options.html';
+  window.open(url, '_blank', 'noopener');
+});
 document.querySelectorAll<HTMLElement>('[data-close]').forEach(button => button.addEventListener('click', () => el<HTMLDialogElement>(button.dataset.close!).close()));
 initializeSearch(notify);
 
@@ -177,6 +148,7 @@ const websiteCatalog = initializeWebsiteCatalog(() => shortcuts, async (sites, r
   notify(removed ? t("捷徑已更新：新增 {0} 個、移除 {1} 個。", [added, removed]) : t("已新增 {0} 個網站捷徑。", [added]));
   return true;
 });
+
 function openShortcut(item?: Shortcut) {
   if (!shortcutsReady || saving) return;
   editing = item?.id ?? null;
@@ -189,6 +161,7 @@ function openShortcut(item?: Shortcut) {
   el('shortcut-delete').hidden = !item;
   dialog.showModal(); el('shortcut-name').focus();
 }
+
 async function saveShortcuts(next: Shortcut[]) {
   if (saving || !shortcutsReady) return false;
   saving = true;
@@ -199,12 +172,14 @@ async function saveShortcuts(next: Shortcut[]) {
   } catch { notify(t("捷徑無法儲存，請檢查儲存空間後重試。")); return false; }
   finally { saving = false; dialog.querySelectorAll('button').forEach(b => b.disabled = false); }
 }
+
 async function reorder(from: string, to: string) {
   const next = [...shortcuts], start = next.findIndex(s => s.id === from), end = next.findIndex(s => s.id === to);
   if (start < 0 || end < 0 || start === end) return;
   const [moved] = next.splice(start, 1); next.splice(end, 0, moved);
   if (await saveShortcuts(next)) { document.querySelector<HTMLButtonElement>(`[data-edit-id="${CSS.escape(from)}"]`)?.focus(); }
 }
+
 function renderShortcuts() {
   const container = el('shortcuts'); container.replaceChildren();
   for (const item of shortcuts) {
@@ -219,15 +194,15 @@ function renderShortcuts() {
       icon.replaceChildren(image);
     }
     if (shortcutsReady && !validIcon(item.icon)) {
-      const showIcon = (iconUrl: string | undefined) => {
-        if (!iconUrl || !icon.isConnected) return;
-        const image = node('img'); image.src = iconUrl; image.alt = ''; image.width = 24; image.height = 24;
+      const showIcon = (resolvedUrl: string | undefined) => {
+        if (!resolvedUrl || !icon.isConnected) return;
+        const image = node('img'); image.src = resolvedUrl; image.alt = ''; image.width = 24; image.height = 24;
         applyIconContrast(image, icon);
         image.addEventListener('error', () => { icon.textContent = item.name.slice(0, 1).toUpperCase(); });
         icon.replaceChildren(image);
       };
-      void cachedAutomaticShortcutIcon(item.url).then(iconUrl => {
-        showIcon(iconUrl);
+      void cachedAutomaticShortcutIcon(item.url).then(resolvedUrl => {
+        showIcon(resolvedUrl);
         return automaticShortcutIcon(item.url);
       }).then(showIcon);
     }
@@ -251,6 +226,7 @@ function renderShortcuts() {
   container.append(browse);
   websiteCatalog.refresh();
 }
+
 el('shortcut-form').addEventListener('submit', async event => {
   event.preventDefault();
   const name = el<HTMLInputElement>('shortcut-name').value.trim();
@@ -266,42 +242,36 @@ el('shortcut-form').addEventListener('submit', async event => {
   } catch (error) { el('shortcut-error').textContent = error instanceof Error ? errorMessage(error.message) : t("網址格式有誤。"); }
 });
 el('shortcut-delete').addEventListener('click', async () => { if (editing && await saveShortcuts(shortcuts.filter(s => s.id !== editing))) dialog.close(); });
+
 async function initialize() {
   renderCalendar(); applyPreferences(); renderShortcuts();
   const [storedShortcuts, storedPreferences] = await Promise.allSettled([loadShortcuts(), readStorage('preferences')]);
   try { if (storedShortcuts.status === 'rejected') throw storedShortcuts.reason; shortcuts = parseShortcuts(storedShortcuts.value); shortcutsReady = true; }
   catch { notify(t("無法讀取已儲存的捷徑；暫時顯示預設捷徑。請重新載入後再編輯。")); }
-  if (storedPreferences.status === 'fulfilled') { preferences = parsePreferences(storedPreferences.value); preferencesReady = true; }
+  if (storedPreferences.status === 'fulfilled') { preferences = parsePreferences(storedPreferences.value); }
   else { notify(t("無法讀取設定，請重新載入後再試。")); }
-  el<HTMLFieldSetElement>('history-sources').disabled = !preferencesReady;
-  el<HTMLFieldSetElement>('display-options').disabled = !preferencesReady;
-  el<HTMLSelectElement>('text-size').disabled = !preferencesReady;
-  el<HTMLFieldSetElement>('appearance').disabled = !preferencesReady;
-  el<HTMLSelectElement>('calendar-style').disabled = !preferencesReady;
-  el<HTMLSelectElement>('week-start').disabled = !preferencesReady;
-  el<HTMLSelectElement>('quote-category').disabled = !preferencesReady;
   applyPreferences(); renderShortcuts();
 }
+
 if (extensionStorage()) chrome.storage.onChanged.addListener((changes, area) => {
   if (area !== 'local') return;
   if (changes.shortcuts) { try { shortcuts = parseShortcuts(changes.shortcuts.newValue); renderShortcuts(); } catch { notify(t("其他分頁的捷徑資料無法讀取。")); } }
   if (changes.preferences) { preferences = parsePreferences(changes.preferences.newValue); applyPreferences(); }
 });
-else window.addEventListener('storage', event => { if (['shortcuts', 'preferences'].includes(event.key ?? '')) void initialize(); });
+else window.addEventListener('storage', event => { if (['shortcuts', 'preferences'].includes(event.key ?? '') || event.key === null) void initialize(); });
+
 document.addEventListener('visibilitychange', () => { if (!document.hidden) renderCalendar(); });
 window.addEventListener('focus', renderCalendar);
 setInterval(renderCalendar, 30_000);
-initializeGoogleApps();
 initializeClock();
 const concepts = createConceptLayouts(date => { selectedDate = date; renderCalendar(); });
 window.addEventListener('calendarcontextchange', () => {
   document.documentElement.dataset.calendarMode = getCalendarContext().mode;
   selectedDate = undefined; lastDate = ''; renderCalendar(); concepts.refreshContext();
 });
-initializeCalendarContext();
+initializeCalendarContextSync();
 setInterval(() => concepts.refresh(), 30_000);
 void initializeTodos();
-initializePersonalHistory(() => { lastDate = ''; renderCalendar(); });
+initializePersonalHistorySync(() => { lastDate = ''; renderCalendar(); });
 void initialize().catch(() => notify(t("頁面載入失敗，請重新整理。")));
-
-void initializeDataUpdates(() => { lastDate = ''; renderCalendar(); concepts.refreshData(); });
+void initializePublicDataSync(() => { lastDate = ''; renderCalendar(); concepts.refreshData(); });

@@ -1,5 +1,5 @@
 import { localizeDocument, resolveLocale, setLocale, t, type Language } from '../i18n';
-import { readStorage, writeStorage } from '../shortcuts/storage';
+import { extensionStorage, readStorage } from '../shortcuts/storage';
 
 async function start() {
   let language: Language = 'auto';
@@ -9,21 +9,15 @@ async function start() {
   } catch { /* Use the browser language if storage is unavailable. */ }
   setLocale(resolveLocale(language, navigator.languages));
   localizeDocument();
-  const selector = document.getElementById('language') as HTMLSelectElement;
-  selector.value = language;
-  selector.addEventListener('change', async () => {
-    selector.disabled = true;
-    try {
-      await writeStorage('language', selector.value);
-      location.reload();
-    } catch {
-      selector.value = language;
-      selector.disabled = false;
-      const status = document.getElementById('status')!;
-      status.hidden = false;
-      status.textContent = t('設定無法儲存，請稍後重試。');
-    }
-  });
+  if (extensionStorage()) {
+    chrome.storage.onChanged.addListener((changes, area) => {
+      if (area === 'local' && changes.language) location.reload();
+    });
+  } else {
+    window.addEventListener('storage', event => {
+      if (event.key === 'language') location.reload();
+    });
+  }
   await import('./newtab');
 }
 

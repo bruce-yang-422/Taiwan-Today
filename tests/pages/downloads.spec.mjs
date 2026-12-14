@@ -13,6 +13,37 @@ test('privacy policy is accessible from home without scripts', async ({page}) =>
  await page.setViewportSize({width:390,height:844});
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
+test('copyright page is accessible from home without scripts', async ({page}) => {
+ await page.goto('/');
+ await page.locator('footer a[href="./copyright.html"]').click();
+ await expect(page).toHaveURL(/\/copyright\.html$/);
+ await expect(page.getByRole('heading',{level:1,name:'SVG 與圖片版權及來源聲明'})).toBeVisible();
+ await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href','https://today.stack-base.com/copyright.html');
+ await expect(page.locator('.privacy-languages')).toBeHidden();
+ await page.setViewportSize({width:390,height:844});
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
+});
+
+test('copyright page supports all four languages and preserves language with home', async ({ page }) => {
+ await page.setViewportSize({ width: 390, height: 844 });
+ await page.goto('/');
+ const pills = page.locator('.privacy-languages');
+ for (const [language, locale, heading] of [
+   ['简体中文', 'zh-Hans', 'SVG 与图片版权及来源声明'],
+   ['日本語', 'ja', 'SVG・画像の著作権および出典表示'],
+   ['English', 'en', 'SVG & Image Copyright and Attributions'],
+   ['繁體中文', 'zh-Hant', 'SVG 與圖片版權及來源聲明'],
+ ]) {
+   await page.locator('.home-language').selectOption(locale);
+   await page.locator('footer a[href^="./copyright.html"]').click();
+   await expect(page.locator('h1')).toHaveText(heading);
+   await expect(page.locator('html')).toHaveAttribute('lang', locale);
+   await expect(pills.getByRole('link', { name: language })).toHaveAttribute('aria-current', 'true');
+   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+   await page.locator('footer a').click();
+   await expect(page.locator('html')).toHaveAttribute('lang', locale);
+ }
 });
 
 test('language controls localize both pages and preserve the language between them', async ({ page }) => {

@@ -1,15 +1,15 @@
 import { test, expect } from '@playwright/test';
 
-test('clock fills the viewport and restores its position in every style', async ({ page }) => {
+test('clock fills the viewport and restores its position in every style', async ({ page, context }) => {
   await page.clock.install({ time: new Date('2026-09-21T12:00:00+08:00') });
   await page.goto('/newtab.html');
+  const options = await context.newPage();
+  await options.goto('/options.html');
   const clock = page.locator('.clock-container');
   const presentation = page.locator('#clock-presentation');
   for (const style of ['classic', 'modern', 'traditional', 'workspace', 'reading']) {
-    await page.locator('#settings-open').click();
-    await page.getByRole('tab', { name: '外觀', exact: true }).click();
-    await page.locator('#calendar-style').selectOption(style);
-    await page.keyboard.press('Escape');
+    await options.locator('#calendar-style').selectOption(style);
+    await expect(page.locator('html')).toHaveAttribute('data-style', style);
     const original = await clock.boundingBox();
     const parent = await clock.evaluateHandle(element => element.parentElement);
     await clock.dblclick();

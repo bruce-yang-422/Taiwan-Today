@@ -2,7 +2,7 @@ import database from '../../data/websites.json';
 import { normalizeUrl } from '../search/search';
 import type { Shortcut } from './shortcuts';
 
-export interface CatalogSite { id: string; name: string; url: string; icon?: string; matchPaths?: string[] }
+export interface CatalogSite { id: string; name: string; url: string; icon?: string; matchPaths?: string[]; matchHosts?: string[] }
 export const websiteCategories = database.categories;
 export const catalogSites: CatalogSite[] = websiteCategories.flatMap(category => category.sites);
 
@@ -14,7 +14,8 @@ export function websiteKey(value: string): string {
   // Keep unrelated paths distinct (e.g. Google Search and Google Maps).
   const match = catalogSites.find(site => {
     const canonical = new URL(site.url);
-    if (canonical.hostname.replace(/^www\./, '') !== host || canonical.port !== url.port) return false;
+    const canonicalHost = canonical.hostname.replace(/^www\./, '');
+    if (canonical.port !== url.port || (canonicalHost !== host && !site.matchHosts?.includes(host))) return false;
     const paths = [canonical.pathname, ...(site.matchPaths || [])];
     return paths.some(pattern => {
       const segments = pattern.replace(/\/+$/, '').split('/');
@@ -24,7 +25,7 @@ export function websiteKey(value: string): string {
   });
   if (match) {
     const canonical = new URL(match.url);
-    return host + (url.port ? `:${url.port}` : '') + canonical.pathname.replace(/\/+$/, '') + canonical.search;
+    return canonical.hostname.replace(/^www\./, '') + (canonical.port ? `:${canonical.port}` : '') + canonical.pathname.replace(/\/+$/, '') + canonical.search;
   }
   url.searchParams.sort();
   return host + (url.port ? `:${url.port}` : '') + path + url.search;

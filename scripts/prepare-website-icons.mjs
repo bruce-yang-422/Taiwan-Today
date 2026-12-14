@@ -11,6 +11,9 @@ const bundled = {
   gmail: 'google/gmail.webp', drive: 'google/drive.webp', docs: 'google/docs.webp',
   maps: 'google/maps.webp', notebooklm: 'google/notebook-symbol.svg',
   pchome: 'pchome.ico', github: 'github.ico',
+  'outlook-calendar': 'websites/outlook.ico',
+  'piliapp-symbol': 'websites/piliapp.ico',
+  'piliapp-emoji': 'websites/piliapp.ico',
 };
 const sources = [];
 const direct = {
@@ -18,6 +21,13 @@ const direct = {
   kkbox: 'https://www.kkbox.com/favicon.ico',
   books: 'https://im1.book.com.tw/favicon.ico',
   copilot: 'https://copilot.microsoft.com/favicon.ico',
+  forms: 'https://forms.cloud.microsoft/cdn/images/favicon.ico',
+  'to-do': 'https://res-1.cdn.office.net/todo/4872017_2.135.2/icons/todo-192.png',
+  asana: 'https://icons.duckduckgo.com/ip3/asana.com.ico',
+  wetransfer: 'https://wetransfer.com/favicon.ico',
+  mops: 'https://icons.duckduckgo.com/ip3/www.twse.com.tw.ico',
+  tpex: 'https://www.tpex.org.tw/rsrc/asset/images/favicon.png',
+  investing: 'https://icons.duckduckgo.com/ip3/www.investing.com.ico',
 };
 const sites = database.categories.flatMap(category => category.sites);
 for (const site of sites) {

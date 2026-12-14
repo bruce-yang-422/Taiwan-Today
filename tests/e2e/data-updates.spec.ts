@@ -5,13 +5,16 @@ import { createHash } from 'node:crypto';
 test('permission denial preserves data and a later grant proceeds with the update', async ({ page, context }) => {
   await page.addInitScript(() => {
     let attempts = 0, granted = false;
-    Object.defineProperty(window, 'chrome', { configurable: true, value: {
-      runtime: { id: 'test-extension', getURL: (path: string) => `${location.origin}${path}` },
-      permissions: {
-        request: async () => { granted = ++attempts > 1; return granted; },
-        contains: async () => granted,
+    Object.defineProperty(window, 'chrome', {
+      configurable: true,
+      value: {
+        runtime: { id: 'test-extension', getURL: (path: string) => `${location.origin}${path}` },
+        permissions: {
+          request: async () => { granted = ++attempts > 1; return granted; },
+          contains: async () => granted,
+        },
       },
-    } });
+    });
   });
   const remote = release('授權後更新'); let requests = 0;
   await context.route('https://raw.githubusercontent.com/**', async route => {
@@ -19,8 +22,7 @@ test('permission denial preserves data and a later grant proceeds with the updat
     const name = new URL(route.request().url()).pathname.split('/').pop()!;
     await route.fulfill({ contentType: 'application/json', body: name === 'update-manifest.json' ? JSON.stringify(remote.manifest) : remote.bodies[name] });
   });
-  await page.goto('/newtab.html');
-  await page.locator('#settings-open').click();
+  await page.goto('/options.html');
   await page.locator('#settings-tab-data').click();
   await page.locator('#data-update-now').click();
   await expect(page.locator('#data-update-status')).toContainText('未允許 GitHub');
@@ -30,19 +32,19 @@ test('permission denial preserves data and a later grant proceeds with the updat
   await expect(page.locator('#data-update-status')).toContainText('資料更新完成');
 });
 
-const names = ['history-taiwan.json','history-world.json','history-tech.json','history-entertainment.json','quotes.json','festivals.json','holidays.json','long-holidays.json','calendar-2026.json','calendar-2027.json'];
+const names = ['history-taiwan.json', 'history-world.json', 'history-tech.json', 'history-entertainment.json', 'quotes.json', 'festivals.json', 'holidays.json', 'long-holidays.json', 'calendar-2026.json', 'calendar-2027.json'];
 function release(marker: string, invalid = false) {
-  const bodies: Record<string,string> = {};
+  const bodies: Record<string, string> = {};
   for (const name of names) {
-    const value = JSON.parse(readFileSync(`data/${name}`,'utf8'));
+    const value = JSON.parse(readFileSync(`data/${name}`, 'utf8'));
     if (name === 'history-taiwan.json') for (const entry of value.data) if (entry.date === '09-21') entry.title = marker;
     if (name === 'quotes.json') for (const quote of value.data) quote.text = marker;
     if (invalid && name === 'festivals.json') value.data[0].calendar = 'execute-code';
     bodies[name] = JSON.stringify(value);
   }
-  const files = names.map(name=>({name,version:'1.2.3',updatedAt:'2026-09-21T00:00:00Z',bytes:Buffer.byteLength(bodies[name]),sha256:createHash('sha256').update(bodies[name]).digest('hex')}));
+  const files = names.map(name => ({ name, version: '1.2.3', updatedAt: '2026-09-21T00:00:00Z', bytes: Buffer.byteLength(bodies[name]), sha256: createHash('sha256').update(bodies[name]).digest('hex') }));
   const revision = createHash('sha256').update(JSON.stringify(files)).digest('hex');
-  return { bodies, manifest: {schemaVersion:1,version:'1.2.3',updatedAt:'2026-09-21T00:00:00Z',revision,files} };
+  return { bodies, manifest: { schemaVersion: 1, version: '1.2.3', updatedAt: '2026-09-21T00:00:00Z', revision, files } };
 }
 
 test('public updates commit a complete validated cache and preserve private data offline', async ({ page, context }) => {
@@ -52,64 +54,76 @@ test('public updates commit a complete validated cache and preserve private data
     const name = new URL(route.request().url()).pathname.split('/').pop()!; requested.push(name);
     if (fail) { await route.abort(); return; }
     const body = name === 'update-manifest.json' ? JSON.stringify(remote.manifest) : (corrupt ? '{}' : remote.bodies[name]);
-    await route.fulfill({status:body ? 200 : 404,contentType:'application/json',body:body ?? '{}'});
+    await route.fulfill({ status: body ? 200 : 404, contentType: 'application/json', body: body ?? '{}' });
   });
-  await page.clock.install({time:new Date('2026-09-21T12:00:00+08:00')});
+  await page.clock.install({ time: new Date('2026-09-21T12:00:00+08:00') });
   await page.goto('/newtab.html');
   expect(requested).toEqual([]);
-  await page.evaluate(()=>localStorage.setItem('personalHistory',JSON.stringify([{date:'09-21',year:2000,title:'我的私人成就',summary:'私人摘要',region:'個人'}])));
+  await page.evaluate(() => localStorage.setItem('personalHistory', JSON.stringify([{ date: '09-21', year: 2000, title: '我的私人成就', summary: '私人摘要', region: '個人' }])));
   await page.reload();
-  await page.locator('#settings-open').click();
-  await page.locator('#data-update-now').click();
-  await expect(page.locator('#data-update-status')).toHaveText('資料更新完成，已立即套用。');
+
+  const options = await context.newPage();
+  await options.goto('/options.html');
+  await options.locator('#settings-tab-data').click();
+  await options.locator('#data-update-now').click();
+  await expect(options.locator('#data-update-status')).toHaveText('資料更新完成，已立即套用。');
   await expect(page.locator('#history')).toContainText('遠端更新紀事');
   await expect(page.locator('#history')).toContainText('我的私人成就');
   await expect(page.locator('#daily-quote blockquote')).toHaveText('遠端更新紀事');
   expect(requested).not.toContain('history-personal.json');
-  const cached = await page.evaluate(()=>localStorage.getItem('publicDataCache'));
+
+  const cached = await options.evaluate(() => localStorage.getItem('publicDataCache'));
   const count = requested.length;
-  await page.locator('#data-update-now').click();
-  await expect(page.locator('#data-update-status')).toHaveText('已是最新資料。');
-  expect(requested.length).toBe(count+1);
+  await options.locator('#data-update-now').click();
+  await expect(options.locator('#data-update-status')).toHaveText('已是最新資料。');
+  expect(requested.length).toBe(count + 1);
+
   remote = release('不應套用的新內容', true);
-  await page.locator('#data-update-now').click();
-  await expect(page.locator('#data-update-status')).toContainText('更新未完成');
-  expect(await page.evaluate(()=>localStorage.getItem('publicDataCache'))).toBe(cached);
+  await options.locator('#data-update-now').click();
+  await expect(options.locator('#data-update-status')).toContainText('更新未完成');
+  expect(await options.evaluate(() => localStorage.getItem('publicDataCache'))).toBe(cached);
+
   remote = release('另一版'); corrupt = true;
-  await page.locator('#data-update-now').click();
-  await expect(page.locator('#data-update-status')).toContainText('版本驗證失敗');
-  expect(await page.evaluate(()=>localStorage.getItem('publicDataCache'))).toBe(cached);
+  await options.locator('#data-update-now').click();
+  await expect(options.locator('#data-update-status')).toContainText('版本驗證失敗');
+  expect(await options.evaluate(() => localStorage.getItem('publicDataCache'))).toBe(cached);
+
   corrupt = false;
-  await page.evaluate(()=>{const original=Storage.prototype.setItem;Storage.prototype.setItem=function(key,value){if(key==='publicDataCache')throw Error('quota');return original.call(this,key,value);};});
-  await page.locator('#data-update-now').click();
-  await expect(page.locator('#data-update-status')).toContainText('更新未完成');
+  await options.evaluate(() => { const original = Storage.prototype.setItem; Storage.prototype.setItem = function (key, value) { if (key === 'publicDataCache') throw Error('quota'); return original.call(this, key, value); }; });
+  await options.locator('#data-update-now').click();
+  await expect(options.locator('#data-update-status')).toContainText('更新未完成');
   await expect(page.locator('#history')).toContainText('遠端更新紀事');
+
   fail = true;
   await page.reload();
   await expect(page.locator('#history')).toContainText('遠端更新紀事');
   await expect(page.locator('#history')).toContainText('我的私人成就');
-  await page.locator('#settings-open').click();await page.locator('#data-update-now').click();
-  await expect(page.locator('#data-update-status')).toContainText('保留原資料');
+  await options.reload();
+  await options.locator('#settings-tab-data').click();
+  await options.locator('#data-update-now').click();
+  await expect(options.locator('#data-update-status')).toContainText('保留原資料');
 });
 
 test('automatic public updates are opt-in and limited to once per day', async ({ page, context }) => {
-  const remote=release('自動更新');let checks=0;
-  await context.route('https://raw.githubusercontent.com/**',async route=>{
-    const name=new URL(route.request().url()).pathname.split('/').pop()!;
-    if(name==='update-manifest.json')checks++;
-    await route.fulfill({contentType:'application/json',body:name==='update-manifest.json'?JSON.stringify(remote.manifest):remote.bodies[name]});
+  const remote = release('自動更新'); let checks = 0;
+  await context.route('https://raw.githubusercontent.com/**', async route => {
+    const name = new URL(route.request().url()).pathname.split('/').pop()!;
+    if (name === 'update-manifest.json') checks++;
+    await route.fulfill({ contentType: 'application/json', body: name === 'update-manifest.json' ? JSON.stringify(remote.manifest) : remote.bodies[name] });
   });
-  await page.goto('/newtab.html');await page.locator('#settings-open').click();
-  await expect(page.locator('#data-update-auto')).not.toBeChecked();expect(checks).toBe(0);
+  await page.goto('/options.html');
+  await page.locator('#settings-tab-data').click();
+  await expect(page.locator('#data-update-auto')).not.toBeChecked(); expect(checks).toBe(0);
   await page.locator('#data-update-auto').check();
-  await expect(page.locator('#data-update-status')).toContainText('資料更新完成');expect(checks).toBe(1);
-  await page.locator('.about-settings>summary').click();
+  await expect(page.locator('#data-update-status')).toContainText('資料更新完成'); expect(checks).toBe(1);
+  await page.locator('#settings-tab-about').click();
   await expect(page.locator('#about-author')).toHaveText('Bruce Yang');
-  await expect(page.locator('#about-version')).toHaveText('1.0.0');
+  await expect(page.locator('#about-version')).toHaveText('1.2.0');
   await page.locator('.about-file-details>summary').click();
   await expect(page.locator('#about-data-files>div')).toHaveCount(8);
   await expect(page.locator('#about-data-files dd').first()).toHaveText('v1.2.3');
-  await page.reload();await page.locator('#settings-open').click();
+  await page.reload();
+  await page.locator('#settings-tab-data').click();
   await expect(page.locator('#data-update-auto')).toBeChecked();
-  await expect(page.locator('#data-update-now')).toBeEnabled();expect(checks).toBe(1);
+  await expect(page.locator('#data-update-now')).toBeEnabled(); expect(checks).toBe(1);
 });

@@ -5,7 +5,52 @@ import { CACHE_KEY, fetchPublicUpdate, parseCache, type DataCache } from '../dat
 import { extensionStorage, readStorage, writeStorage } from '../shortcuts/storage';
 import { renderAbout } from './about';
 
-export async function initializeDataUpdates(refresh: () => void) {
+export async function initializePublicDataSync(refresh: () => void) {
+  let cache: DataCache | undefined, autoEnabled = false, busy = false, ready = false, revision = 0;
+
+  async function load() {
+    const token = ++revision;
+    try {
+      const [stored, enabled] = await Promise.all([readStorage(CACHE_KEY), readStorage('autoDataUpdate')]);
+      if (token !== revision) return;
+      autoEnabled = enabled === true;
+      if (stored !== undefined && stored !== null) {
+        const parsed = parseCache(stored); cache = parsed.cache; applyPublicData(parsed.data); refresh();
+      }
+      ready = true;
+    } catch { ready = true; }
+  }
+
+  async function checkAuto() {
+    if (busy || !ready || !autoEnabled || document.hidden) return;
+    busy = true;
+    try {
+      await navigator.locks.request('taiwan-today-public-data', { ifAvailable: true }, async lock => {
+        if (!lock) return;
+        const last = await readStorage('dataUpdateLastAttempt');
+        if (typeof last === 'number' && Date.now() - last < 86400000) return;
+        await writeStorage('dataUpdateLastAttempt', Date.now());
+        const result = await fetchPublicUpdate(cache?.manifest?.version ? cache.revision : undefined);
+        if (!result) return;
+        await writeStorage(CACHE_KEY, result.cache);
+        cache = result.cache; applyPublicData(result.data); refresh();
+      });
+    } catch { /* Keep existing data on automatic background check failure. */ }
+    finally { busy = false; }
+  }
+
+  if (extensionStorage()) chrome.storage.onChanged.addListener((changes, area) => {
+    if (area === 'local' && (changes[CACHE_KEY] || changes.autoDataUpdate)) void load();
+  });
+  else window.addEventListener('storage', event => { if ([CACHE_KEY, 'autoDataUpdate'].includes(event.key ?? '')) void load(); });
+
+  await load();
+  void checkAuto();
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) void checkAuto(); });
+  setInterval(() => void checkAuto(), 3600000);
+}
+
+export async function initializeDataUpdateSettings() {
   const button = document.getElementById('data-update-now') as HTMLButtonElement;
   const auto = document.getElementById('data-update-auto') as HTMLInputElement;
   const status = document.getElementById('data-update-status')!;
@@ -23,7 +68,7 @@ export async function initializeDataUpdates(refresh: () => void) {
       if (token !== revision) return;
       auto.checked = enabled === true;
       if (stored !== undefined && stored !== null) {
-        const parsed = parseCache(stored); cache = parsed.cache; applyPublicData(parsed.data); refresh();
+        const parsed = parseCache(stored); cache = parsed.cache; applyPublicData(parsed.data);
       }
       ready = true; showVersion(); controls();
     } catch { ready = true; controls(); status.textContent = t("無法讀取更新快取，繼續使用目前資料。可按「立即更新」重試。"); }
@@ -40,16 +85,14 @@ export async function initializeDataUpdates(refresh: () => void) {
         status.textContent = t("正在檢查 GitHub 資料…");
         const result = await fetchPublicUpdate(cache?.manifest?.version ? cache.revision : undefined);
         if (!result) { status.textContent = t("已是最新資料。"); return; }
-        // One storage write commits the complete validated snapshot; never partial files.
         await writeStorage(CACHE_KEY, result.cache);
-        cache = result.cache; applyPublicData(result.data); refresh(); showVersion();
+        cache = result.cache; applyPublicData(result.data); showVersion();
         status.textContent = t("資料更新完成，已立即套用。");
       });
     } catch (error) {
       status.textContent = t("更新未完成，保留原資料。{0}", [error instanceof Error ? errorMessage(error.message) : t("請稍後重試。")]);
     } finally { busy = false; controls(); }
   }
-  // Call request synchronously from the user gesture, before any storage awaits.
   function requestAccess(): Promise<boolean> {
     if (typeof chrome !== 'undefined' && chrome.runtime?.id && chrome.permissions) {
       return chrome.permissions.request({ origins: ['https://raw.githubusercontent.com/*'] });
@@ -83,6 +126,4 @@ export async function initializeDataUpdates(refresh: () => void) {
   showVersion();
   await load();
   void update(false);
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) void update(false); });
-  setInterval(() => void update(false), 3600000);
 }

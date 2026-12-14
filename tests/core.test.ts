@@ -4,6 +4,7 @@ import { dailyCalendar } from '../src/calendar/dailyCalendar';
 import { normalizeUrl } from '../src/search/search';
 import { parseShortcuts } from '../src/shortcuts/shortcuts';
 import { catalogSites, websiteCategories, addCatalogSites, updateCatalogSites, websiteKey } from '../src/shortcuts/websiteCatalog';
+import { normalizeGoogleApps } from '../src/newtab/googleAppsConfig';
 import reference from '../data/calendar-2026.json';
 import reference2027 from '../data/calendar-2027.json';
 import { Lunar } from 'lunar-typescript';
@@ -50,6 +51,20 @@ describe('website catalog', () => {
     expect(websiteKey('https://www.google.com/maps')).not.toBe(websiteKey('https://www.google.com/'));
     expect(websiteKey('https://example.com/report?year=2025')).not.toBe(websiteKey('https://example.com/report?year=2026'));
   });
+  it('recognizes older Outlook and Copilot shortcuts while keeping Outlook Calendar separate', () => {
+    const outlook = catalogSites.find(site => site.id === 'outlook')!;
+    const calendar = catalogSites.find(site => site.id === 'outlook-calendar')!;
+    const copilot = catalogSites.find(site => site.id === 'copilot')!;
+    const existing = [
+      { id: 'old-outlook', name: 'Outlook', url: 'https://outlook.live.com/', order: 0 },
+      { id: 'old-copilot', name: 'Copilot', url: 'https://copilot.microsoft.com/', order: 1 },
+    ];
+    expect(addCatalogSites(existing, [outlook, copilot])).toEqual(existing);
+    const withCalendar = addCatalogSites(existing, [calendar]);
+    expect(withCalendar).toHaveLength(3);
+    expect(withCalendar[2].url).toBe('https://outlook.live.com/calendar/');
+    expect(updateCatalogSites(withCalendar, [], [outlook])).toEqual([existing[1], withCalendar[2]]);
+  });
   it('applies only explicit removals and preserves unrelated and customized shortcuts', () => {
     const yahoo = catalogSites.find(site => site.id === 'yahoo')!;
     const google = catalogSites.find(site => site.id === 'google')!;
@@ -86,6 +101,27 @@ describe('website catalog', () => {
     expect(result[1]).toMatchObject({ name: 'GitHub', url: github.url, order: 1 });
     expect(result[1].id).not.toBe(existing[0].id);
     expect(existing).toHaveLength(1);
+  });
+  it('normalizes Google app order and enabled flags while appending new services', () => {
+    const sample = [{ id: 'gmail' }, { id: 'drive' }, { id: 'calendar' }, { id: 'youtube' }];
+    expect(normalizeGoogleApps(undefined, sample)).toEqual([
+      { id: 'gmail', enabled: true },
+      { id: 'drive', enabled: true },
+      { id: 'calendar', enabled: true },
+      { id: 'youtube', enabled: true },
+    ]);
+    expect(normalizeGoogleApps([
+      { id: 'youtube', enabled: true },
+      { id: 'gmail', enabled: false },
+      { id: 'gmail', enabled: true },
+      { id: 'unknown', enabled: false },
+      { id: 'drive' },
+    ], sample)).toEqual([
+      { id: 'youtube', enabled: true },
+      { id: 'gmail', enabled: false },
+      { id: 'drive', enabled: true },
+      { id: 'calendar', enabled: true },
+    ]);
   });
 });
 
