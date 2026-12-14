@@ -6,13 +6,15 @@ Taiwan Today is a Chrome new tab extension that brings the Taiwanese calendar, w
 
 [Website](https://today.stack-base.com/) · [Chrome Web Store](https://chromewebstore.google.com/detail/adgohcafbfdmkkllmphehaeainhbeigp) · [Latest release](https://github.com/bruce-yang-422/Taiwan-Today/releases/latest)
 
+[v1.2.1 release notes (Traditional Chinese)](V1.2.1.md)
+
 ![Workspace layout preview with a monthly calendar, clock, and to-do list](docs/site/images/workspace-light.jpg)
 
 ## Features
 
 - Gregorian and lunar dates, solar terms, Taiwanese holidays, and international observances, with travel and overseas time zone settings.
 - On This Day and daily quotes, plus personal history imports from CSV, Excel, ODS, or JSON. [Download templates](templates/README.md)
-- Clock, weather, to-do list, web search, and customizable website shortcuts.
+- Clock, weather, to-do list, web search, and customizable shortcuts with 81 popular sites across 9 categories, including Microsoft services, Meta AI, and finance sites.
 - Five layouts, light and dark themes, and a Traditional Chinese, English, or Japanese interface.
 
 ## Installation
@@ -23,7 +25,9 @@ For manual installation, download and extract the extension ZIP from the [latest
 
 ## Usage
 
-Open a new tab and use **Settings** in the upper-right corner to change the layout, language, and visible widgets. In the **Monthly Journal** layout, select a date on the monthly calendar to see its calendar details and historical events.
+Open **Settings** in the upper-right corner of a new tab to change the layout, language, and visible widgets on a dedicated page. In **Settings → Google apps**, reorder the 41 available apps and choose which ones appear in the menu. The first three enabled apps become quick shortcuts.
+
+In the **Monthly Journal** layout, select a date on the monthly calendar to see its calendar details and historical events.
 
 Travel mode keeps the Taiwanese calendar and lets you show Taiwan time or the time zone of your weather location. For longer stays abroad, use international mode to set the calendar and clock to your device’s time zone or a time zone you choose. Set the weather location separately by selecting a city and district in Taiwan or entering coordinates manually.
 

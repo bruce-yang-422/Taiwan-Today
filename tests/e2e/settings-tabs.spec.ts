@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import manifest from '../../manifest.json' with { type: 'json' };
 
 test('settings open in a dedicated backend page and remain usable on laptop and mobile', async ({ page, context }) => {
   await page.goto('/newtab.html');
@@ -29,7 +30,7 @@ test('settings open in a dedicated backend page and remain usable on laptop and 
   expect(firstTile.width).toBeLessThanOrEqual(260);
 
   await optionsPage.keyboard.press('End');
-  await expect(optionsPage.locator('#about-version')).toHaveText('1.2.0');
+  await expect(optionsPage.locator('#about-version')).toHaveText(manifest.version);
 
   for (const viewport of [{ width: 1366, height: 768 }, { width: 360, height: 640 }]) {
     await optionsPage.setViewportSize(viewport);

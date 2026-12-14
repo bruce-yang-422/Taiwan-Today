@@ -2,6 +2,7 @@ import { test, expect, chromium } from '@playwright/test';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { resolve, dirname, basename } from 'node:path';
+import manifest from '../../manifest.json' with { type: 'json' };
 
 for (const style of ['classic', 'modern', 'traditional', 'workspace', 'reading']) {
   test(`${style} routes text and history searches through Chrome Search API`, async ({ page }) => {
@@ -66,7 +67,7 @@ test('packaged extension uses the real Chrome Search API and browser default pro
     const page = await context.newPage();
     await page.goto('chrome://newtab/');
     await expect(page.locator('#search-input')).toBeVisible();
-    expect(await page.evaluate(() => chrome.runtime.getManifest().version)).toBe('1.2.0');
+    expect(await page.evaluate(() => chrome.runtime.getManifest().version)).toBe(manifest.version);
     expect(await page.evaluate(() => chrome.runtime.getManifest().permissions)).toContain('search');
     await page.locator('#search-input').fill('台灣 & 日曆');
     await page.locator('#search-input').press('Enter');

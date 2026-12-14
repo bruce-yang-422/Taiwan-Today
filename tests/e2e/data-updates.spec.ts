@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import manifest from '../../manifest.json' with { type: 'json' };
 
 test('permission denial preserves data and a later grant proceeds with the update', async ({ page, context }) => {
   await page.addInitScript(() => {
@@ -118,7 +119,7 @@ test('automatic public updates are opt-in and limited to once per day', async ({
   await expect(page.locator('#data-update-status')).toContainText('資料更新完成'); expect(checks).toBe(1);
   await page.locator('#settings-tab-about').click();
   await expect(page.locator('#about-author')).toHaveText('Bruce Yang');
-  await expect(page.locator('#about-version')).toHaveText('1.2.0');
+  await expect(page.locator('#about-version')).toHaveText(manifest.version);
   await page.locator('.about-file-details>summary').click();
   await expect(page.locator('#about-data-files>div')).toHaveCount(8);
   await expect(page.locator('#about-data-files dd').first()).toHaveText('v1.2.3');

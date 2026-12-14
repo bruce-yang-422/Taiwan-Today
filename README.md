@@ -6,6 +6,8 @@
 
 [官方網站](https://today.stack-base.com/) · [Chrome 線上應用程式商店](https://chromewebstore.google.com/detail/adgohcafbfdmkkllmphehaeainhbeigp) · [最新版本下載](https://github.com/bruce-yang-422/Taiwan-Today/releases/latest) · [隱私權政策](https://today.stack-base.com/privacy.html)
 
+[v1.2.1 更新說明](V1.2.1.md)
+
 ## 為什麼使用台灣今日曆
 
 一般日曆告訴你今天幾號，行事曆提醒你今天要做什麼，而**台灣今日曆回答的是「今天是什麼日子？」**。在不干擾新分頁原本搜尋與開啟網站體驗的前提下，它提供：
@@ -61,7 +63,7 @@
    前往 [Chrome 線上應用程式商店](https://chromewebstore.google.com/detail/adgohcafbfdmkkllmphehaeainhbeigp) 安裝，接著開啟新分頁即可使用（適用 Google Chrome 與 Microsoft Edge）。
 
 2. **手動安裝發布包**  
-   從 [Releases 最新版](https://github.com/bruce-yang-422/Taiwan-Today/releases/latest) 下載已建置的安裝壓縮檔（例如 `taiwan-daily-chrome-1.2.0.zip`）並解壓縮。  
+   從 [GitHub 最新公開版本](https://github.com/bruce-yang-422/Taiwan-Today/releases/latest) 下載 `taiwan-daily-chrome-*.zip` 安裝包並解壓縮。
    在瀏覽器開啟 `chrome://extensions`（Edge 為 `edge://extensions`），啟用右上角「開發人員模式」，點選「載入未封裝項目」，再選取解壓縮後直接包含 `manifest.json` 的資料夾。
 
 ### 基本操作
