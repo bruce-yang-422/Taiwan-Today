@@ -34,14 +34,14 @@ All six layouts adapt to different screen sizes and offer **System**, **Light**,
 | **Daily Grid** | A fine grid and rounded cards organize the date, clock, tasks, quotes, and events. |
 | **Paper Calendar** | Paper tones, vermilion borders, and serif type recall a traditional tear-off calendar. Includes weather for today and tomorrow. |
 | **Monthly Journal** | Browse Gregorian and lunar dates month by month. Select a date to see its calendar details and historical events. |
-| **Frosted Calendar** | A full-bleed translucent menu bar, a two-pane floating desktop window (left widget sidebar + expansive calendar), and a floating frosted Dock. |
+| **Frosted Calendar** | A translucent menu bar, a date widget sidebar, and a frosted Dock. The weather panel puts current conditions above UV, air quality, and tomorrow’s forecast. The panel moves below the month on narrow screens. |
 | **Daily Reader** | A date sidebar leaves room to focus on the daily quote and the historical timeline. |
 
 ### Clock, time zones, and weather
 
 - **Analog and digital clocks** are available, and you can show or hide the analog clock’s second hand. Double-click the clock, or focus it and press `Enter` or `Space`, to enter full-screen presentation mode. Press `Esc` to exit.
 - **Three calendar modes** cover different stays. **In Taiwan** shows the Taiwan calendar. **Short trip** keeps it and lets you choose Taiwan time or the time at your weather location. **Living abroad** shows the local Gregorian date and clock using your device’s time zone or one you select.
-- **Today’s weather and tomorrow’s forecast** are available in **Paper Calendar**. See current conditions and temperature, tomorrow’s high and low, and the chance of rain. The extension checks for updates every 10 minutes. Choose from 368 districts and townships across Taiwan’s 22 counties and cities, or enter coordinates for any location. The extension uses the location you choose, so it does not need browser location permission.
+- **Today’s weather and tomorrow’s forecast** are available in **Paper Calendar** and **Frosted Calendar**. See current conditions and temperature, tomorrow’s high and low, and the chance of rain. The extension checks for updates every 10 minutes. Choose from 368 districts and townships across Taiwan’s 22 counties and cities, or enter coordinates for any location. The extension uses the location you choose, so it does not need browser location permission.
 
 ### On This Day and daily quotes
 
@@ -79,6 +79,7 @@ The extension uses these permissions.
 - `search` sends searches to the browser’s default search engine.
 - `favicon` uses Chrome’s built-in favicon feature to display shortcut icons.
 - `https://api.open-meteo.com/*` retrieves forecasts and time zone information for the location you choose, using district-center coordinates or coordinates you enter.
+- `https://air-quality-api.open-meteo.com/*` uses the same location to show current UV and US AQI in Frosted Calendar.
 - `https://raw.githubusercontent.com/*` is optional. With your permission, the extension downloads the project’s public JSON data when you update manually or enable the daily check.
 
 For details on data handling and network connections, see the [privacy policy](https://today.stack-base.com/privacy.html) or its [source file](privacy.html).

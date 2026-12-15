@@ -53,9 +53,29 @@
         <section id="paper-weather" class="paper-weather" aria-label="今日與明日天氣" hidden>
           <div class="weather-heading"><strong id="weather-location-name"></strong><button id="weather-refresh" type="button" aria-label="更新天氣" title="更新天氣">↻</button></div>
           <p id="weather-coordinate" class="weather-coordinate" hidden></p>
-          <div id="weather-days" class="weather-days" hidden><article><h2>今日即時</h2><div class="weather-value"><span id="weather-now-icon" aria-hidden="true"></span><strong id="weather-now-temperature"></strong></div><p id="weather-now-condition"></p></article><article><h2>明日預報</h2><div class="weather-value"><span id="weather-next-icon" aria-hidden="true"></span><strong id="weather-next-temperature"></strong></div><p id="weather-next-condition"></p><p id="weather-rain"></p></article></div>
+          <div id="weather-days" class="weather-days" hidden>
+            <article class="weather-forecast weather-today" hidden>
+              <h2 id="weather-now-heading">今日即時</h2>
+              <div class="weather-value"><img id="weather-now-icon" class="weather-icon" alt="" width="28" height="28"><strong id="weather-now-temperature"></strong></div>
+              <p class="weather-condition" id="weather-now-condition"></p>
+            </article>
+            <article id="weather-environment" class="weather-environment" hidden>
+              <h2>今日環境</h2>
+              <dl>
+                <div><dt>紫外線指數</dt><dd id="weather-uv-index">—</dd></div>
+                <div><dt>空氣品質（US AQI）</dt><dd id="weather-air-index">—</dd></div>
+              </dl>
+              <p id="weather-environment-status" role="status"></p>
+            </article>
+            <article class="weather-forecast weather-tomorrow" hidden>
+              <h2 id="weather-next-heading">明日預報</h2>
+              <div class="weather-value"><img id="weather-next-icon" class="weather-icon" alt="" width="28" height="28"><strong id="weather-next-temperature"></strong></div>
+              <p class="weather-condition" id="weather-next-condition"></p>
+              <p id="weather-rain"></p>
+            </article>
+          </div>
           <p id="weather-status" class="weather-status" role="status" aria-live="polite">正在讀取天氣…</p>
-          <p class="weather-source"><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> · <span>模式估算</span> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
+          <p class="weather-source"><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a><span id="weather-environment-source" hidden> · <a href="https://atmosphere.copernicus.eu/" target="_blank" rel="noopener noreferrer">CAMS</a></span> · <span>模式估算</span> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
         </section><div class="season"><div class="flex items-center gap-4"><span id="term-current"></span><progress id="term-progress" max="100" value="0" aria-label="節氣進度"></progress><span id="term-next"></span></div><p id="term-countdown"></p></div>
       </section>
       </div>
@@ -92,10 +112,20 @@
         <label class="sr-only" for="website-catalog-search">搜尋常用網站</label>
         <div class="catalog-search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" /></svg><input id="website-catalog-search" type="search" placeholder="搜尋網站名稱或網址" autocomplete="off" /></div>
         <div id="website-catalog-categories" role="group" aria-label="網站分類"></div>
-        <div class="catalog-results-heading"><h3 id="website-catalog-section">全部網站</h3><span id="website-catalog-results"></span></div><div id="website-catalog-list" role="group" aria-label="選擇網站"></div>
+        <div class="catalog-results-heading">
+          <div class="catalog-results-info"><h3 id="website-catalog-section">全部網站</h3><span id="website-catalog-results"></span></div>
+          <div class="catalog-bulk-actions" role="group" aria-label="批次操作">
+            <div class="catalog-bulk">
+              <button id="website-catalog-select-all" type="button" aria-disabled="true" title="勾選目前結果中的所有網站"><span aria-hidden="true">✓</span> 全選</button>
+              <button id="website-catalog-deselect-all" type="button" aria-disabled="true" title="取消勾選目前結果中的所有網站"><span aria-hidden="true">−</span> 全不選</button>
+            </div>
+            <button id="website-catalog-restore" type="button" aria-disabled="true" title="復原所有未儲存的變更"><span aria-hidden="true">↶</span> 復原</button>
+          </div>
+        </div>
+        <div id="website-catalog-list" role="group" aria-label="選擇網站"></div>
         <p id="website-catalog-error" class="error" role="alert"></p>
         <div class="catalog-footer">
-          <div class="catalog-selection"><p id="website-catalog-count" role="status">已選 0 個網站</p><button id="website-catalog-clear" type="button" hidden>還原變更</button></div>
+          <p id="website-catalog-count" role="status">尚無變更</p>
           <div class="dialog-actions"><button type="button" data-close="website-catalog-dialog">取消</button><button id="website-catalog-add" type="submit" class="primary" disabled>新增捷徑</button></div>
         </div>
       </form>

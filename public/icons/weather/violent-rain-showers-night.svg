@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="moon" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#eaf3ff"/>
+      <stop offset="1" stop-color="#9b92eb"/>
+    </linearGradient>
+    <linearGradient id="cloud" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#bdcaec"/>
+      <stop offset="1" stop-color="#697fac"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 11a22 22 0 1 0 17 38c-12 0-22-9-22-21 0-6 2-12 5-17Z" fill="url(#moon)"/>
+  <path d="M61 10c1 5 2 6 7 7-5 1-6 2-7 7-1-5-2-6-7-7 5-1 6-2 7-7Z" fill="#eac47a"/>
+  <path d="M28 71c-10 0-18-7-18-17 0-9 8-17 18-17l5 1c5-12 17-20 29-20 11 0 20 5 26 13 2-1 4-1 6-1 10 0 18 7 20 16 6 2 10 7 10 13 0 7-6 12-13 12Z" fill="url(#cloud)" stroke="#7188b4" stroke-width="2"/>
+  <path d="m29 81-10 16m30-16-13 21m33-21-15 24m35-24-13 21m32-21-10 17m-46 12-4 6m20-6-4 6" fill="none" stroke="#78bbfb" stroke-linecap="round" stroke-width="6.2"/>
+  <path d="M10 80h5m95 24h9" fill="none" stroke="#8db7e9" stroke-linecap="round" stroke-width="3.4"/>
+</svg>

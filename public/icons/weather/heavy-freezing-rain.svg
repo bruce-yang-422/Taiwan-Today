@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="cloud" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#d4e9f8"/>
+      <stop offset="1" stop-color="#7e9fbd"/>
+    </linearGradient>
+    <linearGradient id="ice" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#d3fbff"/>
+      <stop offset="1" stop-color="#52b4d8"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#8cd8fc"/>
+      <stop offset="1" stop-color="#448edc"/>
+    </linearGradient>
+    <path d="M0 0c4 6 9 11 9 16a9 9 0 0 1-18 0c0-5 5-10 9-16Z" id="drop"/>
+  </defs>
+  <path d="M27 68c-10 0-18-7-18-17s8-18 18-18c2 0 4 0 6 1 5-12 15-19 27-19 11 0 20 5 25 14 2-1 5-2 8-2 11 0 19 7 21 17 6 2 10 6 10 12 0 7-6 12-13 12Z" fill="url(#cloud)" stroke="#819fc0" stroke-width="2"/>
+  <g fill="url(#water)">
+    <use href="#drop" transform="translate(27 75) scale(0.8)"/>
+    <use href="#drop" transform="translate(65 78) scale(0.95)"/>
+    <use href="#drop" transform="translate(102 74) scale(0.8)"/>
+  </g>
+  <path d="m45 83 9 12-9 13-9-13Zm40 3 9 12-9 13-9-13Z" fill="url(#ice)" stroke="#65adce" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

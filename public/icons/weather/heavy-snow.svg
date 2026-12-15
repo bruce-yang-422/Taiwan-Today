@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="cloud" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e3eff9"/>
+      <stop offset="1" stop-color="#94afce"/>
+    </linearGradient>
+    <path d="M0 -9v18m-8 -14 16 10m0 -10 -16 10" id="flake"/>
+  </defs>
+  <path d="M27 68c-10 0-18-7-18-17s8-18 18-18c2 0 4 0 6 1 5-12 15-19 27-19 11 0 20 5 25 14 2-1 5-2 8-2 11 0 19 7 21 17 6 2 10 6 10 12 0 7-6 12-13 12Z" fill="url(#cloud)" stroke="#8ca9cb" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round" stroke-width="3.4" stroke="#649dcd">
+    <use href="#flake" transform="translate(24 82) scale(0.8)"/>
+    <use href="#flake" transform="translate(46 98) scale(0.86)"/>
+    <use href="#flake" transform="translate(65 84) scale(1)"/>
+    <use href="#flake" transform="translate(86 104) scale(0.9)"/>
+    <use href="#flake" transform="translate(106 84) scale(0.8)"/>
+  </g>
+</svg>

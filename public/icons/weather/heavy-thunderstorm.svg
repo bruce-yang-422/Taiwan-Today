@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="cloud" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#abb8e2"/>
+      <stop offset="1" stop-color="#5c6e9a"/>
+    </linearGradient>
+    <linearGradient id="lightning" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff39a"/>
+      <stop offset="1" stop-color="#ffa647"/>
+    </linearGradient>
+  </defs>
+  <path d="M28 71c-10 0-18-7-18-17 0-9 8-17 18-17l5 1c5-12 17-20 29-20 11 0 20 5 26 13 2-1 4-1 6-1 10 0 18 7 20 16 6 2 10 7 10 13 0 7-6 12-13 12Z" fill="url(#cloud)" stroke="#6a7aa7" stroke-width="2"/>
+  <path d="m67 55-19 35h15l-6 29 33-42H75l12-22Z" fill="url(#lightning)" stroke="#df913b" stroke-width="1.55" stroke-linejoin="round"/>
+  <path d="m27 78-7 13m22-12-10 18m67-19-9 16m24-16-8 13" fill="none" stroke="#6bb1f1" stroke-linecap="round" stroke-width="5.4"/>
+</svg>

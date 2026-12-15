@@ -117,11 +117,12 @@ function applyPreferences() {
   googleApps.render(preferences.googleApps, preferences.showGoogleApps);
   document.documentElement.classList.toggle('dark', isDarkAppearance(preferences.appearance, media.matches));
   document.documentElement.dataset.style = preferences.style;
-  weather.setVisible(preferences.style === 'traditional');
   document.documentElement.dataset.textSize = preferences.textSize;
   concepts.setWeekStart(preferences.weekStart);
   concepts.setQuoteCategory(preferences.quoteCategory);
   concepts.setStyle(preferences.style);
+  const isFrosted = preferences.style === 'frosted';
+  weather.setVisible(preferences.style === 'traditional' || isFrosted, isFrosted);
   document.querySelector<HTMLElement>('.history-section')!.hidden = !preferences.showHistory;
   el('daily-quote').hidden = !preferences.showQuote;
   document.querySelector<HTMLElement>('.todo-note')!.hidden = !preferences.showTodos;

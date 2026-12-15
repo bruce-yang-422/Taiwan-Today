@@ -30,6 +30,21 @@ test('Google app launcher supports keyboard, dismissal and mobile layouts', asyn
   }
 });
 
+test('Frosted Calendar header controls align with the calendar window across viewport sizes', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('preferences', JSON.stringify({ style: 'frosted' })));
+  await page.goto('/newtab.html');
+  await expect(page.locator('html')).toHaveAttribute('data-style', 'frosted');
+
+  for (const width of [2560, 1440, 1024, 360]) {
+    await page.setViewportSize({ width, height: 900 });
+    const brand = (await page.locator('header .brand').boundingBox())!;
+    const actions = (await page.locator('header .header-actions').boundingBox())!;
+    const calendar = (await page.locator('.concept-shell').boundingBox())!;
+    expect(brand.x).toBeCloseTo(calendar.x, 0);
+    expect(actions.x + actions.width).toBeCloseTo(calendar.x + calendar.width, 0);
+  }
+});
+
 test('Google app order, visibility, bulk actions and reset persist and sync from settings', async ({ page, context }) => {
   await page.goto('/newtab.html');
   const other = await context.newPage();

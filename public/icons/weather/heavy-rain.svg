@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="cloud" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#c6d7f3"/>
+      <stop offset="1" stop-color="#6e8db9"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#75cbff"/>
+      <stop offset="1" stop-color="#337bd8"/>
+    </linearGradient>
+    <path d="M0 0c4 6 9 11 9 16a9 9 0 0 1-18 0c0-5 5-10 9-16Z" id="drop"/>
+  </defs>
+  <path d="M27 68c-10 0-18-7-18-17s8-18 18-18c2 0 4 0 6 1 5-12 15-19 27-19 11 0 20 5 25 14 2-1 5-2 8-2 11 0 19 7 21 17 6 2 10 6 10 12 0 7-6 12-13 12Z" fill="url(#cloud)" stroke="#7c97c3" stroke-width="2"/>
+  <g fill="url(#water)">
+    <use href="#drop" transform="translate(24 78) scale(0.8)"/>
+    <use href="#drop" transform="translate(45 86) scale(0.96)"/>
+    <use href="#drop" transform="translate(65 74) scale(1)"/>
+    <use href="#drop" transform="translate(86 88) scale(0.94)"/>
+    <use href="#drop" transform="translate(104 77) scale(0.8)"/>
+  </g>
+</svg>

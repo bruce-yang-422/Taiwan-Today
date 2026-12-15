@@ -8,13 +8,13 @@ import { getPublicData } from '../data/publicData';
 
 export function createConceptLayouts(onSelect: (date?: Date) => void) {
   const main = document.querySelector('main')!;
-  const widgets = ['.calendar-clock-group', '#search-form', '.shortcuts-section', '.history-section', '.todo-note'].map(selector => {
+  const widgets = ['.calendar-clock-group', '#search-form', '.shortcuts-section', '.history-section', '.todo-note', '#paper-weather'].map(selector => {
     const element = document.querySelector<HTMLElement>(selector)!;
     const anchor = document.createComment(`home: ${selector}`);
     element.before(anchor);
     return { element, anchor };
   });
-  const [calendar, search, shortcuts, history, todos] = widgets.map(widget => widget.element);
+  const [calendar, search, shortcuts, history, todos, weather] = widgets.map(widget => widget.element);
   const shell = document.createElement('div'); shell.className = 'concept-shell'; shell.hidden = true;
   const sidebar = document.createElement('aside'); sidebar.className = 'concept-sidebar';
   const stage = document.createElement('div'); stage.className = 'concept-stage';
@@ -33,6 +33,7 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
   const contextTrigger = document.createElement('button'); contextTrigger.type = 'button'; contextTrigger.className = 'today-context-trigger'; contextTrigger.textContent = 'i'; contextTrigger.setAttribute('aria-label', t("日期說明")); contextTrigger.setAttribute('aria-describedby', 'today-context');
   const dateSection = calendar.querySelector<HTMLElement>('.calendar')!;
   const monthView = document.createElement('section'); monthView.id = 'month-view'; monthView.setAttribute('aria-label', t("月曆"));
+  const overview = document.createElement('div'); overview.className = 'frosted-overview';
   const toolbar = document.createElement('div'); toolbar.className = 'month-toolbar';
   const title = document.createElement('h2'); title.id = 'month-view-title'; title.setAttribute('aria-live', 'polite');
   const button = (text: string, label: string, action: () => void) => {
@@ -129,7 +130,7 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
       if (currentStyle === style) return;
       currentStyle = style;
       widgets.forEach(({ element, anchor }) => anchor.after(element));
-      monthView.remove(); quote.remove(); selectionBar.remove(); selectionLabel.remove(); contextTrigger.remove(); todayContext.remove();
+      overview.remove(); monthView.remove(); quote.remove(); selectionBar.remove(); selectionLabel.remove(); contextTrigger.remove(); todayContext.remove();
       todayContext.removeAttribute('role');
       quoteHeading.textContent = isMonthStyle(style) ? t("今日語錄") : t("每日一句");
       quote.setAttribute('aria-label', quoteHeading.textContent);
@@ -146,7 +147,8 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
       } else if (style === 'frosted') {
         todayContext.setAttribute('role', 'tooltip');
         selectionBar.append(selectionLabel, contextTrigger, todayContext);
-        sidebar.append(selectionBar, calendar, todos, quote); stage.append(search, monthView, history); bottom.append(shortcuts);
+        overview.append(monthView, weather);
+        sidebar.append(selectionBar, calendar, todos, quote); stage.append(search, overview, history); bottom.append(shortcuts);
         renderMonth();
       } else if (style === 'reading') {
         sidebar.append(calendar); stage.append(quote, history, todos); bottom.append(search, shortcuts);

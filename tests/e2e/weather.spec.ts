@@ -9,11 +9,11 @@ function forecast(zone = 'Asia/Taipei') {
     daily: { time: zone === 'America/Los_Angeles' ? ['2026-10-19', '2026-10-20'] : ['2026-10-20', '2026-10-21'], weather_code: [2, 61], temperature_2m_min: [23, 22], temperature_2m_max: [28, 27], precipitation_probability_max: [10, 40] },
   };
 }
-async function prepare(page: Page) {
+async function prepare(page: Page, style = 'traditional') {
   await page.clock.install({ time: new Date('2026-10-20T00:30:00Z') });
-  await page.addInitScript(() => {
-    if (!localStorage.getItem('preferences')) localStorage.setItem('preferences', JSON.stringify({ style: 'traditional' }));
-  });
+  await page.addInitScript(style => {
+    if (!localStorage.getItem('preferences')) localStorage.setItem('preferences', JSON.stringify({ style }));
+  }, style);
 }
 async function enterGps(options: Page, newtab: Page) {
   await options.locator('#weather-location').selectOption('gps');
@@ -48,6 +48,115 @@ test('paper header, compact date details and two-day weather fit desktop and mob
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
     await page.screenshot({ path: `test-results/weather-paper-${width}.png`, fullPage: true });
   }
+});
+
+test('Frosted Calendar shows today above air quality and tomorrow, with live readings and an offline fallback', async ({ page, context }) => {
+  await prepare(page, 'frosted');
+  let isDay = 1;
+  let rainCode = 61;
+  let airOffline = false;
+  await context.route('https://api.open-meteo.com/**', route => {
+    const data = forecast();
+    data.daily.weather_code[1] = rainCode;
+    return route.fulfill({ json: { ...data, current: { ...data.current, is_day: isDay } } });
+  });
+  await context.route('https://air-quality-api.open-meteo.com/**', route => {
+    const request = new URL(route.request().url());
+    expect(request.searchParams.get('current')).toBe('uv_index,us_aqi');
+    expect(request.searchParams.get('timezone')).toBe('Asia/Taipei');
+    return airOffline ? route.abort() : route.fulfill({ json: {
+      timezone: 'Asia/Taipei', current: { time: '2026-10-20T08:30', uv_index: 2.4, us_aqi: 62 },
+    } });
+  });
+  await page.goto('/newtab.html');
+  const panel = page.getByRole('region', { name: '今日與明日天氣', exact: true });
+  await expect(panel.locator('#weather-now-temperature')).toHaveText('26°C');
+  await expect(panel.locator('#weather-next-temperature')).toHaveText('22–27°C');
+  const today = panel.locator('article').filter({ hasText: '今日即時' });
+  const tomorrow = panel.locator('article').filter({ hasText: '明日預報' });
+  const environment = panel.locator('#weather-environment');
+  await expect(environment.locator('#weather-uv-index')).toHaveText('2.4');
+  await expect(environment.locator('#weather-air-index')).toHaveText('62');
+  await expect(panel.getByRole('link', { name: 'CAMS' })).toBeVisible();
+  const todayIcon = today.locator('img');
+  const tomorrowIcon = tomorrow.locator('img');
+  await expect(todayIcon).toHaveAttribute('src', './icons/weather/partly-cloudy-day.svg');
+  await expect(tomorrowIcon).toHaveAttribute('src', './icons/weather/light-rain.svg');
+  const month = page.locator('#month-view');
+  const history = page.locator('#history-section');
+
+  for (const width of [1680, 1366, 1024, 360]) {
+    await page.setViewportSize({ width, height: 900 });
+    const calendarBox = (await month.boundingBox())!;
+    const weatherBox = (await panel.boundingBox())!;
+    const todayBox = (await today.boundingBox())!;
+    const tomorrowBox = (await tomorrow.boundingBox())!;
+    const environmentBox = (await environment.boundingBox())!;
+    const historyBox = (await history.boundingBox())!;
+    if (width >= 1200) {
+      expect(weatherBox.x).toBeGreaterThan(calendarBox.x + calendarBox.width);
+      expect(weatherBox.y).toBe(calendarBox.y);
+    } else {
+      expect(weatherBox.x).toBe(calendarBox.x);
+      expect(weatherBox.y).toBeGreaterThan(calendarBox.y + calendarBox.height);
+    }
+    expect(environmentBox.x).toBe(todayBox.x);
+    expect(tomorrowBox.x).toBeGreaterThan(environmentBox.x + environmentBox.width);
+    expect(tomorrowBox.y).toBe(environmentBox.y);
+    expect(tomorrowBox.x + tomorrowBox.width).toBeCloseTo(todayBox.x + todayBox.width, 0);
+    expect(tomorrowBox.y).toBeGreaterThan(todayBox.y + todayBox.height);
+    expect(historyBox.y).toBeGreaterThan(weatherBox.y + weatherBox.height);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+  }
+
+  isDay = 0;
+  rainCode = 63;
+  airOffline = true;
+  await panel.getByRole('button', { name: '更新天氣' }).click();
+  await expect(todayIcon).toHaveAttribute('src', './icons/weather/partly-cloudy-night.svg');
+  await expect(tomorrowIcon).toHaveAttribute('src', './icons/weather/rain.svg');
+  await expect(environment.locator('#weather-environment-status')).toHaveText('顯示上次的環境資料');
+  await expect(environment.locator('#weather-uv-index')).toHaveText('2.4');
+  for (const icon of [todayIcon, tomorrowIcon]) {
+    await expect.poll(() => icon.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
+  }
+
+  const options = await context.newPage();
+  await options.goto('/options.html');
+  await options.getByRole('radio', { name: '暗色', exact: true }).check();
+  await expect(page.locator('html')).toHaveClass(/\bdark\b/);
+  await expect(tomorrow).toBeVisible();
+  await options.locator('#calendar-style').selectOption('traditional');
+  await expect(page.locator('.calendar #paper-weather')).toBeVisible();
+  await expect(environment).toBeHidden();
+  await options.locator('#calendar-style').selectOption('frosted');
+  await expect(page.locator('.frosted-overview #paper-weather')).toBeVisible();
+  await expect(today).toContainText('26°C');
+});
+
+test('air readings retry a connection failure and identify an empty provider response', async ({ page, context }) => {
+  await prepare(page, 'frosted');
+  let airRequests = 0;
+  await context.route('https://api.open-meteo.com/**', route => route.fulfill({ json: forecast() }));
+  await context.route('https://air-quality-api.open-meteo.com/**', route => {
+    airRequests++;
+    if (airRequests === 1) return route.abort('timedout');
+    const values = airRequests === 2 ? { uv_index: null, us_aqi: null } : { uv_index: 0, us_aqi: 45 };
+    return route.fulfill({ json: { timezone: 'Asia/Taipei', current: { time: '2026-10-20T08:00', ...values } } });
+  });
+  await page.goto('/newtab.html');
+  const status = page.locator('#weather-environment-status');
+  await expect(status).toHaveText('環境資料連線失敗，稍後重試。');
+  await page.clock.fastForward(10_000);
+  await expect(status).toHaveText('資料來源暫未提供讀值');
+  await expect(page.locator('#weather-air-index')).toHaveText('—');
+  await expect(page.locator('#weather-now-temperature')).toHaveText('26°C');
+  expect(airRequests).toBe(2);
+
+  await page.getByRole('button', { name: '更新天氣' }).click();
+  await expect(page.locator('#weather-uv-index')).toHaveText('0');
+  await expect(page.locator('#weather-air-index')).toHaveText('45');
+  await expect(status).toBeEmpty();
 });
 
 test('weather refreshes after ten minutes, shares cache, persists cities and keeps stale data on error', async ({ page, context }) => {

@@ -23,6 +23,9 @@ test('categorized selection adds once, persists, handles failures and fits mobil
     const open = page.getByRole('button', { name: '常用網站', exact: true });
     const dialog = page.getByRole('dialog', { name: '常用網站', exact: true });
     const categories = dialog.getByRole('group', { name: '網站分類', exact: true });
+    const selectAll = dialog.getByRole('button', { name: '全選', exact: true });
+    const deselectAll = dialog.getByRole('button', { name: '全不選', exact: true });
+    const restore = dialog.getByRole('button', { name: '復原', exact: true });
     await expect(open).toBeEnabled();
     const center = await open.locator('.shortcut-icon').evaluate(element => {
       const outer = element.getBoundingClientRect(), inner = element.querySelector('svg')!.getBoundingClientRect();
@@ -42,6 +45,18 @@ test('categorized selection adds once, persists, handles failures and fits mobil
     for (const id of ['yahoo', 'youtube', 'chatgpt', 'gemini', 'google']) {
       await expect(dialog.locator(`input[value=${id}]`)).toBeChecked();
     }
+    await expect(dialog.locator('#website-catalog-add')).toBeDisabled();
+    await expect(restore).toBeDisabled();
+    await selectAll.focus();
+    await page.keyboard.press('Enter');
+    await expect(dialog.locator('#website-catalog-results')).toHaveText(`已勾選 ${sites.length} / ${sites.length}`);
+    await expect(selectAll).toBeDisabled();
+    await expect(selectAll).toBeFocused();
+    await deselectAll.click();
+    await expect(deselectAll).toBeDisabled();
+    await expect(dialog.locator('#website-catalog-count')).toHaveText('新增 0 個・移除 5 個');
+    await restore.click();
+    await expect(dialog.locator('#website-catalog-results')).toHaveText(`已勾選 5 / ${sites.length}`);
     await expect(dialog.locator('#website-catalog-add')).toBeDisabled();
     await categories.getByRole('button', { name: '購物與生活', exact: true }).click();
     await expect(dialog.locator('.catalog-site').first()).toContainText('蝦皮購物');
@@ -63,7 +78,7 @@ test('categorized selection adds once, persists, handles failures and fits mobil
     }
     await categories.getByRole('button', { name: '搜尋與入口', exact: true }).click();
     await dialog.locator('input[value=duckduckgo]').check();
-    await dialog.getByRole('button', { name: '還原變更', exact: true }).click();
+    await restore.click();
     await expect(dialog.locator('input[value=duckduckgo]')).not.toBeChecked();
     await expect(dialog.locator('#website-catalog-add')).toBeDisabled();
     await dialog.locator('input[value=duckduckgo]').check();
@@ -71,7 +86,7 @@ test('categorized selection adds once, persists, handles failures and fits mobil
     await dialog.locator('input[value=gmail]').check();
     await categories.getByRole('button', { name: 'AI 工具', exact: true }).click();
     await dialog.locator('input[value=claude]').check();
-    await expect(dialog.locator('#website-catalog-count')).toHaveText('已選 3 個網站');
+    await expect(dialog.locator('#website-catalog-count')).toHaveText('新增 3 個・移除 0 個');
     await categories.getByRole('button', { name: '搜尋與入口', exact: true }).click();
     await expect(dialog.locator('input[value=duckduckgo]')).toBeChecked();
     await dialog.getByRole('button', { name: '新增 3 個捷徑', exact: true }).click();
@@ -85,12 +100,14 @@ test('categorized selection adds once, persists, handles failures and fits mobil
     const search = dialog.getByRole('searchbox', { name: '搜尋常用網站' });
     await search.fill('台灣高鐵');
     await expect(dialog.locator('.catalog-site')).toHaveCount(1);
-    await dialog.locator('input[value=thsrc]').check();
+    await selectAll.click();
     await search.fill('no-matching-site');
     await expect(dialog.locator('.catalog-empty')).toBeVisible();
-    await expect(dialog.locator('#website-catalog-count')).toHaveText('已選 1 個網站');
+    await expect(selectAll).toBeDisabled();
+    await expect(deselectAll).toBeDisabled();
+    await expect(dialog.locator('#website-catalog-count')).toHaveText('新增 1 個・移除 0 個');
     await page.keyboard.press('Escape'); await open.click();
-    await expect(dialog.locator('#website-catalog-count')).toHaveText('已選 0 個網站');
+    await expect(dialog.locator('#website-catalog-count')).toHaveText('尚無變更');
     expect(await dialog.locator('#website-catalog-list').evaluate(element => element.scrollTop)).toBe(0);
     await dialog.locator('input[value=thsrc]').check();
     await page.evaluate(() => {
@@ -116,11 +133,15 @@ test('categorized selection adds once, persists, handles failures and fits mobil
     await open.click();
     await expect(dialog.locator('input[value=yahoo]')).toBeChecked();
     await dialog.locator('input[value=yahoo]').uncheck();
-    await dialog.getByRole('button', { name: '還原變更', exact: true }).click();
+    await restore.click();
     await expect(dialog.locator('input[value=yahoo]')).toBeChecked();
     await expect(dialog.locator('#website-catalog-add')).toBeDisabled();
-    await dialog.locator('input[value=yahoo]').uncheck();
-    await dialog.locator('input[value=bing]').check();
+    await categories.getByRole('button', { name: '搜尋與入口', exact: true }).click();
+    await search.fill('tw.yahoo.com');
+    await deselectAll.click();
+    await search.fill('bing.com');
+    await selectAll.click();
+    await search.fill('');
     await categories.getByRole('button', { name: 'AI 工具', exact: true }).click();
     await expect(dialog.locator('#website-catalog-count')).toHaveText('新增 1 個・移除 1 個');
     await page.evaluate(() => {

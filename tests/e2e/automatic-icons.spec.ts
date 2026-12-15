@@ -15,7 +15,8 @@ test('extension uses Chrome favicons, preserves cached icons and blocks arbitrar
     const secondIcon = (await readFile('public/icons/taiwan-today.png')).toString('base64');
     const websiteRequests: string[] = [];
     await context.route('https://**/*', route => {
-      if (new URL(route.request().url()).hostname === 'api.open-meteo.com') return route.fulfill({ json: { permitted: true } });
+      const hostname = new URL(route.request().url()).hostname;
+      if (hostname === 'api.open-meteo.com' || hostname === 'air-quality-api.open-meteo.com') return route.fulfill({ json: { permitted: true } });
       websiteRequests.push(route.request().url()); return route.abort();
     });
     // Supply controlled Chrome favicon results, retaining the real default-icon endpoint.
@@ -37,9 +38,10 @@ test('extension uses Chrome favicons, preserves cached icons and blocks arbitrar
     await page.goto('chrome://newtab/');
     await expect(page.getByRole('button', { name: '新增捷徑', exact: true })).toBeEnabled();
     const manifest = await page.evaluate(() => chrome.runtime.getManifest());
-    expect(manifest.host_permissions).toEqual(['https://api.open-meteo.com/*']);
+    expect(manifest.host_permissions).toEqual(['https://api.open-meteo.com/*', 'https://air-quality-api.open-meteo.com/*']);
     expect(manifest.optional_host_permissions).toEqual(['https://raw.githubusercontent.com/*']);
     expect(await page.evaluate(async () => (await (await fetch('https://api.open-meteo.com/v1/forecast?latitude=25&longitude=121')).json()).permitted)).toBe(true);
+    expect(await page.evaluate(async () => (await (await fetch('https://air-quality-api.open-meteo.com/v1/air-quality?latitude=25&longitude=121')).json()).permitted)).toBe(true);
     expect(await page.evaluate(() => chrome.permissions.contains({ origins:['https://example.com/*'] }))).toBe(false);
     expect(await page.evaluate(async () => {
       try { await fetch('https://example.com/'); return 'allowed'; } catch { return 'blocked'; }

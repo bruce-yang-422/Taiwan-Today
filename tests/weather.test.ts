@@ -1,7 +1,8 @@
 import { afterEach, describe, expect, it } from 'vitest';
+import { readdirSync } from 'node:fs';
 import { calendarDate, calendarNoon, calendarTimezone, clockTimezone, defaultContext, setCalendarContext, setGpsTimezone } from '../src/calendar/context';
 import { dailyCalendar } from '../src/calendar/dailyCalendar';
-import { cities, conditions, coordinates, freshWeather, locationKey, parseLocation, parseWeather, WEATHER_INTERVAL, weatherUrl } from '../src/weather/weather';
+import { cities, conditions, coordinates, freshWeather, locationKey, parseAirQuality, parseLocation, parseWeather, WEATHER_INTERVAL, weatherUrl } from '../src/weather/weather';
 
 afterEach(() => { setCalendarContext(defaultContext); setGpsTimezone(undefined); });
 const now = Date.parse('2026-10-20T08:00:00Z');
@@ -10,6 +11,16 @@ const payload = () => ({ timezone: 'Asia/Taipei', current_units: { temperature_2
   daily: { time: ['2026-10-20', '2026-10-21'], weather_code: [2, 61], temperature_2m_min: [23, 22], temperature_2m_max: [28, 27], precipitation_probability_max: [10, 40] } });
 
 describe('weather data', () => {
+  it('gives each Open-Meteo weather code its own packaged SVG', () => {
+    expect(Object.keys(conditions).map(Number)).toEqual([
+      0, 1, 2, 3, 45, 48, 51, 53, 55, 56, 57, 61, 63, 65, 66, 67,
+      71, 73, 75, 77, 80, 81, 82, 85, 86, 95, 96, 97, 99,
+    ]);
+    const icons = Object.values(conditions).flatMap(({ icon, nightIcon }) => nightIcon ? [icon, nightIcon] : [icon]);
+    expect(new Set(icons).size).toBe(icons.length);
+    expect(readdirSync(new URL('../public/icons/weather/', import.meta.url)).sort())
+      .toEqual(icons.map(icon => `${icon}.svg`).sort());
+  });
   it('supports 22 distinct Taiwan counties/cities and valid manually entered GPS coordinates', () => {
     expect(cities).toHaveLength(22);
     expect(new Set(cities.map(city => city.id)).size).toBe(22);
@@ -54,6 +65,16 @@ describe('weather data', () => {
     expect(freshWeather(value, now + WEATHER_INTERVAL)).toBe(false);
     value.fetchedAt = Date.parse('2026-10-20T15:58:00Z');
     expect(freshWeather(value, Date.parse('2026-10-20T16:01:00Z'))).toBe(false);
+  });
+  it('keeps zero UV distinct from unavailable readings and rejects readings for the wrong location', () => {
+    const cache = { key: 'taipei', fetchedAt: now, payload: { timezone: 'Asia/Taipei',
+      current: { time: '2026-10-20T16:00', uv_index: 0, us_aqi: null } } };
+    expect(parseAirQuality(cache, 'taipei')).toMatchObject({ uvIndex: 0, aqi: null, date: '2026-10-20' });
+    expect(parseAirQuality({ ...cache, payload: { ...cache.payload, current: { ...cache.payload.current, uv_index: null } } }, 'taipei'))
+      .toMatchObject({ uvIndex: null, aqi: null });
+    expect(parseAirQuality(cache, 'tokyo')).toBeUndefined();
+    cache.payload.current.uv_index = -1;
+    expect(parseAirQuality(cache, 'taipei')).toBeUndefined();
   });
 });
 

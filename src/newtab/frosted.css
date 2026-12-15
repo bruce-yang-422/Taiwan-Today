@@ -5,6 +5,8 @@
    frosted popovers/sheets, and a floating glass Dock with neighbor wave lift. */
 
 :root[data-style=frosted] {
+  --frosted-window-max-width:1520px;
+  --frosted-window-gutter:24px;
   --frosted-red:#c82820;
   --frosted-red-soft:#faeae9;
   --frosted-red-ink:#8f1b15;
@@ -161,7 +163,8 @@
   width:100%;
   max-width:none;
   margin:0;
-  padding:0 20px;
+  padding-block:0;
+  padding-inline:max(var(--frosted-window-gutter),calc((100% - var(--frosted-window-max-width)) / 2));
   height:38px;
   background:var(--frosted-menubar);
   backdrop-filter:blur(28px) saturate(190%);
@@ -285,8 +288,8 @@
 
 /* Desktop Workspace Container */
 [data-style=frosted] main {
-  width:calc(100% - 48px);
-  max-width:1520px;
+  width:calc(100% - 2 * var(--frosted-window-gutter));
+  max-width:var(--frosted-window-max-width);
   margin:18px auto 0;
   padding:0;
   text-align:left;
@@ -815,9 +818,21 @@
   transform:scale(.92);
 }
 
-[data-style=frosted] #month-view,
+[data-style=frosted] .frosted-overview,
 [data-style=frosted] .concept-stage .history-section {
   padding-inline:24px;
+}
+
+[data-style=frosted] .frosted-overview {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:16px;
+}
+
+@media(min-width:1200px) {
+  [data-style=frosted] .frosted-overview {
+    grid-template-columns:minmax(0,2fr) minmax(0,1fr);
+  }
 }
 
 /* Calendar Toolbar: Bold SF Month Title Left, Tactile Segmented < | Today | > Right */
@@ -1381,7 +1396,7 @@
   [data-style=frosted] .concept-stage .search {
     padding:6px 18px;
   }
-  [data-style=frosted] #month-view,
+  [data-style=frosted] .frosted-overview,
   [data-style=frosted] .concept-stage .history-section {
     padding-inline:18px;
   }
@@ -1473,8 +1488,8 @@
 
 /* Tablet Layout */
 @media(max-width:1099px) {
-  [data-style=frosted] main {
-    width:calc(100% - 32px);
+  :root[data-style=frosted] {
+    --frosted-window-gutter:16px;
   }
   [data-style=frosted] .concept-shell {
     grid-template-columns:284px minmax(0,1fr);
@@ -1482,7 +1497,7 @@
   [data-style=frosted] .concept-sidebar {
     padding:14px;
   }
-  [data-style=frosted] #month-view,
+  [data-style=frosted] .frosted-overview,
   [data-style=frosted] .concept-stage .history-section {
     padding-inline:16px;
   }
@@ -1505,12 +1520,14 @@
 }
 
 @media(max-width:699px) {
+  :root[data-style=frosted] {
+    --frosted-window-gutter:10px;
+  }
   [data-style=frosted] header {
     height:auto;
-    padding:8px 12px;
+    padding-block:8px;
   }
   [data-style=frosted] main {
-    width:calc(100% - 20px);
     margin-top:10px;
   }
   [data-style=frosted] .concept-shell {
@@ -1519,7 +1536,7 @@
   [data-style=frosted] .concept-stage {
     padding-bottom:16px;
   }
-  [data-style=frosted] #month-view,
+  [data-style=frosted] .frosted-overview,
   [data-style=frosted] .concept-stage .history-section {
     padding-inline:12px;
   }

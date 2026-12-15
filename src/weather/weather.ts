@@ -39,17 +39,36 @@ export function weatherUrl(location: WeatherLocation) {
   return `https://api.open-meteo.com/v1/forecast?${params}`;
 }
 
-export const conditions: Record<number, { name: string; symbol: string }> = {
-  0: { name: '晴', symbol: '☀' }, 1: { name: '晴時多雲', symbol: '🌤' }, 2: { name: '多雲', symbol: '⛅' }, 3: { name: '陰', symbol: '☁' },
-  45: { name: '霧', symbol: '🌫' }, 48: { name: '霧淞', symbol: '🌫' },
-  51: { name: '小毛毛雨', symbol: '🌦' }, 53: { name: '毛毛雨', symbol: '🌦' }, 55: { name: '強毛毛雨', symbol: '🌧' },
-  56: { name: '小凍毛毛雨', symbol: '🌧' }, 57: { name: '強凍毛毛雨', symbol: '🌧' },
-  61: { name: '小雨', symbol: '🌦' }, 63: { name: '中雨', symbol: '🌧' }, 65: { name: '大雨', symbol: '🌧' },
-  66: { name: '小凍雨', symbol: '🌧' }, 67: { name: '強凍雨', symbol: '🌧' },
-  71: { name: '小雪', symbol: '🌨' }, 73: { name: '中雪', symbol: '🌨' }, 75: { name: '大雪', symbol: '❄' }, 77: { name: '雪粒', symbol: '❄' },
-  80: { name: '小陣雨', symbol: '🌦' }, 81: { name: '陣雨', symbol: '🌧' }, 82: { name: '強陣雨', symbol: '🌧' },
-  85: { name: '小陣雪', symbol: '🌨' }, 86: { name: '強陣雪', symbol: '🌨' },
-  95: { name: '雷雨', symbol: '⛈' }, 96: { name: '雷雨伴小冰雹', symbol: '⛈' }, 97: { name: '強雷雨', symbol: '⛈' }, 99: { name: '雷雨伴大冰雹', symbol: '⛈' },
+export const conditions: Record<number, { name: string; icon: string; nightIcon?: string }> = {
+  0: { name: '晴', icon: 'clear-day', nightIcon: 'clear-night' },
+  1: { name: '晴時多雲', icon: 'mainly-clear-day', nightIcon: 'mainly-clear-night' },
+  2: { name: '多雲', icon: 'partly-cloudy-day', nightIcon: 'partly-cloudy-night' },
+  3: { name: '陰', icon: 'overcast' },
+  45: { name: '霧', icon: 'fog' },
+  48: { name: '霧淞', icon: 'rime-fog' },
+  51: { name: '小毛毛雨', icon: 'drizzle' },
+  53: { name: '毛毛雨', icon: 'moderate-drizzle' },
+  55: { name: '強毛毛雨', icon: 'dense-drizzle' },
+  56: { name: '小凍毛毛雨', icon: 'light-freezing-drizzle' },
+  57: { name: '強凍毛毛雨', icon: 'dense-freezing-drizzle' },
+  61: { name: '小雨', icon: 'light-rain' },
+  63: { name: '中雨', icon: 'rain' },
+  65: { name: '大雨', icon: 'heavy-rain' },
+  66: { name: '小凍雨', icon: 'freezing-rain' },
+  67: { name: '強凍雨', icon: 'heavy-freezing-rain' },
+  71: { name: '小雪', icon: 'light-snow' },
+  73: { name: '中雪', icon: 'snow' },
+  75: { name: '大雪', icon: 'heavy-snow' },
+  77: { name: '雪粒', icon: 'snow-grains' },
+  80: { name: '小陣雨', icon: 'showers', nightIcon: 'showers-night' },
+  81: { name: '陣雨', icon: 'rain-showers', nightIcon: 'rain-showers-night' },
+  82: { name: '強陣雨', icon: 'violent-rain-showers', nightIcon: 'violent-rain-showers-night' },
+  85: { name: '小陣雪', icon: 'light-snow-showers' },
+  86: { name: '強陣雪', icon: 'heavy-snow-showers' },
+  95: { name: '雷雨', icon: 'thunderstorm' },
+  96: { name: '雷雨伴小冰雹', icon: 'hail' },
+  97: { name: '強雷雨', icon: 'heavy-thunderstorm' },
+  99: { name: '雷雨伴大冰雹', icon: 'heavy-hail' },
 };
 
 export interface WeatherSnapshot {
@@ -58,6 +77,10 @@ export interface WeatherSnapshot {
   tomorrow: { date: string; minimum: number; maximum: number; code: number; rain: number | null };
 }
 export interface WeatherCache { key: string; fetchedAt: number; payload: unknown }
+export type AirQualitySnapshot = Pick<WeatherSnapshot, 'key' | 'fetchedAt' | 'timezone' | 'date'> & {
+  uvIndex: number | null;
+  aqi: number | null;
+};
 const numeric = (value: unknown, min: number, max: number): value is number => typeof value === 'number' && Number.isFinite(value) && value >= min && value <= max;
 const date = (value: unknown): value is string => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && new Date(`${value}T00:00:00Z`).toISOString().slice(0, 10) === value;
 export function localDate(timezone: string, now = Date.now()) {
@@ -83,15 +106,40 @@ export function parseWeather(cache: unknown, key: string): WeatherSnapshot | und
       tomorrow: { date: daily.time[1], minimum, maximum, code: daily.weather_code[1], rain } };
   } catch { return; }
 }
-export function freshWeather(snapshot: WeatherSnapshot, now = Date.now()) {
+export function parseAirQuality(cache: unknown, key: string): AirQualitySnapshot | undefined {
+  try {
+    const { key: cachedKey, fetchedAt, payload } = cache as WeatherCache;
+    const { timezone, current } = payload as { timezone: string; current: Record<string, unknown> };
+    if (cachedKey !== key || !numeric(fetchedAt, 0, Number.MAX_SAFE_INTEGER) || typeof timezone !== 'string') return;
+    localDate(timezone);
+    if (typeof current.time !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?$/.test(current.time)) return;
+    const day = current.time.slice(0, 10);
+    if (!date(day)) return;
+    const uvIndex = numeric(current.uv_index, 0, 100) ? current.uv_index : null;
+    const aqi = numeric(current.us_aqi, 0, Number.MAX_SAFE_INTEGER) ? current.us_aqi : null;
+    if (uvIndex === null && aqi === null && (current.uv_index !== null || current.us_aqi !== null)) return;
+    return { key, fetchedAt, timezone, date: day, uvIndex, aqi };
+  } catch { return; }
+}
+export function freshWeather(snapshot: Pick<WeatherSnapshot, 'date' | 'timezone' | 'fetchedAt'>, now = Date.now()) {
   return now >= snapshot.fetchedAt && now - snapshot.fetchedAt < WEATHER_INTERVAL && localDate(snapshot.timezone, now) === snapshot.date;
 }
-export async function fetchWeather(location: WeatherLocation, signal: AbortSignal): Promise<WeatherCache> {
-  const response = await fetch(weatherUrl(location), { signal: AbortSignal.any([signal, AbortSignal.timeout(10_000)]),
+async function fetchModelData(location: WeatherLocation, url: URL | string, signal: AbortSignal): Promise<WeatherCache> {
+  const response = await fetch(url, { signal: AbortSignal.any([signal, AbortSignal.timeout(10_000)]),
     credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store', redirect: 'error' });
   if (!response.ok) throw new Error('Weather request failed');
-  const cache = { key: locationKey(location), fetchedAt: Date.now(), payload: await response.json() };
+  return { key: locationKey(location), fetchedAt: Date.now(), payload: await response.json() };
+}
+export async function fetchWeather(location: WeatherLocation, signal: AbortSignal): Promise<WeatherCache> {
+  const cache = await fetchModelData(location, weatherUrl(location), signal);
   const snapshot = parseWeather(cache, cache.key);
   if (!snapshot || !freshWeather(snapshot)) throw new Error('Invalid weather response');
   return cache;
+}
+export async function fetchAirQuality(location: WeatherLocation, signal: AbortSignal): Promise<WeatherCache> {
+  const { latitude, longitude } = coordinates(location);
+  const url = new URL('https://air-quality-api.open-meteo.com/v1/air-quality');
+  url.search = new URLSearchParams({ latitude: String(latitude), longitude: String(longitude),
+    current: 'uv_index,us_aqi', forecast_days: '1', timezone: location.kind === 'city' ? 'Asia/Taipei' : 'auto' }).toString();
+  return fetchModelData(location, url, signal);
 }

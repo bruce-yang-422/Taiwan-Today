@@ -2,6 +2,7 @@ import { getLocale, t } from '../i18n';
 import { getCalendarContext, setGpsTimezone } from '../calendar/context';
 import { extensionStorage, readStorage, writeStorage } from '../shortcuts/storage';
 import { cities, cityTown, conditions, coordinates, defaultLocation, fetchWeather, freshWeather, localDate, locationKey, parseLocation, parseWeather, WEATHER_INTERVAL, type WeatherLocation, type WeatherSnapshot } from '../weather/weather';
+import { initializeAirQualityDisplay } from './airQuality';
 
 function formatLocationName(location: WeatherLocation) {
   if (location.kind === 'city') {
@@ -16,9 +17,11 @@ export function initializeWeatherDisplay() {
   const panel = el('paper-weather');
   const status = el('weather-status');
   const refreshButton = el<HTMLButtonElement>('weather-refresh');
+  const airQuality = initializeAirQualityDisplay();
+  const forecastCards = panel.querySelectorAll<HTMLElement>('.weather-forecast');
   let location: WeatherLocation = defaultLocation;
   let snapshot: WeatherSnapshot | undefined;
-  let ready = false, visible = false, running = false, revision = 0;
+  let ready = false, visible = false, showEnvironment = false, running = false, revision = 0;
   let timer: ReturnType<typeof setTimeout> | undefined;
   let controller: AbortController | undefined;
 
@@ -35,14 +38,18 @@ export function initializeWeatherDisplay() {
     const coordinate = el('weather-coordinate');
     coordinate.hidden = location.kind !== 'gps';
     coordinate.textContent = location.kind === 'gps' ? `${location.latitude}, ${location.longitude}` : '';
-    el('weather-days').hidden = !snapshot;
+    el('weather-days').hidden = !snapshot && !showEnvironment;
+    el('weather-environment').hidden = !showEnvironment;
+    el('weather-environment-source').hidden = !showEnvironment;
+    forecastCards.forEach(card => { card.hidden = !snapshot; });
     if (!snapshot) return;
     const currentDay = localDate(snapshot.timezone);
-    panel.querySelectorAll('.weather-days h2')[0].textContent = snapshot.date === currentDay ? t('今日即時') : snapshot.date;
-    panel.querySelectorAll('.weather-days h2')[1].textContent = snapshot.date === currentDay ? t('明日預報') : snapshot.tomorrow.date;
+    el('weather-now-heading').textContent = snapshot.date === currentDay ? t('今日即時') : snapshot.date;
+    el('weather-next-heading').textContent = snapshot.date === currentDay ? t('明日預報') : snapshot.tomorrow.date;
     const current = conditions[snapshot.current.code], tomorrow = conditions[snapshot.tomorrow.code];
-    el('weather-now-icon').textContent = snapshot.current.code === 0 && !snapshot.current.isDay ? '☾' : current.symbol;
-    el('weather-next-icon').textContent = tomorrow.symbol;
+    const currentIcon = snapshot.current.isDay ? current.icon : current.nightIcon ?? current.icon;
+    el<HTMLImageElement>('weather-now-icon').src = `./icons/weather/${currentIcon}.svg`;
+    el<HTMLImageElement>('weather-next-icon').src = `./icons/weather/${tomorrow.icon}.svg`;
     el('weather-now-temperature').textContent = `${Math.round(snapshot.current.temperature)}°C`;
     el('weather-next-temperature').textContent = `${Math.round(snapshot.tomorrow.minimum)}–${Math.round(snapshot.tomorrow.maximum)}°C`;
     el('weather-now-condition').textContent = t(current.name);
@@ -91,7 +98,7 @@ export function initializeWeatherDisplay() {
     }
   }
 
-  refreshButton.addEventListener('click', () => void refresh(true));
+  refreshButton.addEventListener('click', () => { void refresh(true); void airQuality.refresh(true); });
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) cancel(); else void refresh();
   });
@@ -103,13 +110,18 @@ export function initializeWeatherDisplay() {
 
   async function loadLocation() {
     cancel(); ready = false;
+    airQuality.setLocation(undefined);
     const token = revision;
-    try { location = parseLocation(await readStorage('weatherLocation')) ?? defaultLocation; } catch { location = defaultLocation; }
+    let nextLocation = defaultLocation;
+    try { nextLocation = parseLocation(await readStorage('weatherLocation')) ?? defaultLocation; } catch { /* Use the default location. */ }
     if (token !== revision) return;
-    snapshot = undefined;
-    try { snapshot = parseWeather(await readStorage('weatherCache'), locationKey(location)); } catch { /* No cached data. */ }
+    let cached: WeatherSnapshot | undefined;
+    try { cached = parseWeather(await readStorage('weatherCache'), locationKey(nextLocation)); } catch { /* No cached data. */ }
     if (token !== revision) return;
+    location = nextLocation;
+    snapshot = cached;
     setGpsTimezone(snapshot?.timezone); ready = true;
+    if (showEnvironment) airQuality.setLocation(location);
     if (snapshot && freshWeather(snapshot)) showTimestamp();
     else status.textContent = snapshot ? t('顯示上次天氣，等待更新。') : t('正在讀取天氣…');
     render(); void refresh();
@@ -120,9 +132,12 @@ export function initializeWeatherDisplay() {
   void loadLocation();
 
   return {
-    setVisible(value: boolean) {
-      if (visible === value) return;
+    setVisible(value: boolean, environment: boolean) {
+      if (visible === value && showEnvironment === environment) return;
       visible = value; panel.hidden = !value;
+      showEnvironment = environment;
+      airQuality.setLocation(ready && environment ? location : undefined);
+      render();
       if (!needsWeather()) cancel(); else void refresh();
     },
   };

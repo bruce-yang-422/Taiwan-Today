@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="cloud" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f1faff"/>
+      <stop offset="1" stop-color="#acd0e2"/>
+    </linearGradient>
+    <linearGradient id="ice" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#d5fbff"/>
+      <stop offset="1" stop-color="#75bcd9"/>
+    </linearGradient>
+  </defs>
+  <path d="M29 70c-10 0-18-7-18-17s8-18 18-18l6 1c4-13 15-22 29-22 15 0 27 10 30 24 10 0 17 7 17 16 0 9-7 16-16 16Z" fill="url(#cloud)" stroke="#92b4d1" stroke-width="2"/>
+  <path d="m33 82-3 6m25-4-3 6m43-7-3 6m-8 10-3 6" fill="none" stroke="#74b7e8" stroke-linecap="round" stroke-width="4.7"/>
+  <path d="m72 79 5 7-5 7-5-7Zm-28 16 5 7-5 7-5-7Z" fill="url(#ice)" stroke="#73b6d3" stroke-width="1.4" stroke-linejoin="round"/>
+</svg>
