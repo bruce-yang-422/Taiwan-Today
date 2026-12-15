@@ -389,15 +389,68 @@ button, input, select { font: inherit; color: inherit; }
   gap: 10px;
   align-items: center;
   margin-top: 14px;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--soft);
 }
-#google-apps-filter { flex: 1 1 220px; max-width: 340px; }
-.google-apps-toolbar-actions { display: flex; gap: 8px; flex-shrink: 0; }
+#google-apps-filter {
+  flex: 1 1 190px;
+  min-height: 42px;
+  padding-block: 8px;
+}
+#google-apps-filter::placeholder { color: var(--muted); opacity: 1; }
+.google-apps-toolbar-actions {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  justify-content: space-between;
+  align-items: center;
+}
+.google-apps-bulk {
+  display: flex;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--paper);
+}
 .google-apps-toolbar-actions button,
 .options-secondary-button,
 .options-secondary-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+}
+.google-apps-toolbar-actions button {
+  position: relative;
+  gap: 5px;
+  min-height: 40px;
+  padding: 5px 10px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--reading-small);
+  font-weight: 600;
+  cursor: pointer;
+}
+.google-apps-toolbar-actions button span { font-size: 1.2em; line-height: 1; }
+.google-apps-bulk button + button { border-inline-start-color: var(--line); border-start-start-radius: 0; border-end-start-radius: 0; }
+.google-apps-bulk button:first-child { border-start-end-radius: 0; border-end-end-radius: 0; }
+.google-apps-toolbar-actions button:focus-visible { z-index: 1; }
+.google-apps-toolbar-actions button[aria-disabled="false"]:hover { background: var(--accent-soft); color: var(--accent); }
+.google-apps-toolbar-actions button[aria-disabled="true"] { color: var(--muted); opacity: .7; cursor: not-allowed; }
+.google-apps-toolbar-actions > button { color: var(--muted); }
+#google-apps-settings-status:empty { margin: 0; }
+#google-apps-settings-status { color: var(--ink); }
+
+@media (max-width: 480px) {
+  .google-apps-toolbar-actions { column-gap: 8px; }
+  .google-apps-toolbar-actions button { padding-inline: 7px; }
+}
+
+.options-secondary-button,
+.options-secondary-link {
   padding: 8px 14px;
   border: 1px solid var(--line);
   border-radius: 10px;
@@ -408,7 +461,6 @@ button, input, select { font: inherit; color: inherit; }
   text-decoration: none;
   cursor: pointer;
 }
-.google-apps-toolbar-actions button:hover:not(:disabled),
 .options-secondary-button:hover:not(:disabled),
 .options-secondary-link:hover { border-color: var(--accent); color: var(--accent); }
 .options-primary-button {

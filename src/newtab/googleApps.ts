@@ -94,16 +94,19 @@ export function initializeGoogleAppsSettings(save: (apps: GoogleAppSetting[]) =>
   const emptyNote = document.getElementById('google-apps-settings-empty')!;
   const filterInput = document.getElementById('google-apps-filter') as HTMLInputElement;
   const enableAllButton = document.getElementById('google-apps-enable-all') as HTMLButtonElement;
+  const disableAllButton = document.getElementById('google-apps-disable-all') as HTMLButtonElement;
   const resetButton = document.getElementById('google-apps-reset') as HTMLButtonElement;
   const statusNote = document.getElementById('google-apps-settings-status')!;
 
   const serviceById = new Map<string, (typeof googleServices)[number]>(googleServices.map(service => [service.id, service]));
-  let current: GoogleAppSetting[] = normalizeGoogleApps(undefined);
+  const defaults = normalizeGoogleApps(undefined);
+  let current = defaults;
   let draggingId: string | null = null;
 
-  async function commit(next: GoogleAppSetting[], focusId?: string) {
+  async function commit(next: GoogleAppSetting[], focusId?: string, successMessage = '') {
+    statusNote.textContent = '';
     const ok = await save(next);
-    statusNote.textContent = ok ? '' : t("設定無法儲存，請稍後重試。");
+    statusNote.textContent = ok ? successMessage : t("設定無法儲存，請稍後重試。");
     if (focusId) {
       const target = document.getElementById(focusId) as HTMLElement | null;
       if (target && !(target as HTMLButtonElement).disabled) target.focus();
@@ -180,8 +183,7 @@ export function initializeGoogleAppsSettings(save: (apps: GoogleAppSetting[]) =>
         button.addEventListener('click', async () => {
           const next = current.map(item => ({ ...item }));
           [next[index], next[index + delta]] = [next[index + delta], next[index]];
-          const ok = await save(next);
-          statusNote.textContent = ok ? '' : t("設定無法儲存，請稍後重試。");
+          await commit(next);
           const replacement = document.getElementById(button.id) as HTMLButtonElement | null;
           (replacement && !replacement.disabled ? replacement : document.getElementById(check.id))?.focus();
         });
@@ -219,19 +221,35 @@ export function initializeGoogleAppsSettings(save: (apps: GoogleAppSetting[]) =>
     emptyNote.hidden = visibleCount > 0;
   }
 
+  function updateToolbar() {
+    const enabledCount = current.filter(item => item.enabled).length;
+    const atDefaults = current.every((item, index) =>
+      item.id === defaults[index].id && item.enabled === defaults[index].enabled);
+    summary.textContent = t("已開啟 {0} / {1} 項", [enabledCount, current.length]);
+    enableAllButton.setAttribute('aria-disabled', String(fieldset.disabled || enabledCount === current.length));
+    disableAllButton.setAttribute('aria-disabled', String(fieldset.disabled || enabledCount === 0));
+    resetButton.setAttribute('aria-disabled', String(fieldset.disabled || atDefaults));
+  }
+
   function render(apps: readonly GoogleAppSetting[]) {
     current = normalizeGoogleApps(apps);
-    const enabledCount = current.filter(item => item.enabled).length;
-    summary.textContent = t("已開啟 {0} / {1} 項", [enabledCount, current.length]);
+    updateToolbar();
     renderList();
   }
 
   filterInput.addEventListener('input', renderList);
-  enableAllButton.addEventListener('click', () => {
-    void commit(current.map(item => ({ ...item, enabled: true })));
-  });
+  for (const [button, enabled, message] of [
+    [enableAllButton, true, "已開啟所有 Google 應用程式。"],
+    [disableAllButton, false, "已取消勾選所有 Google 應用程式。"],
+  ] as const) {
+    button.addEventListener('click', () => {
+      if (button.getAttribute('aria-disabled') === 'true') return;
+      void commit(current.map(item => ({ ...item, enabled })), undefined, t(message));
+    });
+  }
   resetButton.addEventListener('click', () => {
-    void commit(normalizeGoogleApps(undefined));
+    if (resetButton.getAttribute('aria-disabled') === 'true') return;
+    void commit(defaults, undefined, t("已恢復 Google 應用程式的預設顯示與排序。"));
   });
 
   render(current);
@@ -239,8 +257,7 @@ export function initializeGoogleAppsSettings(save: (apps: GoogleAppSetting[]) =>
     render,
     setDisabled(disabled: boolean) {
       fieldset.disabled = disabled;
-      enableAllButton.disabled = disabled;
-      resetButton.disabled = disabled;
+      updateToolbar();
     },
   };
 }

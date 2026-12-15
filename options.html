@@ -203,16 +203,20 @@
                 <label class="sr-only" for="google-apps-filter">搜尋 Google 服務</label>
                 <input id="google-apps-filter" type="search" placeholder="搜尋 Google 服務" autocomplete="off" />
                 <div class="google-apps-toolbar-actions">
-                  <button type="button" id="google-apps-enable-all" disabled>全部開啟</button>
-                  <button type="button" id="google-apps-reset" disabled>恢復預設</button>
+                  <div class="google-apps-bulk" role="group" aria-label="批次顯示設定" aria-describedby="google-apps-toolbar-note">
+                    <button type="button" id="google-apps-enable-all" aria-disabled="true"><span aria-hidden="true">✓</span>全部開啟</button>
+                    <button type="button" id="google-apps-disable-all" aria-disabled="true"><span aria-hidden="true">−</span>全部取消</button>
+                  </div>
+                  <button type="button" id="google-apps-reset" aria-disabled="true" aria-describedby="google-apps-toolbar-note"><span aria-hidden="true">↺</span>恢復預設</button>
                 </div>
               </div>
+              <p id="google-apps-toolbar-note" class="settings-note">批次操作套用至所有服務。恢復預設會同時還原顯示設定與排序。</p>
+              <p id="google-apps-settings-status" class="settings-note" role="status"></p>
               <fieldset id="google-apps-settings-fieldset" disabled>
                 <legend class="sr-only">Google 應用程式排序與顯示</legend>
                 <ol id="google-apps-settings-list"></ol>
                 <p id="google-apps-settings-empty" class="settings-note" hidden>找不到符合的 Google 服務。</p>
               </fieldset>
-              <p id="google-apps-settings-status" class="settings-note" role="status" aria-live="polite"></p>
             </div>
           </section>
 

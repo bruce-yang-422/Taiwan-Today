@@ -30,7 +30,7 @@ test('Google app launcher supports keyboard, dismissal and mobile layouts', asyn
   }
 });
 
-test('Google apps order, per-app toggles, master switch and reset persist and sync from backend', async ({ page, context }) => {
+test('Google app order, visibility, bulk actions and reset persist and sync from settings', async ({ page, context }) => {
   await page.goto('/newtab.html');
   const other = await context.newPage();
   await other.goto('/newtab.html');
@@ -41,7 +41,15 @@ test('Google apps order, per-app toggles, master switch and reset persist and sy
   ]);
   await options.waitForLoadState('domcontentloaded');
   await options.getByRole('tab', { name: 'Google 應用程式', exact: true }).click();
-  await expect(options.locator('#google-apps-settings-summary')).toHaveText('已開啟 41 / 41 項');
+  const enableAll = options.getByRole('button', { name: '全部開啟', exact: true });
+  const disableAll = options.getByRole('button', { name: '全部取消', exact: true });
+  const reset = options.getByRole('button', { name: '恢復預設', exact: true });
+  const summary = options.locator('#google-apps-settings-summary');
+  const status = options.locator('#google-apps-settings-status');
+  await expect(enableAll).toBeDisabled();
+  await expect(disableAll).toBeEnabled();
+  await expect(reset).toBeDisabled();
+  await expect(summary).toHaveText('已開啟 41 / 41 項');
   await expect(options.locator('#google-apps-settings-list li .order-index').first()).toHaveText('1');
   await expect(options.locator('#google-apps-settings-list li .order-index').last()).toHaveText('41');
 
@@ -88,13 +96,39 @@ test('Google apps order, per-app toggles, master switch and reset persist and sy
   await expect(options.locator('#display-options')).toBeEnabled();
   await expect(page.locator('.google-apps')).toBeVisible();
 
-  // Reset defaults restores all 41 apps and original order
+  // Bulk changes apply to every app while search is active.
   await options.getByRole('tab', { name: 'Google 應用程式', exact: true }).click();
-  await expect(options.locator('#google-apps-settings-summary')).toHaveText('已開啟 40 / 41 項');
-  await options.locator('#google-apps-reset').click();
-  await expect(options.locator('#google-apps-settings-fieldset')).toBeEnabled();
-  await expect(options.locator('#google-apps-settings-summary')).toHaveText('已開啟 41 / 41 項');
-  expect(await page.locator('.google-quick-links a').evaluateAll(items => items.map(a => (a as HTMLElement).dataset.service))).toEqual(['gmail', 'drive', 'calendar']);
+  await expect(summary).toHaveText('已開啟 40 / 41 項');
+  const filter = options.getByRole('searchbox', { name: '搜尋 Google 服務' });
+  await filter.fill('NotebookLM');
+  await disableAll.press('Enter');
+  await expect(summary).toHaveText('已開啟 0 / 41 項');
+  await expect(status).toHaveText('已取消勾選所有 Google 應用程式。');
+  await expect(disableAll).toBeDisabled();
+  await expect(disableAll).toBeFocused();
+  await expect(filter).toHaveValue('NotebookLM');
+  await expect(options.getByRole('checkbox', { name: 'NotebookLM' })).not.toBeChecked();
+  for (const target of [page, other]) await expect(target.locator('.google-quick-links')).toBeHidden();
+
+  await page.reload();
+  await page.getByRole('button', { name: 'Google 應用程式', exact: true }).click();
+  await expect(page.locator('#google-apps-panel')).toContainText('目前沒有已啟用的 Google 應用程式');
+
+  await enableAll.click();
+  await expect(summary).toHaveText('已開啟 41 / 41 項');
+  await expect(enableAll).toBeDisabled();
+  await expect(reset).toBeEnabled();
+  await expect(options.getByRole('checkbox', { name: 'NotebookLM' })).toBeChecked();
+  await expect(page.locator('.google-quick-links a').first()).toHaveAttribute('data-service', 'youtube');
+
+  // Reset is still available when every app is enabled and only the order differs.
+  await reset.click();
+  await expect(status).toHaveText('已恢復 Google 應用程式的預設顯示與排序。');
+  await expect(reset).toBeDisabled();
+  await expect(filter).toHaveValue('NotebookLM');
+  await filter.clear();
+  await expect(options.locator('#google-apps-settings-list li').first()).toHaveAttribute('data-service', 'gmail');
+  await expect(page.locator('.google-quick-links a').first()).toHaveAttribute('data-service', 'gmail');
 
   // Write failure rolls back cleanly
   await options.evaluate(() => { Storage.prototype.setItem = () => { throw new Error('quota'); }; });
