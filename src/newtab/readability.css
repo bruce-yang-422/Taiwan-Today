@@ -215,5 +215,6 @@
 .personal-history-tool a { display:inline-block; color:var(--accent); font-size:var(--reading-control,14px); font-weight:600; text-decoration:underline; text-underline-offset:4px; }
 .personal-history-tool p { margin:8px 0 0; font-size:var(--reading-small,13px); line-height:1.7; }
 #shortcut-icon-help { margin:8px 0 0; }
-:root .shortcut-icon.icon-light-artwork { background:#253144; }
-:root .shortcut-icon.icon-dark-artwork { background:#f4f3ef; }
+.shortcut-icon.icon-light-artwork { --shortcut-icon-backdrop:#253144; }
+.shortcut-icon.icon-dark-artwork { --shortcut-icon-backdrop:#f4f3ef; }
+:root .shortcut-icon:is(.icon-light-artwork,.icon-dark-artwork) { background:var(--shortcut-icon-backdrop); }

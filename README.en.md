@@ -24,9 +24,9 @@ Taiwan Today shows what makes today significant, with search and website shortcu
 - Browse Taiwan’s official government office holidays and long weekends for 2026 and 2027.
 - See international observances and Taiwan’s elections and referendums. Country-specific entries show the country name. See [observances.json](data/observances.json) for the full list.
 
-### Five layouts and reading options
+### Six layouts and reading options
 
-All five layouts adapt to different screen sizes and offer **System**, **Light**, and **Dark** themes and **Standard** and **Large** text sizes.
+All six layouts adapt to different screen sizes and offer **System**, **Light**, and **Dark** themes and **Standard** and **Large** text sizes.
 
 | Layout | Features |
 | --- | --- |
@@ -34,6 +34,7 @@ All five layouts adapt to different screen sizes and offer **System**, **Light**
 | **Daily Grid** | A fine grid and rounded cards organize the date, clock, tasks, quotes, and events. |
 | **Paper Calendar** | Paper tones, vermilion borders, and serif type recall a traditional tear-off calendar. Includes weather for today and tomorrow. |
 | **Monthly Journal** | Browse Gregorian and lunar dates month by month. Select a date to see its calendar details and historical events. |
+| **Frosted Calendar** | A full-bleed translucent menu bar, a two-pane floating desktop window (left widget sidebar + expansive calendar), and a floating frosted Dock. |
 | **Daily Reader** | A date sidebar leaves room to focus on the daily quote and the historical timeline. |
 
 ### Clock, time zones, and weather
@@ -52,7 +53,7 @@ All five layouts adapt to different screen sizes and offer **System**, **Light**
 
 - **Today’s tasks** lets you add, complete, and delete tasks and track your progress. Tasks save automatically on your device and carry over to the next day.
 - **Default search engine integration** uses the Chrome Search API for the search bar and **Learn more** links on events. Both use the browser’s current default search engine and leave your search settings intact.
-- **Website shortcuts and Google quick links** include 81 popular sites across nine categories and a menu of 41 Google apps in the upper-right corner. Drag website shortcuts or use `Alt + Left/Right` to reorder them. The extension caches icons automatically, and you can upload custom PNG or ICO icons. Choose which Google apps appear and in what order. The first three enabled apps become quick links.
+- **Website shortcuts and Google quick links** include 88 popular sites across nine categories and a menu of 41 Google apps in the upper-right corner. Drag website shortcuts or use `Alt + Left/Right` to reorder them. The extension caches icons automatically, and you can upload custom PNG or ICO icons. Choose which Google apps appear and in what order. The first three enabled apps become quick links.
 - **Interface languages** include Traditional Chinese, English, and Japanese. Follow your browser’s language preference or choose a language in Settings.
 
 ## Getting started
@@ -94,22 +95,25 @@ npm run dev
 | Command | Description |
 | --- | --- |
 | `npm run dev` | Start the local development server and preview `newtab.html`. |
-| `npm run build` | Refresh the data manifest, check TypeScript, and build the extension into `dist/`. |
+| `npm run build` | Refresh the data manifest, check TypeScript, and build the extension into `browser-extension/dist/`. |
 | `npm test` | Run Vitest unit tests for the calendar, localization, and weather. |
 | `npm run test:e2e` | Run Playwright end-to-end tests after running `npm run build`. |
 | `npm run data:check-history` | Validate the public and personal history JSON, including summary length and dates. |
-| `npm run data:prepare-update` | Recalculate public JSON hashes and generate `data/update-manifest.json`. |
+| `npm run data:prepare-update` | Hash the public JSON files, including each quote category, and generate `data/update-manifest.json`. |
 | `npm run data:localize` | Generate localized English and Japanese calendar data in `data/en/` and `data/ja/` from the Chinese source data. Add `-- --check` to validate existing translations. |
 | `npm run data:import -- --year 2027` | Import and validate Taiwan’s official government office calendar for the specified year. Use `--csv` to supply a CSV file. |
 | `npm run build:site` | Compile static CSS for the website, including `index.html` and `privacy.html`. |
 
-To test the extension in Chrome, run `npm run build`, open `chrome://extensions`, choose **Load unpacked**, and select the generated `dist/` folder.
+To test the extension in Chrome, run `npm run build`, open `chrome://extensions`, choose **Load unpacked**, and select the generated `browser-extension/dist/` folder.
+
+Edit quotes by category in [`data/quotes/`](data/quotes/). Both the bundled new tab and remote updates use these files directly. The quote collection version is set in [`data/quotes/manifest.json`](data/quotes/manifest.json).
 
 ### Project structure
 
 - `src/` contains extension source code for calendar calculations (`calendar/`), public data loading and validation (`data/`), localization (`i18n/`), the new tab interface (`newtab/`), search (`search/`), shortcuts (`shortcuts/`), and weather (`weather/`).
-- `data/` contains bundled and updatable public JSON for annual calendars, festivals, holidays, international observances, historical events, quotes, and popular websites, plus localized calendar data in English and Japanese.
+- `data/` contains public JSON for calendars, festivals, holidays, observances, historical events, and quotes, along with localized calendar data and the [popular websites catalog](data/websites.yaml). Saving the YAML updates the development preview automatically. Each extension build uses the same catalog.
 - `public/` contains bundled images, backgrounds, fonts, and icons for websites and Google services.
+- `browser-extension/` holds the unpacked extension in `dist/`, GitHub Releases ZIP packages in `release/`, and [Chrome Web Store assets](browser-extension/store-assets/) in `store-assets/`.
 - `scripts/` contains scripts for calendar imports, history validation, update manifests, localization, and sample files.
 - `templates/` contains CSV, XLSX, and ODS personal event templates and a [field guide](templates/README.md).
 - `docs/site/`, `index.html`, and `privacy.html` contain the project website, privacy policy, and browser-based converter, hosted on GitHub Pages.

@@ -29,14 +29,14 @@ for (const locale of ['zh-TW', 'en', 'ja'] as const) {
       await options.waitForLoadState('domcontentloaded');
       await expect(options.locator('html')).toHaveAttribute('lang', copy.lang);
 
-      for (const style of ['classic', 'modern', 'traditional', 'workspace', 'reading']) {
+      for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading']) {
         await options.getByRole('tab', { name: copy.tabs[0], exact: true }).click();
         await options.locator('#calendar-style').selectOption(style);
         await expect.poll(() => options.evaluate(() => JSON.parse(localStorage.getItem('preferences')!).style)).toBe(style);
         await expect(page.locator('html')).toHaveAttribute('data-style', style);
         await expect(page.locator('#weekday')).toHaveText(copy.weekday);
         await expect(page.locator('#history-heading')).toHaveText(locale === 'en' ? 'On this day' : locale === 'ja' ? '今日は何の日' : '歷史上的今天');
-        if (style === 'workspace') {
+        if (style === 'workspace' || style === 'frosted') {
           await expect(page.locator('.month-weekday').first()).toHaveText(locale === 'en' ? 'Sun' : '日');
           await page.locator('.month-cell[aria-label="2026-10-26"]').click();
           await expect(page.locator('#day')).toHaveText('26');

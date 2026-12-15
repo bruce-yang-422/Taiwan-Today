@@ -1,11 +1,18 @@
 import { test, expect, chromium } from '@playwright/test';
+import { readFileSync } from 'node:fs';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { resolve, dirname, basename } from 'node:path';
 import { tmpdir } from 'node:os';
+import { parse } from 'yaml';
+
+const catalog: typeof import('../../data/websites.yaml').default = parse(
+  readFileSync(new URL('../../data/websites.yaml', import.meta.url), 'utf8'),
+);
+const sites = catalog.categories.flatMap(category => category.sites);
 
 test('categorized selection adds once, persists, handles failures and fits mobile', async () => {
   const profile = await mkdtemp(resolve(tmpdir(), 'taiwan-catalog-test-'));
-  const extension = resolve('dist');
+  const extension = resolve('browser-extension', 'dist');
   const context = await chromium.launchPersistentContext(profile, {
     channel: 'chromium', headless: true, locale: 'zh-TW', viewport: { width: 1280, height: 900 },
     args: [`--disable-extensions-except=${extension}`, `--load-extension=${extension}`],
@@ -23,9 +30,11 @@ test('categorized selection adds once, persists, handles failures and fits mobil
     });
     expect(center.x).toBeLessThan(1); expect(center.y).toBeLessThan(1);
     await open.click();
-    await expect(dialog.locator('.catalog-site')).toHaveCount(81);
+    await expect(dialog.locator('.catalog-site')).toHaveCount(sites.length);
+    expect(await dialog.locator('.catalog-site input').evaluateAll(inputs => inputs.map(input => (input as HTMLInputElement).value)))
+      .toEqual(sites.map(site => site.id));
     const logos = dialog.locator('.catalog-site-symbol img');
-    await expect(logos).toHaveCount(81);
+    await expect(logos).toHaveCount(sites.filter(site => site.icon).length);
     await expect.poll(() => logos.evaluateAll(images => images.every(image =>
       (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0))).toBe(true);
     await expect(dialog.locator('input[value=youtube]')).toBeChecked();

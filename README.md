@@ -24,9 +24,9 @@
 - 內建 2026～2027 年臺灣政府行政機關辦公日曆放假與連假資料。
 - 收錄國際節慶與臺灣選舉／公投事件（詳見 [observances.json](data/observances.json)），特定國家項目會標示國名。
 
-### 五種版面樣式與閱讀設定
+### 六種版面樣式與閱讀設定
 
-五種樣式皆支援**跟隨系統／亮色／暗色**主題、**標準／大字級**與多尺寸螢幕排版：
+六種樣式皆支援**跟隨系統／亮色／暗色**主題、**標準／大字級**與多尺寸螢幕排版：
 
 | 樣式 | 特色 |
 | --- | --- |
@@ -34,6 +34,7 @@
 | **日常方格** | 細格與圓角卡片，整齊收納日期、時鐘、待辦、語錄與紀事。 |
 | **歲月紙曆** | 紙色、朱紅框線與明體字，延續傳統撕頁紙曆質感，並顯示今日與明日天氣。 |
 | **月序手帖** | 整月國曆與農曆月曆，可切換月份並點選任一日期查看日曆與歷史紀事。 |
+| **澄窗月曆** | 滿版半透明頂部選單列、雙欄浮動桌面視窗（左側日曆小工具欄＋右側寬幅月曆）與底部浮動毛玻璃 Dock。 |
 | **時光讀本** | 日期側欄搭配每日一句與歷史時間軸，適合專注閱讀。 |
 
 ### 時鐘、跨時區情境與天氣
@@ -52,7 +53,7 @@
 
 - **今日待辦**：新增、勾選完成、刪除並統計進度，自動儲存在本機並跨日保留。
 - **預設搜尋引擎整合**：搜尋列與紀事「深入了解」透過 Chrome Search API 執行，完全遵循瀏覽器目前的預設搜尋引擎，不會變更設定。
-- **網站捷徑與 Google 快速入口**：支援拖曳或鍵盤（`Alt + 左右方向鍵`）排序、自動快取圖示與上傳自訂 PNG／ICO；內建 9 大分類、81 個常用網站選單，以及右上角可自訂開關與排序的 41 項 Google 應用程式選單（前三個啟用項目自動顯示為快速捷徑）。
+- **網站捷徑與 Google 快速入口**：支援拖曳或鍵盤（`Alt + 左右方向鍵`）排序、自動快取圖示與上傳自訂 PNG／ICO；內建 9 大分類、88 個常用網站，以及右上角可自訂開關與排序的 41 項 Google 應用程式選單（前三個啟用項目自動顯示為快速捷徑）。
 - **多語系介面**：擴充功能提供繁體中文、English、日本語（自動依瀏覽器語言或手動切換）。
 
 ## 開始使用
@@ -100,22 +101,25 @@ npm run dev
 | 指令 | 說明 |
 | --- | --- |
 | `npm run dev` | 啟動本機開發伺服器並預覽 `newtab.html` |
-| `npm run build` | 執行型別檢查並建置擴充功能至 `dist/`（建置前自動更新資料清單） |
+| `npm run build` | 執行型別檢查並建置擴充功能至 `browser-extension/dist/`（建置前自動更新資料清單） |
 | `npm test` | 執行 Vitest 單元測試（核心日曆、多語系、天氣） |
 | `npm run test:e2e` | 執行 Playwright 端對端測試（請先執行 `npm run build`） |
 | `npm run data:check-history` | 驗證公共與個人歷史 JSON 格式、摘要長度與日期完整性 |
-| `npm run data:prepare-update` | 重新計算公共 JSON 雜湊並產生 `data/update-manifest.json` |
+| `npm run data:prepare-update` | 重新計算公共 JSON 與各主題語錄的雜湊，產生 `data/update-manifest.json` |
 | `npm run data:localize` | 依中文資料產生 `data/en/` 與 `data/ja/` 在地化日曆資料（加 `-- --check` 僅檢查） |
 | `npm run data:import -- --year 2027` | 匯入並驗證指定年度臺灣政府行政機關日曆資料（可搭配 `--csv`） |
 | `npm run build:site` | 編譯官網（`index.html`、`privacy.html`）使用的靜態 CSS |
 
-若要在瀏覽器實測擴充功能，請執行 `npm run build`，再到 `chrome://extensions` 以「載入未封裝項目」載入產生的 `dist/` 資料夾。
+若要在瀏覽器實測擴充功能，請執行 `npm run build`，再到 `chrome://extensions` 以「載入未封裝項目」載入產生的 `browser-extension/dist/` 資料夾。
+
+語錄請在 [`data/quotes/`](data/quotes/) 依主題編輯。新分頁內建資料與遠端更新皆直接讀取主題檔。整批語錄的版本位於 [`data/quotes/manifest.json`](data/quotes/manifest.json)。
 
 ### 專案架構概覽
 
 - `src/`：擴充功能原始碼，包含日曆與農曆計算（`calendar/`）、公共資料載入與驗證（`data/`）、多語系（`i18n/`）、新分頁 UI（`newtab/`）、搜尋（`search/`）、捷徑（`shortcuts/`）與天氣（`weather/`）。
-- `data/`：內建與可更新的公共 JSON（年度日曆、節日、假期、國際節慶、歷史紀事、語錄與常用網站清單）及英日文日曆資料。
+- `data/`：公共 JSON（年度日曆、節日、假期、國際節慶、歷史紀事與語錄）、英日文日曆資料，以及[常用網站清單](data/websites.yaml)。儲存 YAML 後，開發預覽會自動載入最新清單，擴充功能每次建置也會採用同一份資料。
 - `public/`：打包進擴充功能的靜態圖片、背景、字型與網站／Google 服務圖示。
+- `browser-extension/`：`dist/` 放測試用外掛，`release/` 放 GitHub Releases 安裝 ZIP，[Chrome 線上應用程式商店素材](browser-extension/store-assets/) 放在 `store-assets/`。
 - `scripts/`：日曆匯入、歷史驗證、更新清單產生、多語系同步與範例檔產生腳本。
 - `templates/`：個人紀事 CSV、XLSX、ODS 範本與[欄位說明](templates/README.md)。
 - `docs/site/`、`index.html`、`privacy.html`：託管於 GitHub Pages 的介紹官網、隱私權政策頁與瀏覽器本機轉檔工具。

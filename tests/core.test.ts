@@ -2,7 +2,7 @@ import { normalizeHistorySources, historyDatasets } from '../src/calendar/histor
 import { describe, expect, it } from 'vitest';
 import { dailyCalendar } from '../src/calendar/dailyCalendar';
 import { normalizeUrl } from '../src/search/search';
-import { parseShortcuts } from '../src/shortcuts/shortcuts';
+import { parseShortcuts, resolveShortcutIcon } from '../src/shortcuts/shortcuts';
 import { catalogSites, websiteCategories, addCatalogSites, updateCatalogSites, websiteKey } from '../src/shortcuts/websiteCatalog';
 import { normalizeGoogleApps } from '../src/newtab/googleAppsConfig';
 import reference from '../data/calendar-2026.json';
@@ -64,6 +64,21 @@ describe('website catalog', () => {
     expect(withCalendar).toHaveLength(3);
     expect(withCalendar[2].url).toBe('https://outlook.live.com/calendar/');
     expect(updateCatalogSites(withCalendar, [], [outlook])).toEqual([existing[1], withCalendar[2]]);
+  });
+  it('saves the two Chunghwa Post lookup pages as distinct shortcuts with their query strings', () => {
+    const postalSites = catalogSites.filter(site => ['post-tracking', 'post-zip-code'].includes(site.id));
+    expect(addCatalogSites([], postalSites).map(site => site.url)).toEqual([
+      'https://www.post.gov.tw/post/internet/SearchZone/index.jsp?ID=1396157311807',
+      'https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=208',
+    ]);
+  });
+  it('keeps the chosen TDX and FindBiz logos ahead of automatic favicons', () => {
+    for (const [id, url] of [['tdx', 'https://tdx.transportdata.tw/'], ['findbiz', 'https://findbiz.nat.gov.tw/']]) {
+      const item = { id, name: id, url, order: 0 };
+      expect(resolveShortcutIcon(item)).toEqual({ src: `./icons/websites/${id}.png`, allowAutomatic: false });
+      const customIcon = 'data:image/png;base64,AAAA';
+      expect(resolveShortcutIcon({ ...item, icon: customIcon })).toEqual({ src: customIcon, allowAutomatic: false });
+    }
   });
   it('applies only explicit removals and preserves unrelated and customized shortcuts', () => {
     const yahoo = catalogSites.find(site => site.id === 'yahoo')!;
@@ -158,7 +173,22 @@ describe('public data updates', () => {
     expect(parsePersonalHistory({ version: '2.3.0', data: [] })).toEqual([]);
     expect(parsePersonalHistory([])).toEqual([]);
     expect(() => parsePersonalHistory({ version: 'invalid', data: [] })).toThrow('資料版本');
-    expect(() => parsePublicData({ ...bundledFiles, 'quotes.json': { version: 'invalid', data: [] } })).toThrow('資料版本');
+    expect(() => parsePublicData({ ...bundledFiles, 'quotes/negative.json': { version: 'invalid', data: [] } })).toThrow('資料版本');
+  });
+  it('loads bundled quotes with older caches, and requires complete category packs for new updates', () => {
+    const files = Object.fromEntries(Object.entries(bundledFiles).filter(([name]) => !name.startsWith('quotes/')));
+    const legacy = { ...files, 'quotes.json': { version: '1.14.0', data: [{ id: 'old-quote', category: 'negative', text: '舊語錄', source: '測試' }] } };
+    expect(parsePublicData(legacy)).toEqual(parsePublicData(bundledFiles));
+    const manifest = (names: string[]) => ({
+      schemaVersion: 1, revision: 'a'.repeat(64),
+      files: names.map(name => ({ name, bytes: 10, sha256: 'b'.repeat(64) })),
+    });
+    expect(() => parseManifest(manifest(Object.keys(legacy)))).not.toThrow();
+    const incomplete = Object.keys(bundledFiles).filter(name => name !== 'quotes/negative.json');
+    expect(() => parseManifest(manifest(incomplete))).toThrow('更新檔案不完整');
+    expect(() => parseManifest(manifest([...Object.keys(bundledFiles), 'quotes.json']))).toThrow('更新檔案不完整');
+    const wrongCategory = [{ id: 'wrong', category: 'daily', text: '測試語錄', source: '測試' }];
+    expect(() => parsePublicData({ ...bundledFiles, 'quotes/negative.json': wrongCategory })).toThrow('語錄分類或識別碼錯誤');
   });
   it('accepts a complete future leap year and rejects missing days', () => {
     const days: Record<string, unknown> = {};
@@ -171,7 +201,7 @@ describe('public data updates', () => {
     expect(() => parsePublicData(files)).toThrow('年度日曆不完整');
   });
   it('rejects private data, code and paths in remote manifests', () => {
-    for (const name of ['history-personal.json', '../quotes.json', 'newtab.js', 'https://example.com/quotes.json']) {
+    for (const name of ['history-personal.json', '../quotes.json', 'quotes/../history-personal.json', 'quotes/other.json', 'newtab.js', 'https://example.com/quotes.json']) {
       expect(() => parseManifest({ schemaVersion: 1, revision: 'a'.repeat(64), files: [{ name, bytes: 10, sha256: 'b'.repeat(64) }] })).toThrow();
     }
   });

@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { resolve, dirname, basename } from 'node:path';
 import manifest from '../../manifest.json' with { type: 'json' };
 
-for (const style of ['classic', 'modern', 'traditional', 'workspace', 'reading']) {
+for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading']) {
   test(`${style} routes text and history searches through Chrome Search API`, async ({ page }) => {
     await page.clock.install({ time: new Date('2026-09-21T12:00:00+08:00') });
     await page.addInitScript(targetStyle => { localStorage.setItem('preferences', JSON.stringify({ style: targetStyle })); }, style);
@@ -59,7 +59,7 @@ test('API errors and unavailable API retain the query without sending it to anot
 
 test('packaged extension uses the real Chrome Search API and browser default provider', async () => {
   const profile = await mkdtemp(resolve(tmpdir(), 'taiwan-search-test-'));
-  const extension = resolve('dist');
+  const extension = resolve('browser-extension', 'dist');
   const context = await chromium.launchPersistentContext(profile, { channel: 'chromium', headless: true, args: [`--disable-extensions-except=${extension}`, `--load-extension=${extension}`] });
   try {
     // Intercept the result page so this check does not depend on the search service network.

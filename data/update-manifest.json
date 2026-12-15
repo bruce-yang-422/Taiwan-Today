@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "1.0.0",
-  "updatedAt": "2026-11-26T04:52:11.701Z",
-  "updatedAtTaiwan": "2026-11-26T12:52:11.701+08:00",
-  "revision": "d517e885f82d35422b6d3f63719b4111802888b6145b66d56ff5b6754d91bedb",
+  "updatedAt": "2026-12-15T06:22:24.118Z",
+  "updatedAtTaiwan": "2026-12-15T14:22:24.118+08:00",
+  "revision": "52cc5bf3980de92209c5110e71fd63b19b511ae93da66771dbddb76c220303e2",
   "files": [
     {
       "name": "calendar-2026.json",
@@ -62,12 +62,68 @@
       "updatedAtTaiwan": "2026-09-21T17:10:04.106+08:00"
     },
     {
-      "name": "quotes.json",
-      "sha256": "f0ff637368eee5a73d99b7eb2f026062e9ca3e0a2b2abc0ce45dfd985ae4bdc1",
-      "bytes": 1374083,
-      "version": "1.14.0",
-      "updatedAt": "2026-10-27T06:30:19.342Z",
-      "updatedAtTaiwan": "2026-10-27T14:30:19.342+08:00"
+      "name": "quotes/bible.json",
+      "sha256": "17c11333f49c3813153209d5cb5db1a160ad025ba8d7599bcad79953e6396558",
+      "bytes": 225200,
+      "version": "1.14.1",
+      "updatedAt": "2026-12-15T06:22:24.118Z",
+      "updatedAtTaiwan": "2026-12-15T14:22:24.118+08:00"
+    },
+    {
+      "name": "quotes/classics.json",
+      "sha256": "db6df359d5225b7d6833cc3e25d2d4a174cd30b5dbe2b58204d8f3cae2af20c9",
+      "bytes": 175343,
+      "version": "1.14.1",
+      "updatedAt": "2026-12-15T06:22:24.118Z",
+      "updatedAtTaiwan": "2026-12-15T14:22:24.118+08:00"
+    },
+    {
+      "name": "quotes/daily.json",
+      "sha256": "1cf6626b1640b2132345d992da6178935f6cb099c6c8a0f7e3f26d4aab5b7828",
+      "bytes": 80412,
+      "version": "1.14.1",
+      "updatedAt": "2026-12-15T06:22:24.118Z",
+      "updatedAtTaiwan": "2026-12-15T14:22:24.118+08:00"
+    },
+    {
+      "name": "quotes/famous.json",
+      "sha256": "c06357103406a7842173c0aa3a9c30c6ad7800a7a5c7d4474ab401d63e9401da",
+      "bytes": 164953,
+      "version": "1.14.1",
+      "updatedAt": "2026-12-15T06:22:24.118Z",
+      "updatedAtTaiwan": "2026-12-15T14:22:24.118+08:00"
+    },
+    {
+      "name": "quotes/literature.json",
+      "sha256": "69d802d7ecf81f6b9aa0423461af1cce7fe2265dc41c3e43a543918d7f1965ab",
+      "bytes": 221152,
+      "version": "1.14.1",
+      "updatedAt": "2026-12-15T06:22:24.118Z",
+      "updatedAtTaiwan": "2026-12-15T14:22:24.118+08:00"
+    },
+    {
+      "name": "quotes/negative.json",
+      "sha256": "1580ea45ce3de280510bb89df54fda52c2eeeb9ac5ec7c2bed5ac8ce3d89afaf",
+      "bytes": 27454,
+      "version": "1.14.1",
+      "updatedAt": "2026-12-15T06:22:24.118Z",
+      "updatedAtTaiwan": "2026-12-15T14:22:24.118+08:00"
+    },
+    {
+      "name": "quotes/screen.json",
+      "sha256": "11ccd86e47ffb3827f98942b35cf4ac76f385d182152d52a44a4a82cef95068e",
+      "bytes": 202885,
+      "version": "1.14.1",
+      "updatedAt": "2026-12-15T06:22:24.118Z",
+      "updatedAtTaiwan": "2026-12-15T14:22:24.118+08:00"
+    },
+    {
+      "name": "quotes/sheng-yen.json",
+      "sha256": "72c3481b5ca6202a1f36b024448cb38337d8ff1e093471aa2ba61ed041251b10",
+      "bytes": 196682,
+      "version": "1.14.1",
+      "updatedAt": "2026-12-15T06:22:24.118Z",
+      "updatedAtTaiwan": "2026-12-15T14:22:24.118+08:00"
     }
   ]
 }

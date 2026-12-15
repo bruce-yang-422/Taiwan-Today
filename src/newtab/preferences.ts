@@ -2,7 +2,7 @@ import { normalizeHistorySources, type HistorySourceSetting } from '../calendar/
 import { normalizeGoogleApps, type GoogleAppSetting } from './googleAppsConfig';
 
 export type Appearance = 'system' | 'light' | 'dark';
-export type CalendarStyle = 'classic' | 'modern' | 'traditional' | 'workspace' | 'reading';
+export type CalendarStyle = 'classic' | 'modern' | 'traditional' | 'workspace' | 'frosted' | 'reading';
 export type TextSize = 'standard' | 'large';
 export type QuoteCategory = 'daily' | 'sheng-yen' | 'negative' | 'classics' | 'famous' | 'literature' | 'bible' | 'screen';
 
@@ -22,7 +22,7 @@ export interface Preferences {
 }
 
 const APPEARANCES: readonly Appearance[] = ['system', 'light', 'dark'];
-const STYLES: readonly CalendarStyle[] = ['classic', 'modern', 'traditional', 'workspace', 'reading'];
+const STYLES: readonly CalendarStyle[] = ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading'];
 const QUOTES: readonly QuoteCategory[] = ['daily', 'sheng-yen', 'negative', 'classics', 'famous', 'literature', 'bible', 'screen'];
 
 export function defaultPreferences(): Preferences {

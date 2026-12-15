@@ -9,7 +9,7 @@ test('shared display switches persist across styles and tabs without deleting da
   await options.goto('/options.html');
 
   const widgets = [['show-history', '.history-section'], ['show-quote', '#daily-quote'], ['show-todos', '.todo-note']] as const;
-  for (const style of ['classic', 'modern', 'traditional', 'workspace', 'reading']) {
+  for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading']) {
     await options.getByRole('tab', { name: '外觀', exact: true }).click();
     await options.locator('#calendar-style').selectOption(style);
     await expect(page.locator('html')).toHaveAttribute('data-style', style);

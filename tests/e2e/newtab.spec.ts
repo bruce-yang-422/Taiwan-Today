@@ -2,7 +2,8 @@ import { test, expect, chromium } from '@playwright/test';
 import { resolve, dirname, basename } from 'node:path';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
-import quotes from '../../data/quotes.json' with { type: 'json' };
+import buddhistQuotes from '../../data/quotes/sheng-yen.json' with { type: 'json' };
+import classicQuotes from '../../data/quotes/classics.json' with { type: 'json' };
 
 test('personal history import validates, persists, syncs and can be cleared', async ({ page, context }) => {
   await page.clock.install({ time: new Date('2026-09-21T12:00:00+08:00') });
@@ -54,7 +55,6 @@ test('quote category updates immediately and persists across reloads', async ({ 
   await page.getByLabel('每日一句分類').selectOption('sheng-yen');
   await expect(page.locator('#quote-category option:checked')).toHaveText('佛家智慧');
   await page.keyboard.press('Escape');
-  const buddhistQuotes = quotes.data.filter(q => q.category === 'sheng-yen');
   const expected = buddhistQuotes[Math.floor(Date.UTC(2026, 8, 23) / 86400000) % buddhistQuotes.length];
   await expect(page.locator('.daily-quote > p')).toHaveText(`— ${expected.source}`);
   await expect(page.locator('.daily-quote blockquote')).toHaveText(expected.text);
@@ -71,8 +71,7 @@ test('quote category updates immediately and persists across reloads', async ({ 
   await page.locator('#settings-tab-content').click();
   await page.getByLabel('每日一句分類').selectOption('classics');
   await page.keyboard.press('Escape');
-  const classics = quotes.data.filter(q => q.category === 'classics');
-  const expectedClassic = classics[Math.floor(Date.UTC(2026, 8, 23) / 86400000) % classics.length];
+  const expectedClassic = classicQuotes[Math.floor(Date.UTC(2026, 8, 23) / 86400000) % classicQuotes.length];
   await expect(page.locator('.daily-quote > p')).toHaveText(`— ${expectedClassic.source}`);
   await expect(page.locator('.daily-quote blockquote')).toHaveText(expectedClassic.text);
 });
@@ -401,7 +400,7 @@ test('mobile layout and storage failures', async ({ page }) => {
 });
 test('packaged MV3 extension loads offline and uses chrome.storage', async () => {
   const profile = await mkdtemp(resolve(tmpdir(), 'taiwan-daily-test-'));
-  const extension = resolve('dist');
+  const extension = resolve('browser-extension', 'dist');
   const context = await chromium.launchPersistentContext(profile, { channel: 'chromium', headless: true, args: [`--disable-extensions-except=${extension}`, `--load-extension=${extension}`] });
   try {
     const page = await context.newPage();

@@ -5,9 +5,9 @@ import { tmpdir } from 'node:os';
 
 test('extension uses Chrome favicons, preserves cached icons and blocks arbitrary website requests', async () => {
   const profile = await mkdtemp(resolve(tmpdir(), 'taiwan-icon-test-'));
-  const extension = resolve('dist');
+  const extension = resolve('browser-extension', 'dist');
   const context = await chromium.launchPersistentContext(profile, {
-    channel: 'chromium', headless: true,
+    channel: 'chromium', headless: true, locale: 'zh-TW',
     args: [`--disable-extensions-except=${extension}`, `--load-extension=${extension}`],
   });
   try {
@@ -114,11 +114,13 @@ test('extension uses Chrome favicons, preserves cached icons and blocks arbitrar
     await expect(black).toHaveClass(/icon-dark-artwork/);
     await expect(opaque).not.toHaveClass(/icon-(light|dark)-artwork/);
     for (const dark of [false, true]) {
-      for (const style of ['classic', 'modern', 'workspace', 'reading', 'traditional']) {
-        await page.evaluate(({ dark, style }) => {
-          document.documentElement.classList.toggle('dark', dark);
-          document.documentElement.dataset.style = style;
-        }, { dark, style });
+      for (const style of ['classic', 'modern', 'workspace', 'frosted', 'reading', 'traditional']) {
+        await page.evaluate(({ appearance, style }) => chrome.storage.local.set({ preferences: { appearance, style } }), {
+          appearance: dark ? 'dark' : 'light', style,
+        });
+        await expect(page.locator('html')).toHaveAttribute('data-style', style);
+        await expect.poll(() => page.locator('html').evaluate(root => root.classList.contains('dark'))).toBe(dark);
+        if (style === 'frosted') await expect(page.locator('.concept-bottom .shortcut-icon.icon-light-artwork')).toHaveCount(1);
         await expect(white).toHaveCSS('background-color', 'rgb(37, 49, 68)');
         await expect(black).toHaveCSS('background-color', 'rgb(244, 243, 239)');
       }

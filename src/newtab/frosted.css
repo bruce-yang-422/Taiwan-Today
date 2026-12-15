@@ -1,0 +1,1599 @@
+/* 澄窗月曆 — macOS-inspired desktop calendar experience:
+   Full-bleed translucent menu bar, layered atmospheric desktop wallpaper,
+   two-pane frosted split-view window, tactile controls & spring micro-interactions,
+   Apple Calendar-style selection pills, circular Reminders checkboxes,
+   frosted popovers/sheets, and a floating glass Dock with neighbor wave lift. */
+
+:root[data-style=frosted] {
+  --frosted-red:#c82820;
+  --frosted-red-soft:#faeae9;
+  --frosted-red-ink:#8f1b15;
+  --frosted-dot:#c82820;
+  --frosted-blue:#0066cc;
+  --frosted-blue-soft:#e8f2ff;
+  --frosted-cell-selected:rgba(0,102,204,.07);
+  --frosted-focus:rgba(0,102,204,.38);
+  --frosted-selection:rgba(0,102,204,.22);
+  --frosted-fill:rgba(118,118,128,.12);
+  --frosted-fill-hover:rgba(118,118,128,.18);
+  --frosted-menubar:rgba(252,252,254,.78);
+  --frosted-sidebar:rgba(245,245,248,.86);
+  --frosted-stage:#ffffff;
+  --frosted-toolbar:rgba(248,248,250,.92);
+  --frosted-card:rgba(255,255,255,.94);
+  --frosted-dock:rgba(250,250,253,.82);
+  --frosted-dock-border:rgba(255,255,255,.92);
+  --frosted-rim:rgba(255,255,255,.82);
+  --frosted-weekend:#f7f8fb;
+  --frosted-blank:#fafbfd;
+  --frosted-hover:rgba(0,0,0,.055);
+  --frosted-press:rgba(0,0,0,.095);
+  --frosted-window-shadow:0 28px 70px rgba(24,39,75,.16),0 4px 16px rgba(24,39,75,.07),0 0 0 .5px rgba(0,0,0,.10);
+  --frosted-dock-shadow:0 16px 40px rgba(24,39,75,.16),0 2px 8px rgba(24,39,75,.08),inset 0 1px 0 rgba(255,255,255,.90);
+  --frosted-popover-shadow:0 22px 54px rgba(15,23,42,.18),0 2px 10px rgba(15,23,42,.08);
+  --frosted-spring:cubic-bezier(.22,1.28,.36,1);
+  --frosted-ease:cubic-bezier(.25,.1,.25,1);
+  background:#dde6f5;
+  --ink:#1d1d1f;
+  --accent:#0066cc;
+  --paper:#ffffff;
+  --muted:#4b4e57;
+  --line:#d6dae2;
+  --soft:#eef1f6;
+  --vermilion:#b5221b;
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","PingFang TC","Hiragino Sans","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+
+:root.dark[data-style=frosted] {
+  --frosted-red:#cc2b23;
+  --frosted-red-soft:#3a2426;
+  --frosted-red-ink:#ffb8b3;
+  --frosted-dot:#ff6961;
+  --frosted-blue:#5cb0ff;
+  --frosted-blue-soft:#1a2e4a;
+  --frosted-cell-selected:rgba(92,176,255,.12);
+  --frosted-focus:rgba(92,176,255,.46);
+  --frosted-selection:rgba(92,176,255,.34);
+  --frosted-fill:rgba(118,118,128,.24);
+  --frosted-fill-hover:rgba(118,118,128,.34);
+  --frosted-menubar:rgba(28,28,32,.78);
+  --frosted-sidebar:rgba(36,36,40,.88);
+  --frosted-stage:#1e1e20;
+  --frosted-toolbar:rgba(36,36,40,.94);
+  --frosted-card:rgba(44,44,48,.94);
+  --frosted-dock:rgba(32,32,38,.82);
+  --frosted-dock-border:rgba(255,255,255,.16);
+  --frosted-rim:rgba(255,255,255,.11);
+  --frosted-weekend:#242428;
+  --frosted-blank:#19191b;
+  --frosted-hover:rgba(255,255,255,.09);
+  --frosted-press:rgba(255,255,255,.15);
+  --frosted-window-shadow:0 32px 80px rgba(0,0,0,.64),0 0 0 .5px rgba(255,255,255,.16);
+  --frosted-dock-shadow:0 20px 48px rgba(0,0,0,.56),0 0 0 .5px rgba(255,255,255,.16),inset 0 1px 0 rgba(255,255,255,.14);
+  --frosted-popover-shadow:0 26px 64px rgba(0,0,0,.64),0 0 0 .5px rgba(255,255,255,.16);
+  background:#0e121f;
+  --ink:#f5f5f7;
+  --accent:#5cb0ff;
+  --paper:#1e1e20;
+  --muted:#b7bac4;
+  --line:#3a3a40;
+  --soft:#2b2b30;
+  --vermilion:#ff8e88;
+  color:var(--ink);
+}
+
+/* Native macOS text selection & soft focus halo */
+[data-style=frosted] ::selection {
+  background:var(--frosted-selection);
+  color:var(--ink);
+}
+
+[data-style=frosted] :is(button,a,input,select,summary):focus-visible {
+  outline:none;
+  box-shadow:0 0 0 3.5px var(--frosted-focus);
+}
+
+/* Native macOS overlay-style subtle scrollbars */
+[data-style=frosted] * {
+  scrollbar-width:thin;
+  scrollbar-color:color-mix(in srgb,var(--muted) 45%,transparent) transparent;
+}
+
+[data-style=frosted] ::-webkit-scrollbar {
+  width:7px;
+  height:7px;
+}
+
+[data-style=frosted] ::-webkit-scrollbar-track {
+  background:transparent;
+}
+
+[data-style=frosted] ::-webkit-scrollbar-thumb {
+  background:color-mix(in srgb,var(--muted) 40%,transparent);
+  border-radius:999px;
+  border:1.5px solid transparent;
+  background-clip:content-box;
+}
+
+[data-style=frosted] ::-webkit-scrollbar-thumb:hover {
+  background:color-mix(in srgb,var(--muted) 65%,transparent);
+  border:1.5px solid transparent;
+  background-clip:content-box;
+}
+
+/* Spring pop keyframes for selection pills & checkboxes */
+@keyframes frosted-pop {
+  0% { transform:scale(.82); }
+  65% { transform:scale(1.06); }
+  100% { transform:scale(1); }
+}
+
+@keyframes frosted-sheet-in {
+  0% { opacity:0; transform:translateY(-8px) scale(.97); }
+  100% { opacity:1; transform:translateY(0) scale(1); }
+}
+
+/* Layered atmospheric desktop wallpaper */
+[data-style=frosted] body {
+  min-height:100vh;
+  background:
+    radial-gradient(ellipse 68% 58% at 10% 18%,#c7daf8 0%,transparent 62%),
+    radial-gradient(ellipse 58% 54% at 88% 16%,#f0d7ea 0%,transparent 60%),
+    radial-gradient(ellipse 62% 52% at 78% 88%,#cbe5ee 0%,transparent 62%),
+    radial-gradient(ellipse 55% 48% at 22% 90%,#e1dbf7 0%,transparent 62%),
+    #e5ebf5;
+}
+
+.dark[data-style=frosted] body {
+  background:
+    radial-gradient(ellipse 66% 56% at 12% 16%,#1c2f56 0%,transparent 62%),
+    radial-gradient(ellipse 56% 54% at 88% 18%,#351e48 0%,transparent 60%),
+    radial-gradient(ellipse 62% 55% at 76% 90%,#133444 0%,transparent 64%),
+    radial-gradient(ellipse 52% 48% at 20% 88%,#1e2042 0%,transparent 62%),
+    #0e121f;
+}
+
+/* 1. Full-bleed Translucent Top Menu Bar */
+[data-style=frosted] header {
+  width:100%;
+  max-width:none;
+  margin:0;
+  padding:0 20px;
+  height:38px;
+  background:var(--frosted-menubar);
+  backdrop-filter:blur(28px) saturate(190%);
+  -webkit-backdrop-filter:blur(28px) saturate(190%);
+  border-bottom:1px solid var(--line);
+  box-shadow:inset 0 -1px 0 var(--frosted-rim);
+}
+
+[data-style=frosted] .brand {
+  font-size:14px;
+  font-weight:650;
+  letter-spacing:.02em;
+  color:var(--ink);
+  gap:8px;
+  padding:3px 8px;
+  border-radius:6px;
+}
+
+[data-style=frosted] .brand-logo {
+  width:21px;
+  height:21px;
+  border-radius:5px;
+}
+
+[data-style=frosted] .header-actions {
+  gap:4px;
+}
+
+[data-style=frosted] .google-quick-links {
+  gap:2px;
+}
+
+[data-style=frosted] .google-quick-links a {
+  width:28px;
+  height:28px;
+  border-radius:6px;
+  transition:transform .16s var(--frosted-spring);
+}
+
+[data-style=frosted] .google-quick-links a:hover {
+  background:var(--frosted-hover);
+}
+
+[data-style=frosted] .google-quick-links a:active {
+  background:var(--frosted-press);
+  transform:scale(.92);
+}
+
+[data-style=frosted] .google-quick-links img {
+  width:16px;
+  height:16px;
+}
+
+[data-style=frosted] .google-apps-toggle {
+  width:28px;
+  height:28px;
+  border-radius:6px;
+  color:var(--ink);
+  transition:transform .16s var(--frosted-spring);
+}
+
+[data-style=frosted] .google-apps-toggle svg {
+  width:17px;
+  height:17px;
+}
+
+[data-style=frosted] .google-apps-toggle:hover,
+[data-style=frosted] .google-apps-toggle[aria-expanded=true] {
+  background:var(--frosted-hover);
+  color:var(--accent);
+}
+
+[data-style=frosted] .google-apps-toggle:active {
+  background:var(--frosted-press);
+  transform:scale(.92);
+}
+
+[data-style=frosted] .quiet-button {
+  color:var(--ink);
+  font-size:13px;
+  font-weight:500;
+  padding:4px 10px;
+  border-radius:6px;
+  transition:transform .16s var(--frosted-spring);
+}
+
+[data-style=frosted] .quiet-button:hover {
+  background:var(--frosted-hover);
+}
+
+[data-style=frosted] .quiet-button:active {
+  background:var(--frosted-press);
+  transform:scale(.95);
+}
+
+/* Frosted Control Center-Style Google Apps Popover */
+[data-style=frosted] .google-apps-panel {
+  border-radius:20px;
+  border:1px solid var(--line);
+  background:var(--frosted-card);
+  backdrop-filter:blur(32px) saturate(190%);
+  -webkit-backdrop-filter:blur(32px) saturate(190%);
+  box-shadow:var(--frosted-popover-shadow);
+  animation:frosted-sheet-in .18s var(--frosted-ease);
+}
+
+[data-style=frosted] .google-apps-grid a {
+  border-radius:12px;
+  transition:transform .18s var(--frosted-spring);
+}
+
+[data-style=frosted] .google-apps-grid a:hover {
+  background:var(--frosted-hover);
+  transform:translateY(-2px);
+}
+
+[data-style=frosted] .google-apps-grid a:active {
+  background:var(--frosted-press);
+  transform:scale(.95);
+}
+
+/* Desktop Workspace Container */
+[data-style=frosted] main {
+  width:calc(100% - 48px);
+  max-width:1520px;
+  margin:18px auto 0;
+  padding:0;
+  text-align:left;
+}
+
+[data-style=frosted] footer {
+  padding:10px 10px 14px;
+  color:var(--ink);
+}
+
+[data-style=frosted] footer p {
+  font-family:inherit;
+  font-size:12px;
+  font-weight:500;
+  letter-spacing:.06em;
+}
+
+[data-style=frosted] footer>span {
+  display:none;
+}
+
+/* 2. Floating 2-Pane Split-View Application Window */
+[data-style=frosted] .concept-shell {
+  display:grid;
+  grid-template-columns:324px minmax(0,1fr);
+  min-height:0;
+  border:1px solid var(--line);
+  border-radius:18px;
+  background:transparent;
+  box-shadow:var(--frosted-window-shadow);
+  overflow:hidden;
+}
+
+[data-style=frosted] .concept-rail {
+  display:none;
+}
+
+/* Left Pane: Frosted Vibrancy Widget & Inspector Sidebar */
+[data-style=frosted] .concept-sidebar {
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  padding:16px;
+  background:var(--frosted-sidebar);
+  backdrop-filter:blur(32px) saturate(185%);
+  -webkit-backdrop-filter:blur(32px) saturate(185%);
+  color:var(--ink);
+  border-right:1px solid var(--line);
+  box-shadow:inset 0 1px 0 var(--frosted-rim);
+}
+
+[data-style=frosted] .frosted-selection-bar {
+  position:relative;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  background:var(--frosted-red-soft);
+  border-radius:10px;
+  padding:6px 8px 6px 11px;
+}
+
+[data-style=frosted] .selected-date-label {
+  flex:1 1 auto;
+  min-width:0;
+  font-size:12px;
+  font-weight:600;
+  color:var(--frosted-red-ink);
+  background:transparent;
+  border:0;
+  border-radius:0;
+  padding:1px 0;
+  margin:0;
+  line-height:1.45;
+  letter-spacing:.01em;
+}
+
+[data-style=frosted] .today-context-trigger {
+  display:inline-grid;
+  place-items:center;
+  flex:0 0 18px;
+  width:18px;
+  height:18px;
+  padding:0;
+  border:1px solid color-mix(in srgb,var(--frosted-red-ink) 45%,transparent);
+  border-radius:50%;
+  background:transparent;
+  color:var(--frosted-red-ink);
+  font-family:Georgia,"Times New Roman",serif;
+  font-style:italic;
+  font-size:11px;
+  font-weight:700;
+  line-height:1;
+  transition:transform .16s var(--frosted-spring);
+}
+
+[data-style=frosted] .today-context-trigger:hover,
+[data-style=frosted] .today-context-trigger:focus-visible {
+  background:color-mix(in srgb,var(--frosted-red-ink) 14%,transparent);
+}
+
+[data-style=frosted] .today-context-trigger:active {
+  transform:scale(.9);
+}
+
+[data-style=frosted] .today-context {
+  position:absolute;
+  top:calc(100% + 8px);
+  left:0;
+  right:0;
+  z-index:20;
+  padding:10px 12px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--paper);
+  color:var(--ink);
+  font-size:12px;
+  line-height:1.6;
+  box-shadow:var(--frosted-popover-shadow);
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transform:translateY(-4px) scale(.98);
+  transform-origin:top right;
+  transition:opacity .16s var(--frosted-ease),transform .18s var(--frosted-spring),visibility 0s linear .16s;
+}
+
+[data-style=frosted] .today-context::before {
+  content:'';
+  position:absolute;
+  top:-5px;
+  right:12px;
+  width:9px;
+  height:9px;
+  background:var(--paper);
+  border-top:1px solid var(--line);
+  border-left:1px solid var(--line);
+  transform:rotate(45deg);
+}
+
+[data-style=frosted] .frosted-selection-bar:hover .today-context,
+[data-style=frosted] .frosted-selection-bar:focus-within .today-context {
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0) scale(1);
+  transition:opacity .16s var(--frosted-ease),transform .18s var(--frosted-spring),visibility 0s linear 0s;
+}
+
+/* Calendar Sheet & Clock Widget Card */
+[data-style=frosted] .calendar-clock-group {
+  align-items:stretch;
+  background:var(--frosted-card);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:0 0 12px;
+  overflow:hidden;
+  box-shadow:0 2px 10px rgba(0,0,0,.04),inset 0 1px 0 var(--frosted-rim);
+}
+
+[data-style=frosted] .calendar-clock-group>.eyebrow {
+  width:100%;
+  background:var(--frosted-red);
+  color:#ffffff;
+  font-size:12px;
+  font-weight:650;
+  letter-spacing:.06em;
+  margin:0;
+  padding:7px 14px;
+  text-align:center;
+}
+
+[data-style=frosted] .calendar-clock-group .calendar {
+  padding:12px 14px;
+  border-bottom:1px solid var(--line);
+}
+
+[data-style=frosted] .month,
+[data-style=frosted] .weekday,
+[data-style=frosted] .lunar {
+  font-family:inherit;
+  letter-spacing:.01em;
+  padding-left:0;
+}
+
+[data-style=frosted] .month {
+  font-size:15px;
+  font-weight:650;
+  color:var(--frosted-red-ink);
+}
+
+[data-style=frosted] .day {
+  font-family:inherit;
+  font-weight:750;
+  letter-spacing:-.04em;
+  padding-right:0;
+  color:var(--ink);
+  font-variant-numeric:tabular-nums;
+}
+
+[data-style=frosted] .weekday {
+  font-size:15px;
+  font-weight:650;
+  color:var(--ink);
+}
+
+[data-style=frosted] .lunar {
+  font-size:12px;
+  color:var(--muted);
+}
+
+[data-style=frosted] .badge {
+  background:var(--frosted-red-soft);
+  color:var(--frosted-red-ink);
+  border-radius:999px;
+  padding:3px 10px;
+  font-weight:600;
+}
+
+[data-style=frosted] .season {
+  color:var(--ink);
+  margin:8px auto 0;
+}
+
+/* Sleek macOS-style Solar Term Capsule Progress Bar */
+[data-style=frosted] progress {
+  height:5px;
+  border-radius:999px;
+  background:var(--frosted-fill);
+}
+
+[data-style=frosted] progress::-webkit-progress-bar {
+  background:var(--frosted-fill);
+  border-radius:999px;
+}
+
+[data-style=frosted] progress::-webkit-progress-value {
+  background:var(--accent);
+  border-radius:999px;
+}
+
+/* World Clock Widget inside Left Sidebar */
+[data-style=frosted] .clock-container {
+  display:grid;
+  grid-template-columns:104px minmax(0,1fr);
+  column-gap:12px;
+  width:calc(100% - 20px);
+  margin:8px 10px 0;
+  padding:8px 6px;
+  border-top:0;
+  border-radius:10px;
+  align-items:center;
+  text-align:left;
+  transition:transform .18s var(--frosted-spring);
+}
+
+[data-style=frosted] .clock-container:hover {
+  background:var(--frosted-hover);
+}
+
+[data-style=frosted] .clock-container:active {
+  transform:scale(.98);
+}
+
+[data-style=frosted] .analog-clock {
+  width:104px;
+  height:104px;
+  grid-column:1;
+  grid-row:1 / 3;
+}
+
+[data-style=frosted] .clock-face {
+  fill:var(--paper);
+  stroke:var(--line);
+  stroke-width:1.6;
+}
+
+[data-style=frosted] .clock-major-tick,
+[data-style=frosted] .clock-hour,
+[data-style=frosted] .clock-minute {
+  stroke:var(--ink);
+}
+
+[data-style=frosted] .clock-numbers {
+  fill:var(--ink);
+  font-family:inherit;
+  font-weight:650;
+}
+
+[data-style=frosted] .clock-second {
+  stroke:var(--frosted-red);
+}
+
+[data-style=frosted] .clock-pin {
+  fill:var(--frosted-red);
+}
+
+[data-style=frosted] .digital-clock {
+  grid-column:2;
+  grid-row:1;
+  align-self:end;
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",system-ui,sans-serif;
+  font-size:21px;
+  font-weight:650;
+  font-variant-numeric:tabular-nums;
+  color:var(--ink);
+  letter-spacing:-.01em;
+}
+
+[data-style=frosted] .clock-caption {
+  grid-column:2;
+  grid-row:2;
+  align-self:start;
+  margin-top:2px;
+  letter-spacing:.02em;
+}
+
+
+
+/* Reminders-Style Widget Card with Circular Checkboxes & Spring Feedback */
+[data-style=frosted] .concept-shell .todo-note {
+  background:var(--frosted-card);
+  border:1px solid var(--line);
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 2px 10px rgba(0,0,0,.04),inset 0 1px 0 var(--frosted-rim);
+}
+
+[data-style=frosted] .concept-shell .todo-note summary {
+  padding:11px 14px;
+  font-size:15px;
+  font-weight:650;
+  letter-spacing:-.01em;
+  border-radius:15px;
+}
+
+[data-style=frosted] #todo-panel[open] > summary {
+  border-radius:15px 15px 0 0;
+  border-bottom:1px solid var(--line);
+}
+
+[data-style=frosted] .concept-shell .todo-note summary:hover {
+  background:var(--frosted-hover);
+}
+
+[data-style=frosted] .todo-body {
+  padding:10px 14px 12px;
+}
+
+[data-style=frosted] #todo-form {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  border-bottom:1px solid var(--line);
+  padding-bottom:10px;
+}
+
+[data-style=frosted] #todo-input {
+  flex:1 1 auto;
+  width:auto;
+  min-width:0;
+  padding:6px 10px;
+  border-radius:8px;
+  background:var(--frosted-fill);
+}
+
+[data-style=frosted] #todo-input:focus {
+  background:var(--paper);
+}
+
+[data-style=frosted] #todo-form button {
+  display:inline-grid;
+  place-items:center;
+  flex:0 0 30px;
+  width:30px;
+  height:30px;
+  padding:0;
+  border-radius:50%;
+  font-size:18px;
+  line-height:1;
+  color:var(--accent);
+  transition:transform .16s var(--frosted-spring);
+}
+
+[data-style=frosted] #todo-form button:hover:not(:disabled) {
+  background:var(--frosted-blue-soft);
+}
+
+[data-style=frosted] #todo-form button:active:not(:disabled) {
+  transform:scale(.88);
+}
+
+[data-style=frosted] #todo-list li {
+  border-bottom-color:var(--line);
+  padding:8px 0;
+}
+
+[data-style=frosted] #todo-list input[type=checkbox] {
+  appearance:none;
+  -webkit-appearance:none;
+  width:18px;
+  height:18px;
+  margin-top:2px;
+  border-radius:50%;
+  border:1.5px solid var(--muted);
+  background:transparent;
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+  transition:transform .16s var(--frosted-spring);
+}
+
+[data-style=frosted] #todo-list input[type=checkbox]:hover {
+  border-color:var(--accent);
+}
+
+[data-style=frosted] #todo-list input[type=checkbox]:active {
+  transform:scale(.86);
+}
+
+[data-style=frosted] #todo-list input[type=checkbox]:checked {
+  background:var(--accent);
+  border-color:var(--accent);
+  animation:frosted-pop .24s var(--frosted-spring);
+}
+
+[data-style=frosted] #todo-list input[type=checkbox]:checked::after {
+  content:'';
+  width:10px;
+  height:10px;
+  background-color:var(--paper);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5 4.8 9.2 10 3'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5 4.8 9.2 10 3'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+[data-style=frosted] #todo-list button {
+  border-radius:50%;
+  height:24px;
+  color:var(--muted);
+  transition:transform .15s var(--frosted-spring);
+}
+
+[data-style=frosted] #todo-list button:hover {
+  background:var(--frosted-red-soft);
+  color:var(--frosted-red-ink);
+}
+
+[data-style=frosted] #todo-list button:active {
+  transform:scale(.88);
+}
+
+/* Frosted Quote Widget Card */
+[data-style=frosted] .daily-quote {
+  background:var(--frosted-card);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:13px 14px;
+  box-shadow:0 2px 10px rgba(0,0,0,.04),inset 0 1px 0 var(--frosted-rim);
+}
+
+[data-style=frosted] .daily-quote h2 {
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.05em;
+  color:var(--muted);
+  margin-bottom:8px;
+}
+
+[data-style=frosted] .daily-quote blockquote {
+  font-size:15px;
+  line-height:1.6;
+  color:var(--ink);
+}
+
+:root[data-text-size=large][data-style=frosted] .daily-quote blockquote {
+  font-size:20px;
+}
+
+[data-style=frosted] .daily-quote>p {
+  margin-top:8px;
+}
+
+/* Right Pane: Unified Window Toolbar + Expansive Calendar Stage */
+[data-style=frosted] .concept-stage {
+  background:var(--frosted-stage);
+  padding:0 0 20px;
+  gap:16px;
+}
+
+/* Spotlight-Style Toolbar Search Field */
+[data-style=frosted] .concept-stage .search {
+  border-radius:0;
+  border:0;
+  border-bottom:1px solid var(--line);
+  background:var(--frosted-toolbar);
+  padding:9px 22px;
+  box-shadow:inset 0 1px 0 var(--frosted-rim);
+}
+
+[data-style=frosted] .concept-stage .search input {
+  padding:5px 10px;
+  border-radius:8px;
+  background:var(--frosted-fill);
+}
+
+[data-style=frosted] .concept-stage .search input:focus {
+  background:var(--paper);
+}
+
+[data-style=frosted] .concept-stage .search button {
+  display:inline-grid;
+  place-items:center;
+  width:28px;
+  height:28px;
+  border-radius:7px;
+  transition:transform .15s var(--frosted-spring);
+}
+
+[data-style=frosted] .concept-stage .search button:hover {
+  background:var(--frosted-hover);
+  color:var(--ink);
+}
+
+[data-style=frosted] .concept-stage .search button:active {
+  background:var(--frosted-press);
+  transform:scale(.92);
+}
+
+[data-style=frosted] #month-view,
+[data-style=frosted] .concept-stage .history-section {
+  padding-inline:24px;
+}
+
+/* Calendar Toolbar: Bold SF Month Title Left, Tactile Segmented < | Today | > Right */
+[data-style=frosted] .month-toolbar {
+  display:flex;
+  align-items:center;
+  gap:0;
+  margin-bottom:12px;
+}
+
+[data-style=frosted] .month-toolbar h2 {
+  order:1;
+  margin-right:auto;
+  font-size:28px;
+  font-weight:750;
+  letter-spacing:-.025em;
+  color:var(--ink);
+}
+
+[data-style=frosted] .month-toolbar button {
+  border:1px solid var(--line);
+  background:var(--paper);
+  color:var(--ink);
+  font-size:13px;
+  font-weight:500;
+  padding:5px 12px;
+  line-height:1.4;
+  border-radius:0;
+  box-shadow:0 1px 2px rgba(0,0,0,.04),inset 0 1px 0 var(--frosted-rim);
+  transition:transform .14s var(--frosted-spring);
+}
+
+[data-style=frosted] .month-toolbar button:hover:not(:disabled) {
+  background:var(--soft);
+}
+
+[data-style=frosted] .month-toolbar button:active:not(:disabled) {
+  background:var(--frosted-press);
+  transform:scale(.95);
+}
+
+[data-style=frosted] .month-toolbar button:nth-of-type(1) {
+  order:2;
+  border-radius:8px 0 0 8px;
+  border-right:0;
+  padding-inline:12px;
+}
+
+[data-style=frosted] .month-toolbar button:nth-of-type(3) {
+  order:3;
+  border-radius:0;
+  padding-inline:15px;
+}
+
+[data-style=frosted] .month-toolbar button:nth-of-type(2) {
+  order:4;
+  border-radius:0 8px 8px 0;
+  border-left:0;
+  padding-inline:12px;
+}
+
+/* Expansive Hairline Monthly Grid */
+[data-style=frosted] .month-grid {
+  border:1px solid var(--line);
+  border-radius:12px;
+  overflow:hidden;
+  gap:0;
+}
+
+[data-style=frosted] .month-weekday {
+  background:var(--frosted-toolbar);
+  color:var(--muted);
+  font-size:12px;
+  font-weight:650;
+  text-align:right;
+  padding:8px 10px;
+  border-right:0;
+  border-bottom:1px solid var(--line);
+}
+
+[data-style=frosted] .month-cell,
+[data-style=frosted] .month-blank {
+  min-height:80px;
+  padding:7px 8px;
+  gap:4px;
+  background:var(--paper);
+  border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  border-radius:0;
+  font-variant-numeric:tabular-nums;
+}
+
+[data-style=frosted] .month-cell {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  grid-template-rows:auto 1fr;
+  align-items:start;
+  column-gap:4px;
+  row-gap:6px;
+  transition:transform .14s var(--frosted-spring);
+}
+
+[data-style=frosted] .month-grid > :nth-child(7n) {
+  border-right:0;
+}
+
+[data-style=frosted] .month-grid > :nth-last-child(-n+7) {
+  border-bottom:0;
+}
+
+[data-style=frosted] .month-blank {
+  background:var(--frosted-blank);
+}
+
+[data-style=frosted] .month-cell.weekend {
+  background:var(--frosted-weekend);
+  color:var(--ink);
+}
+
+[data-style=frosted] .month-cell:hover {
+  background:var(--soft);
+}
+
+[data-style=frosted] .month-cell:active {
+  transform:scale(.988);
+}
+
+[data-style=frosted] .month-cell[aria-pressed=true] {
+  background:var(--frosted-cell-selected);
+  box-shadow:none;
+}
+
+[data-style=frosted] .month-number {
+  grid-column:2;
+  grid-row:1;
+  justify-self:end;
+  display:inline-grid;
+  place-items:center;
+  min-width:26px;
+  height:26px;
+  padding:0 5px;
+  border-radius:999px;
+  font-size:14px;
+  font-weight:500;
+  line-height:1;
+  color:var(--ink);
+}
+
+[data-style=frosted] .month-cell.weekend .month-number {
+  color:var(--muted);
+}
+
+/* Selected non-today date: Apple Calendar high-contrast circular badge */
+[data-style=frosted] .month-cell[aria-pressed=true]:not([aria-current=date]) .month-number {
+  background:var(--ink);
+  color:var(--paper);
+  font-weight:650;
+  animation:frosted-pop .22s var(--frosted-spring);
+}
+
+/* Today: iconic crimson circular badge */
+[data-style=frosted] .month-cell[aria-current=date] .month-number {
+  background:var(--frosted-red);
+  color:#ffffff;
+  font-weight:650;
+}
+
+[data-style=frosted] .month-cell[aria-current=date][aria-pressed=true] .month-number {
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--frosted-red) 28%,transparent);
+  animation:frosted-pop .22s var(--frosted-spring);
+}
+
+[data-style=frosted] .month-lunar {
+  grid-column:1;
+  grid-row:1;
+  align-self:center;
+  justify-self:start;
+  text-align:left;
+  font-size:11px;
+  line-height:1.3;
+  color:var(--muted);
+}
+
+/* Apple Calendar-style flat all-day event pill with clean circular calendar dot */
+[data-style=frosted] .month-detail {
+  grid-column:1 / -1;
+  grid-row:2;
+  align-self:end;
+  display:flex;
+  align-items:center;
+  gap:5px;
+  width:100%;
+  padding:2px 6px;
+  border-radius:4px;
+  background:var(--frosted-red-soft);
+  color:var(--frosted-red-ink);
+  font-size:11px;
+  font-weight:500;
+  line-height:1.35;
+}
+
+[data-style=frosted] .month-detail::before {
+  content:'';
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:var(--frosted-dot);
+  flex-shrink:0;
+}
+
+:root[data-text-size][data-style=frosted] .month-lunar,
+:root[data-text-size][data-style=frosted] .month-detail {
+  line-height:1.4;
+}
+
+/* History Bento Cards & Apple Capsule Controls inside Right Stage */
+[data-style=frosted] .section-heading {
+  gap:12px;
+  margin-bottom:10px;
+}
+
+[data-style=frosted] .section-heading span {
+  background:var(--line);
+}
+
+[data-style=frosted] .section-heading h2 {
+  font-size:15px;
+  font-weight:650;
+  letter-spacing:-.01em;
+  color:var(--ink);
+}
+
+[data-style=frosted] .concept-shell #history {
+  gap:12px;
+}
+
+[data-style=frosted] .concept-shell .history-card {
+  padding:13px 15px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:var(--soft);
+  box-shadow:inset 0 1px 0 var(--frosted-rim);
+  transition:transform .2s var(--frosted-spring),box-shadow .2s var(--frosted-ease);
+}
+
+[data-style=frosted] .concept-shell .history-card:hover {
+  transform:translateY(-2px);
+  box-shadow:0 6px 18px rgba(0,0,0,.07),inset 0 1px 0 var(--frosted-rim);
+}
+
+[data-style=frosted] .history-year {
+  font-family:inherit;
+  font-size:12px;
+  font-weight:650;
+  letter-spacing:.01em;
+  color:var(--accent);
+}
+
+[data-style=frosted] .concept-shell .history-card h3 {
+  font-family:inherit;
+  font-size:16px;
+  font-weight:650;
+  line-height:1.4;
+  margin:4px 0 6px;
+  color:var(--ink);
+}
+
+[data-style=frosted] .concept-shell .history-summary {
+  line-height:1.65;
+  color:var(--muted);
+}
+
+[data-style=frosted] .history-more {
+  color:var(--accent);
+  font-weight:500;
+  border-radius:6px;
+  padding:2px 4px;
+  margin-left:-4px;
+}
+
+[data-style=frosted] .history-more:hover {
+  background:var(--frosted-blue-soft);
+}
+
+[data-style=frosted] #history-show-more {
+  border-radius:999px;
+  border:1px solid var(--line);
+  background:var(--paper);
+  color:var(--accent);
+  font-weight:500;
+  box-shadow:0 1px 3px rgba(0,0,0,.05);
+  transition:transform .16s var(--frosted-spring);
+}
+
+[data-style=frosted] #history-show-more:hover {
+  background:var(--frosted-blue-soft);
+  border-color:var(--accent);
+}
+
+[data-style=frosted] #history-show-more:active {
+  transform:scale(.96);
+}
+
+/* 3. Floating Bottom Frosted Glass Dock with Contained Wave Magnification */
+[data-style=frosted] .concept-bottom {
+  margin:14px auto 0;
+  width:fit-content;
+  max-width:100%;
+  padding:12px 18px 10px;
+  border-radius:24px;
+  background:var(--frosted-dock);
+  backdrop-filter:blur(32px) saturate(195%);
+  -webkit-backdrop-filter:blur(32px) saturate(195%);
+  border:1px solid var(--frosted-dock-border);
+  box-shadow:var(--frosted-dock-shadow);
+}
+
+[data-style=frosted] .concept-bottom .shortcuts-section {
+  margin:0;
+}
+
+[data-style=frosted] .concept-bottom #shortcuts {
+  display:flex;
+  flex-direction:row;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:flex-end;
+  gap:8px;
+}
+
+[data-style=frosted] .concept-bottom .shortcut,
+[data-style=frosted] .concept-bottom .shortcut-link,
+[data-style=frosted] .concept-bottom .shortcut-add {
+  width:72px;
+}
+
+[data-style=frosted] .concept-bottom .shortcut-link,
+[data-style=frosted] .concept-bottom .shortcut-add {
+  flex-direction:column;
+  align-items:center;
+  gap:6px;
+  padding:4px 2px;
+  color:var(--ink);
+  font-size:12px;
+  font-weight:500;
+  border-radius:14px;
+}
+
+[data-style=frosted] .concept-bottom .shortcut-icon {
+  width:44px;
+  height:44px;
+  border-radius:12px;
+  background:var(--shortcut-icon-backdrop,var(--paper));
+  border:1px solid var(--line);
+  color:var(--ink);
+  font-size:17px;
+  box-shadow:0 4px 10px rgba(0,0,0,.11),inset 0 1px 0 var(--frosted-rim);
+  transition:transform .2s var(--frosted-spring),box-shadow .2s var(--frosted-ease);
+  transform-origin:center center;
+}
+
+[data-style=frosted] .concept-bottom :is(.shortcut,.shortcut-add):hover .shortcut-icon {
+  transform:translateY(-2px) scale(1.08);
+  box-shadow:0 8px 18px rgba(0,0,0,.18),inset 0 1px 0 var(--frosted-rim);
+}
+
+[data-style=frosted] .concept-bottom :is(.shortcut,.shortcut-add):active .shortcut-icon {
+  transform:scale(.95);
+}
+
+/* Contained Dock neighbor gentle wave lift (icon only, stays inside frame) */
+[data-style=frosted] .concept-bottom :is(.shortcut,.shortcut-add):has(+ :is(.shortcut,.shortcut-add):hover) .shortcut-icon,
+[data-style=frosted] .concept-bottom :is(.shortcut,.shortcut-add):hover + :is(.shortcut,.shortcut-add) .shortcut-icon {
+  transform:translateY(-1px) scale(1.03);
+}
+
+[data-style=frosted] .concept-bottom .shortcut-icon img {
+  width:24px;
+  height:24px;
+}
+
+[data-style=frosted] .concept-bottom .shortcut-add:first-of-type {
+  position:relative;
+  margin-left:10px;
+}
+
+[data-style=frosted] .concept-bottom .shortcut-add:first-of-type::before {
+  content:'';
+  position:absolute;
+  left:-10px;
+  top:8px;
+  bottom:24px;
+  width:1px;
+  background:var(--line);
+  pointer-events:none;
+}
+
+[data-style=frosted] .concept-bottom .shortcut-add .shortcut-icon {
+  background:var(--frosted-fill);
+  border:1px solid var(--line);
+  color:var(--ink);
+  box-shadow:inset 0 1px 0 var(--frosted-rim);
+  font-size:21px;
+}
+
+[data-style=frosted] .concept-bottom .shortcut-name {
+  max-width:68px;
+}
+
+[data-style=frosted] .concept-bottom .shortcut-edit {
+  right:-2px;
+  top:-4px;
+  width:22px;
+  height:22px;
+  border-radius:50%;
+  box-shadow:0 2px 6px rgba(0,0,0,.16);
+}
+
+/* 4. Frosted macOS Modal Sheets & Dialog Controls */
+[data-style=frosted] dialog:not(#clock-presentation) {
+  border-radius:18px;
+  border:1px solid var(--line);
+  background:var(--frosted-card);
+  backdrop-filter:blur(32px) saturate(185%);
+  -webkit-backdrop-filter:blur(32px) saturate(185%);
+  box-shadow:var(--frosted-popover-shadow);
+  animation:frosted-sheet-in .2s var(--frosted-ease);
+}
+
+[data-style=frosted] dialog:not(#clock-presentation)::backdrop {
+  background:rgba(15,18,28,.34);
+  backdrop-filter:blur(8px);
+}
+
+[data-style=frosted] dialog h2 {
+  font-family:inherit;
+  font-weight:700;
+  letter-spacing:-.02em;
+}
+
+[data-style=frosted] dialog :is(input,select) {
+  border-radius:9px;
+  background:var(--frosted-fill);
+  border:1px solid var(--line);
+}
+
+[data-style=frosted] dialog :is(input,select):focus {
+  background:var(--paper);
+  border-color:var(--accent);
+}
+
+[data-style=frosted] .dialog-actions button {
+  border-radius:9px;
+  font-weight:500;
+  transition:transform .15s var(--frosted-spring);
+}
+
+[data-style=frosted] .dialog-actions button:not(.primary):not(.danger) {
+  background:var(--frosted-fill);
+  color:var(--ink);
+}
+
+[data-style=frosted] .dialog-actions button:not(.primary):not(.danger):hover {
+  background:var(--frosted-fill-hover);
+}
+
+[data-style=frosted] .dialog-actions button:active {
+  transform:scale(.96);
+}
+
+/* Desktop Refinements */
+@media(min-width:1100px) {
+  [data-style=frosted] .calendar {
+    display:grid;
+    grid-template-columns:92px minmax(0,1fr);
+    align-items:center;
+    column-gap:8px;
+  }
+  [data-style=frosted] .calendar h1 {
+    grid-row:1 / 3;
+    display:flex;
+    align-items:baseline;
+    justify-content:center;
+    gap:4px;
+  }
+  [data-style=frosted] .month {
+    font-size:15px;
+    white-space:nowrap;
+  }
+  [data-style=frosted] .day {
+    font-size:48px;
+    line-height:1;
+  }
+  [data-style=frosted] .weekday {
+    margin:0;
+    align-self:end;
+    text-align:left;
+  }
+  [data-style=frosted] .lunar {
+    margin:3px 0 0;
+    align-self:start;
+    text-align:left;
+  }
+  [data-style=frosted] #festivals,
+  [data-style=frosted] .season {
+    grid-column:1 / -1;
+  }
+  [data-style=frosted] #festivals:empty {
+    display:none;
+  }
+  [data-style=frosted] .concept-shell #history {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:12px;
+  }
+  [data-style=frosted] .month-cell,
+  [data-style=frosted] .month-blank {
+    min-height:70px;
+  }
+  [data-style=frosted] #todo-empty {
+    padding:6px 0;
+  }
+  [data-style=frosted] #todo-list:empty,
+  [data-style=frosted] #todo-error:empty {
+    display:none;
+  }
+  [data-style=frosted] .todo-hint {
+    margin-top:6px;
+  }
+}
+
+@media(min-width:1500px) {
+  [data-style=frosted] .concept-shell {
+    grid-template-columns:344px minmax(0,1fr);
+  }
+  [data-style=frosted] .month-cell,
+  [data-style=frosted] .month-blank {
+    min-height:84px;
+  }
+}
+
+/* Laptop / Short Desktop Viewport Compact Rules */
+@media(min-width:1100px) and (max-height:850px) {
+  [data-style=frosted] header {
+    height:34px;
+  }
+  [data-style=frosted] main {
+    margin-top:10px;
+  }
+  [data-style=frosted] footer {
+    padding-block:4px;
+  }
+  [data-style=frosted] .concept-sidebar {
+    padding:12px;
+    gap:8px;
+  }
+  [data-style=frosted] .concept-stage {
+    padding-bottom:14px;
+    gap:10px;
+  }
+  [data-style=frosted] .concept-stage .search {
+    padding:6px 18px;
+  }
+  [data-style=frosted] #month-view,
+  [data-style=frosted] .concept-stage .history-section {
+    padding-inline:18px;
+  }
+  [data-style=frosted] .month-toolbar {
+    margin-bottom:8px;
+  }
+  [data-style=frosted] .month-toolbar h2 {
+    font-size:22px;
+  }
+  [data-style=frosted] .month-toolbar button {
+    padding-block:3px;
+  }
+  [data-style=frosted] .month-weekday {
+    padding:5px 8px;
+  }
+  [data-style=frosted] .month-cell,
+  [data-style=frosted] .month-blank {
+    min-height:52px;
+    padding:4px 7px;
+    gap:2px;
+  }
+  [data-style=frosted] .month-cell {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    align-content:start;
+    align-items:center;
+    column-gap:4px;
+  }
+  [data-style=frosted] .month-lunar {
+    grid-column:1;
+    grid-row:1;
+    justify-self:start;
+  }
+  [data-style=frosted] .month-number {
+    grid-column:2;
+    grid-row:1;
+    justify-self:end;
+    min-width:24px;
+    height:24px;
+    font-size:13px;
+  }
+  [data-style=frosted] .month-detail {
+    grid-column:1 / -1;
+    margin-top:2px;
+  }
+  [data-style=frosted] .calendar-clock-group {
+    padding-bottom:8px;
+  }
+  [data-style=frosted] .calendar-clock-group>.eyebrow {
+    padding:5px 12px;
+  }
+  [data-style=frosted] .calendar-clock-group .calendar {
+    padding:8px 12px 10px;
+  }
+  [data-style=frosted] .clock-container {
+    margin:6px 10px 0;
+    width:calc(100% - 20px);
+    padding:6px;
+    grid-template-columns:92px minmax(0,1fr);
+  }
+  [data-style=frosted] .analog-clock {
+    width:92px;
+    height:92px;
+  }
+  [data-style=frosted] .concept-shell .todo-note summary {
+    padding-block:8px;
+  }
+  [data-style=frosted] .daily-quote {
+    padding:9px 12px;
+  }
+  [data-style=frosted] .concept-shell .history-card {
+    padding:10px 12px;
+  }
+  [data-style=frosted] .concept-bottom {
+    margin-top:10px;
+    padding:10px 14px 8px;
+    border-radius:18px;
+  }
+  [data-style=frosted] .concept-bottom .shortcut-icon {
+    width:36px;
+    height:36px;
+    border-radius:10px;
+  }
+  [data-style=frosted] .concept-bottom .shortcut-icon img {
+    width:20px;
+    height:20px;
+  }
+}
+
+/* Tablet Layout */
+@media(max-width:1099px) {
+  [data-style=frosted] main {
+    width:calc(100% - 32px);
+  }
+  [data-style=frosted] .concept-shell {
+    grid-template-columns:284px minmax(0,1fr);
+  }
+  [data-style=frosted] .concept-sidebar {
+    padding:14px;
+  }
+  [data-style=frosted] #month-view,
+  [data-style=frosted] .concept-stage .history-section {
+    padding-inline:16px;
+  }
+  [data-style=frosted] .concept-stage .search {
+    padding:8px 16px;
+  }
+}
+
+/* Narrow Tablet & Mobile Layout */
+@media(max-width:859px) {
+  [data-style=frosted] .concept-shell {
+    display:flex;
+    flex-direction:column;
+  }
+  [data-style=frosted] .concept-sidebar {
+    border-right:0;
+    border-bottom:1px solid var(--line);
+    padding:16px;
+  }
+}
+
+@media(max-width:699px) {
+  [data-style=frosted] header {
+    height:auto;
+    padding:8px 12px;
+  }
+  [data-style=frosted] main {
+    width:calc(100% - 20px);
+    margin-top:10px;
+  }
+  [data-style=frosted] .concept-shell {
+    border-radius:14px;
+  }
+  [data-style=frosted] .concept-stage {
+    padding-bottom:16px;
+  }
+  [data-style=frosted] #month-view,
+  [data-style=frosted] .concept-stage .history-section {
+    padding-inline:12px;
+  }
+  [data-style=frosted] .month-toolbar {
+    flex-wrap:wrap;
+    row-gap:8px;
+  }
+  [data-style=frosted] .month-toolbar h2 {
+    font-size:20px;
+  }
+  [data-style=frosted] .month-toolbar button {
+    padding:5px 9px;
+    font-size:12px;
+  }
+  [data-style=frosted] .month-weekday {
+    padding:6px 4px;
+    text-align:center;
+    font-size:11px;
+  }
+  [data-style=frosted] .month-cell,
+  [data-style=frosted] .month-blank {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    min-height:60px;
+    padding:4px 3px;
+    gap:2px;
+  }
+  [data-style=frosted] .month-number {
+    align-self:center;
+    min-width:22px;
+    height:22px;
+    font-size:12px;
+  }
+  [data-style=frosted] .month-lunar {
+    align-self:center;
+    text-align:center;
+    font-size:10px;
+  }
+  [data-style=frosted] .month-detail {
+    padding:1px 4px;
+    gap:3px;
+    font-size:10px;
+  }
+  [data-style=frosted] .month-detail::before {
+    width:4px;
+    height:4px;
+  }
+  [data-style=frosted] .concept-bottom {
+    width:100%;
+    padding:8px 10px;
+    border-radius:16px;
+  }
+  [data-style=frosted] .concept-bottom .shortcut,
+  [data-style=frosted] .concept-bottom .shortcut-link,
+  [data-style=frosted] .concept-bottom .shortcut-add {
+    width:64px;
+  }
+  [data-style=frosted] .concept-bottom .shortcut-add:first-of-type {
+    margin-left:0;
+  }
+  [data-style=frosted] .concept-bottom .shortcut-add:first-of-type::before {
+    display:none;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  [data-style=frosted] *,
+  [data-style=frosted] *::before,
+  [data-style=frosted] *::after {
+    animation:none!important;
+    transition:none!important;
+  }
+  [data-style=frosted] .concept-bottom :is(.shortcut,.shortcut-add):hover .shortcut-icon {
+    transform:none!important;
+  }
+}

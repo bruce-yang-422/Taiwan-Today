@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
 
 test('packaged extension reads spreadsheets offline under MV3 CSP', async () => {
-  const extension = resolve('dist');
+  const extension = resolve('browser-extension', 'dist');
   const context = await chromium.launchPersistentContext('', { channel: 'chromium', headless: true, args: [`--disable-extensions-except=${extension}`, `--load-extension=${extension}`] });
   try {
     await context.setOffline(true);

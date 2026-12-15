@@ -1,0 +1,3296 @@
+[
+  {
+    "id": "famous-0001",
+    "category": "famous",
+    "text": "閱讀使人充實，交談使人敏捷，寫作使人精確。",
+    "source": "培根（台灣今日曆譯）",
+    "sourceUrl": "https://www.gutenberg.org/files/575/575-h/575-h.htm",
+    "originalText": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+    "sourceWork": "Essays · Of Studies"
+  },
+  {
+    "category": "famous",
+    "text": "有無相生，難易相成，長短相形，高下相盈，音聲相和，前後相隨。",
+    "source": "老子・《道德經》二章",
+    "originalText": "有無相生，難易相成，長短相形，高下相盈，音聲相和，前後相隨。",
+    "sourceWork": "《道德經》二章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0002"
+  },
+  {
+    "id": "famous-0003",
+    "category": "famous",
+    "text": "相信自己：每顆心都會隨那根鐵弦共鳴。",
+    "source": "愛默生（台灣今日曆譯）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+    "originalText": "Trust thyself: every heart vibrates to that iron string.",
+    "sourceWork": "Self-Reliance"
+  },
+  {
+    "id": "famous-0004",
+    "category": "famous",
+    "text": "困擾人們的不是事物，而是人們看待事物的觀點。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Men are disturbed not by things, but by the views which they take of things.",
+    "sourceWork": "The Enchiridion · V（依所引英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/files/45109/45109-h/45109-h.htm"
+  },
+  {
+    "id": "famous-0005",
+    "category": "famous",
+    "text": "簡化，再簡化。",
+    "source": "梭羅（台灣今日曆譯）",
+    "sourceUrl": "https://www.gutenberg.org/files/205/205-h/205-h.htm",
+    "originalText": "Simplify, simplify.",
+    "sourceWork": "Walden · Where I Lived, and What I Lived For"
+  },
+  {
+    "category": "famous",
+    "text": "一個人確實就是他所思考的樣子；他的品格，是全部思想的總和。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "A man is literally what he thinks, his character being the complete sum of all his thoughts.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0006"
+  },
+  {
+    "id": "famous-0007",
+    "category": "famous",
+    "text": "不合宜的事，就不要做。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "If it be not fitting, do it not.",
+    "sourceWork": "Meditations · Book XII, XIII（節錄；依所引英譯本章節）",
+    "sourceUrl": "https://www.gutenberg.org/files/2680/2680-h/2680-h.htm"
+  },
+  {
+    "category": "famous",
+    "text": "願中國青年都擺脫冷氣，只是向上走，不必聽自暴自棄者流的話。",
+    "source": "魯迅・《熱風・隨感錄・四十一》",
+    "originalText": "願中國青年都擺脫冷氣，只是向上走，不必聽自暴自棄者流的話。",
+    "sourceWork": "《熱風・隨感錄・四十一》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%86%B1%E9%A2%A8/%E9%9A%A8%E6%84%9F%E9%8C%84/%E5%9B%9B%E5%8D%81%E4%B8%80",
+    "id": "famous-0008"
+  },
+  {
+    "id": "famous-0009",
+    "category": "famous",
+    "text": "每天我都會發現一些令我欣喜的事。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "sourceUrl": "https://www.gutenberg.org/files/2397/2397-h/2397-h.htm",
+    "originalText": "Every day I find out something which makes me glad.",
+    "sourceWork": "The Story of My Life · Letter to Rev. Phillips Brooks, June 8, 1891"
+  },
+  {
+    "category": "famous",
+    "text": "飲食有節，不吃到昏沉，不喝到失神。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "Eat not to dullness; drink not to elevation.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0010"
+  },
+  {
+    "category": "famous",
+    "text": "在只關乎他自己的領域裡，他的獨立自主本來就應是絕對的。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "In the part which merely concerns himself, his independence is, of right, absolute.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0011"
+  },
+  {
+    "category": "famous",
+    "text": "凡是關於某物存在的知識，都必須有一部分依賴經驗。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "All knowledge that something exists must be in part dependent on experience.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0012"
+  },
+  {
+    "category": "famous",
+    "text": "如果女人和男人同樣具有理性，是誰讓男人成為唯一的裁判？",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "Who made man the exclusive judge, if woman partake with him the gift of reason?",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0013"
+  },
+  {
+    "category": "famous",
+    "text": "報復只是讓人與敵人扯平；放下報復，才使人高於敵人，因為寬恕是王者的作為。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Certainly, in taking revenge, a man is but even with his enemy; but in passing it over, he is superior; for it is a prince's part to pardon.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0014"
+  },
+  {
+    "category": "famous",
+    "text": "挫其銳，解其紛，和其光，同其塵。",
+    "source": "老子・《道德經》四章",
+    "originalText": "挫其銳，解其紛，和其光，同其塵。",
+    "sourceWork": "《道德經》四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0015"
+  },
+  {
+    "id": "famous-0016",
+    "category": "famous",
+    "text": "堅持做自己；不要模仿。",
+    "source": "愛默生（台灣今日曆譯）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+    "originalText": "Insist on yourself; never imitate.",
+    "sourceWork": "Self-Reliance"
+  },
+  {
+    "id": "famous-0017",
+    "category": "famous",
+    "text": "只說必要的話，並且言簡意賅。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "speak merely what is needful, and in few words.",
+    "sourceWork": "The Enchiridion · XXXIII（節錄；依所引英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/files/45109/45109-h/45109-h.htm"
+  },
+  {
+    "id": "famous-0018",
+    "category": "famous",
+    "text": "事物沒有改變；改變的是我們。",
+    "source": "梭羅（台灣今日曆譯）",
+    "sourceUrl": "https://www.gutenberg.org/files/205/205-h/205-h.htm",
+    "originalText": "Things do not change; we change.",
+    "sourceWork": "Walden · Conclusion"
+  },
+  {
+    "category": "famous",
+    "text": "行動是思想開出的花，喜悅與痛苦是它的果實；人就這樣收穫自己耕作的甘苦。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "Act is the blossom of thought, and joy and suffering are its fruits; thus does a man garner in the sweet and bitter fruitage of his own husbandry.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0019"
+  },
+  {
+    "id": "famous-0020",
+    "category": "famous",
+    "text": "不真實的話，就不要說。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "If it be not true, speak it not.",
+    "sourceWork": "Meditations · Book XII, XIII（節錄；依所引英譯本章節）",
+    "sourceUrl": "https://www.gutenberg.org/files/2680/2680-h/2680-h.htm"
+  },
+  {
+    "category": "famous",
+    "text": "能做事的做事，能發聲的發聲。",
+    "source": "魯迅・《熱風・隨感錄・四十一》",
+    "originalText": "能做事的做事，能發聲的發聲。",
+    "sourceWork": "《熱風・隨感錄・四十一》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%86%B1%E9%A2%A8/%E9%9A%A8%E6%84%9F%E9%8C%84/%E5%9B%9B%E5%8D%81%E4%B8%80",
+    "id": "famous-0021"
+  },
+  {
+    "category": "famous",
+    "text": "過去的已經過去，無法挽回；智者忙於現在與未來，糾纏往事只是徒然耗費自己。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "That which is past is gone, and irrevocable; and wise men have enough to do, with things present and to come; therefore they do but trifle with themselves, that labor in past matters.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0022"
+  },
+  {
+    "category": "famous",
+    "text": "天長地久。天地所以能長且久者，以其不自生，故能長生。",
+    "source": "老子・《道德經》七章",
+    "originalText": "天長地久。天地所以能長且久者，以其不自生，故能長生。",
+    "sourceWork": "《道德經》七章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0023"
+  },
+  {
+    "id": "famous-0024",
+    "category": "famous",
+    "text": "除了你自己，沒有什麼能帶給你內心的平靜。",
+    "source": "愛默生（台灣今日曆譯）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944-images.html",
+    "originalText": "Nothing can bring you peace but yourself.",
+    "sourceWork": "Self-Reliance"
+  },
+  {
+    "category": "famous",
+    "text": "我們能掌握的是觀點、目標、欲望、厭惡，總之，是屬於我們自己的作為。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Within our power are opinion, aim, desire, aversion, and, in one word, whatever affairs are our own.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0025"
+  },
+  {
+    "category": "famous",
+    "text": "我們大多數人，都把幸福視為人間一切努力的正當目的。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "Certainly most of us regard happiness as the proper end of all earthly enterprise.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0026"
+  },
+  {
+    "id": "famous-0027",
+    "category": "famous",
+    "text": "比起愛情、金錢與名聲，請給我真實。",
+    "source": "梭羅（台灣今日曆譯）",
+    "sourceUrl": "https://www.gutenberg.org/files/205/205-h/205-h.htm",
+    "originalText": "Rather than love, than money, than fame, give me truth.",
+    "sourceWork": "Walden · Conclusion"
+  },
+  {
+    "category": "famous",
+    "text": "若不播下有用的種子，許多無用的雜草種子就會落入其中，繼續滋長。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "If no useful seeds are put into it, then an abundance of useless weed-seeds will fall therein, and will continue to produce their kind.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0028"
+  },
+  {
+    "category": "famous",
+    "text": "一心研究報復的人，讓原本可以癒合的傷口始終鮮血淋漓。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "This is certain, that a man that studieth revenge, keeps his own wounds green, which otherwise would heal, and do well.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0029"
+  },
+  {
+    "category": "famous",
+    "text": "上善若水，水善利萬物而不爭。",
+    "source": "老子・《道德經》八章",
+    "originalText": "上善若水，水善利萬物而不爭。",
+    "sourceWork": "《道德經》八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0030"
+  },
+  {
+    "category": "famous",
+    "text": "我們只表達了自己的一半，並且為各自代表的神聖理念感到羞怯。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "We but half express ourselves, and are ashamed of that divine idea which each of us represents.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0031"
+  },
+  {
+    "category": "famous",
+    "text": "經常讓自己退回內心，在其中恢復精神、更新自己。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Afford then thyself this retiring continually, and thereby refresh and renew thyself.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0032"
+  },
+  {
+    "category": "famous",
+    "text": "有一分熱，發一分光，就令螢火一般，也可以在黑暗裏發一點光，不必等候炬火。",
+    "source": "魯迅・《熱風・隨感錄・四十一》",
+    "originalText": "有一分熱，發一分光，就令螢火一般，也可以在黑暗裏發一點光，不必等候炬火。",
+    "sourceWork": "《熱風・隨感錄・四十一》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%86%B1%E9%A2%A8/%E9%9A%A8%E6%84%9F%E9%8C%84/%E5%9B%9B%E5%8D%81%E4%B8%80",
+    "id": "famous-0033"
+  },
+  {
+    "category": "famous",
+    "text": "身體、財產、名聲、職位，以及不真正屬於我們自己的事，都不在我們的掌握之中。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Beyond our power are body, property, reputation, office, and, in one word, whatever are not properly our own affairs.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0034"
+  },
+  {
+    "category": "famous",
+    "text": "只說有益於自己或他人的話，避免無謂的閒談。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "Speak not but what may benefit others or yourself; avoid trifling conversation.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0035"
+  },
+  {
+    "category": "famous",
+    "text": "每個人都是自身身體、心智與精神健康的適當守護者。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "Each is the proper guardian of his own health, whether bodily, or mental and spiritual.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0036"
+  },
+  {
+    "category": "famous",
+    "text": "一切關於何者有用的判斷，都依賴於何者本身具有價值的判斷。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "Thus all judgements as to what is useful depend upon judgements as to what has value on its own account.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0037"
+  },
+  {
+    "category": "famous",
+    "text": "與我們私下對自己的看法相比，公眾輿論只是個軟弱的暴君。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "Public opinion is a weak tyrant compared with our own private opinion.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0038"
+  },
+  {
+    "category": "famous",
+    "text": "先生，您想必不會主張，一項不以理性為根據的義務，仍能約束人吧？",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "For surely, sir, you will not assert, that a duty can be binding which is not founded on reason?",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0039"
+  },
+  {
+    "category": "famous",
+    "text": "順境中的美德是節制，逆境中的美德是堅毅；後者在道德上更具英雄氣概。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "The virtue of prosperity, is temperance; the virtue of adversity, is fortitude; which in morals is the more heroical virtue.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0040"
+  },
+  {
+    "category": "famous",
+    "text": "富貴而驕，自遺其咎。功成身退，天之道。",
+    "source": "老子・《道德經》九章",
+    "originalText": "富貴而驕，自遺其咎。功成身退，天之道。",
+    "sourceWork": "《道德經》九章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0041"
+  },
+  {
+    "category": "famous",
+    "text": "沿著這個過程前行，人終會發現自己是心靈的園丁、生活的引導者。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "By pursuing this process, a man sooner or later discovers that he is the master-gardener of his soul, the director of his life.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0042"
+  },
+  {
+    "category": "famous",
+    "text": "想成為真正的人，就必須不盲從。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Whoso would be a man, must be a nonconformist.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0043"
+  },
+  {
+    "category": "famous",
+    "text": "渴望幸福的意志，同樣鼓舞著哲學家、王子與掃煙囪的人。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "The will to be happy animates alike the philosopher, the prince and the chimney-sweep.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0044"
+  },
+  {
+    "category": "famous",
+    "text": "必須追求或避開某件事時，也要保持審慎、溫和與節制。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Where it is practically necessary for you to pursue or avoid anything, do even this with discretion and gentleness and moderation.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0045"
+  },
+  {
+    "category": "famous",
+    "text": "世界只是變化，人生則是看法。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "This world is mere change, and this life, opinion.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0046"
+  },
+  {
+    "category": "famous",
+    "text": "生命的路是進步的，總是沿著無限的精神三角形的斜面向上走，什麼都阻止他不得。",
+    "source": "魯迅・《熱風・隨感錄・六十六》",
+    "originalText": "生命的路是進步的，總是沿著無限的精神三角形的斜面向上走，什麼都阻止他不得。",
+    "sourceWork": "《熱風・隨感錄・六十六》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%86%B1%E9%A2%A8/%E9%9A%A8%E6%84%9F%E9%8C%84/%E5%85%AD%E5%8D%81%E5%85%AD",
+    "id": "famous-0047"
+  },
+  {
+    "category": "famous",
+    "text": "順境並非沒有恐懼與煩惱，逆境也並非沒有安慰與希望。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Prosperity is not without many fears and distastes; and adversity is not without comforts and hopes.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0048"
+  },
+  {
+    "category": "famous",
+    "text": "一個人怎樣看待自己，決定了，或者更確切地說，顯示了他的命運。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "What a man thinks of himself, that it is which determines, or rather indicates, his fate.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0049"
+  },
+  {
+    "category": "famous",
+    "text": "生而不有，為而不恃，長而不宰。",
+    "source": "老子・《道德經》十章",
+    "originalText": "生而不有，為而不恃，長而不宰。",
+    "sourceWork": "《道德經》十章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0050"
+  },
+  {
+    "category": "famous",
+    "text": "對自己釋懷，你便能獲得世界的贊同。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Absolve you to yourself, and you shall have the suffrage of the world.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0051"
+  },
+  {
+    "category": "famous",
+    "text": "開始任何行動時，先提醒自己這項行動的性質。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "When you set about any action, remind yourself of what nature the action is.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0052"
+  },
+  {
+    "category": "famous",
+    "text": "作為自己收成的收割者，人同時從痛苦與幸福中學習。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "As the reaper of his own harvest, man learns both by suffering and bliss.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0053"
+  },
+  {
+    "category": "famous",
+    "text": "美德如珍貴的香料，燃燒或壓碎時最芬芳；順境顯露惡習，逆境顯露美德。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Certainly virtue is like precious odors, most fragrant when they are incensed, or crushed: for prosperity doth best discover vice, but adversity doth best discover virtue.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0054"
+  },
+  {
+    "category": "famous",
+    "text": "故有之以為利，無之以為用。",
+    "source": "老子・《道德經》十一章",
+    "originalText": "故有之以為利，無之以為用。",
+    "sourceWork": "《道德經》十一章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0055"
+  },
+  {
+    "category": "famous",
+    "text": "彷彿消磨時間可以不傷害永恆似的。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "As if you could kill time without injuring eternity.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0056"
+  },
+  {
+    "category": "famous",
+    "text": "當我第一次有意識地使用一個詞，我學會了生活、思考與希望。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "With the first word I used intelligently, I learned to live, to think, to hope.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0057"
+  },
+  {
+    "category": "famous",
+    "text": "死亡懸在你頭上；趁你還活著、還能做到，就行善吧。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Death hangs over thee: whilst yet thou livest, whilst thou mayest, be good.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0058"
+  },
+  {
+    "category": "famous",
+    "text": "讓每件物品各有其位，讓每項事務各有其時。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "Let all your things have their places; let each part of your business have its time.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0059"
+  },
+  {
+    "category": "famous",
+    "text": "首先，當權者試圖壓制的意見，可能是對的。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "First: the opinion which it is attempted to suppress by authority may possibly be true.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0060"
+  },
+  {
+    "category": "famous",
+    "text": "問題在於：這種知識具有普遍性，而一切經驗都是個別的。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "The problem arises through the fact that such knowledge is general, whereas all experience is particular.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0061"
+  },
+  {
+    "category": "famous",
+    "text": "什麼是路？就是從沒路的地方踐踏出來的，從只有荊棘的地方開辟出來的。",
+    "source": "魯迅・《熱風・隨感錄・六十六》",
+    "originalText": "什麼是路？就是從沒路的地方踐踏出來的，從只有荊棘的地方開辟出來的。",
+    "sourceWork": "《熱風・隨感錄・六十六》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%86%B1%E9%A2%A8/%E9%9A%A8%E6%84%9F%E9%8C%84/%E5%85%AD%E5%8D%81%E5%85%AD",
+    "id": "famous-0062"
+  },
+  {
+    "category": "famous",
+    "text": "對於我本來就擁有的權利，我不能同意付費把它當作特權取得。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "cannot consent to pay for a privilege where I have intrinsic right.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0063"
+  },
+  {
+    "category": "famous",
+    "text": "不要為不屬於自己的優點而得意。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Be not elated at any excellence not your own.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0064"
+  },
+  {
+    "category": "famous",
+    "text": "人們往往運用理性替不知何時接受的偏見辯護，而不是根除它們。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "Men, in general, seem to employ their reason to justify prejudices, which they have imbibed, they cannot trace how, rather than to root them out.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0065"
+  },
+  {
+    "category": "famous",
+    "text": "把自己知道的事都說出來的人，也會把自己不知道的事說出來。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "For he that talketh what he knoweth, will also talk what he knoweth not.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0066"
+  },
+  {
+    "category": "famous",
+    "text": "人們急於改善處境，卻不願改善自己，因此仍受束縛。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "Men are anxious to improve their circumstances, but are unwilling to improve themselves; they therefore remain bound.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0067"
+  },
+  {
+    "category": "famous",
+    "text": "濁而靜之，徐清。安以動之，徐生。",
+    "source": "老子・《道德經》十五章",
+    "originalText": "濁而靜之，徐清。安以動之，徐生。",
+    "sourceWork": "《道德經》十五章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0068"
+  },
+  {
+    "category": "famous",
+    "text": "大多數人過著默默絕望的生活。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "The mass of men lead lives of quiet desperation.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0069"
+  },
+  {
+    "category": "famous",
+    "text": "順從那些對你已失去意義的習俗，會分散你的力量。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "The objection to conforming to usages that have become dead to you is that it scatters your force.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0070"
+  },
+  {
+    "category": "famous",
+    "text": "不要要求事情如你所願發生；願意接受事情實際的發生，你便能安然前行。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Demand not that events should happen as you wish; but wish them to happen as they do happen, and you will go on well.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0071"
+  },
+  {
+    "category": "famous",
+    "text": "翡翠若沒有受到稱讚，難道本身就會變差、變得卑微嗎？",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Doth the emerald become worse in itself, or more vile if it be not commended?",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0072"
+  },
+  {
+    "category": "famous",
+    "text": "人類總不會寂寞，因為生命是進步的，是樂天的。",
+    "source": "魯迅・《熱風・隨感錄・六十六》",
+    "originalText": "人類總不會寂寞，因為生命是進步的，是樂天的。",
+    "sourceWork": "《熱風・隨感錄・六十六》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%86%B1%E9%A2%A8/%E9%9A%A8%E6%84%9F%E9%8C%84/%E5%85%AD%E5%8D%81%E5%85%AD",
+    "id": "famous-0073"
+  },
+  {
+    "category": "famous",
+    "text": "擁有行善的力量，才是追求高位真正而正當的目的。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "But power to do good, is the true and lawful end of aspiring.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0074"
+  },
+  {
+    "category": "famous",
+    "text": "見素抱樸，少思寡慾，絕學無憂。",
+    "source": "老子・《道德經》十九章",
+    "originalText": "見素抱樸，少思寡慾，絕學無憂。",
+    "sourceWork": "《道德經》十九章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0075"
+  },
+  {
+    "category": "famous",
+    "text": "我已瞥見彼岸，如今能靠著抵達那裡的希望生活。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "have had a glimpse of the shore, and can now live by the hope of reaching it.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0076"
+  },
+  {
+    "category": "famous",
+    "text": "人以為思想可以藏起來；其實它很快會凝結成習慣，習慣又會固化成處境。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "Men imagine that thought can be kept secret, but it cannot; it rapidly crystallizes into habit, and habit solidifies into circumstance.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0077"
+  },
+  {
+    "category": "famous",
+    "text": "做好你的工作，你就會增強自己。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Do your work, and you shall reinforce yourself.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0078"
+  },
+  {
+    "category": "famous",
+    "text": "所謂認命，是已經確定的絕望。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "What is called resignation is confirmed desperation.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0079"
+  },
+  {
+    "category": "famous",
+    "text": "每逢變故，記得回到自身，問自己有什麼能力可以應對。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Upon every accident, remember to turn toward yourself and inquire what faculty you have for its use.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0080"
+  },
+  {
+    "category": "famous",
+    "text": "履行職責時，把最好的榜樣放在眼前；模仿就是一整套教誨。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "In the discharge of thy place, set before thee the best examples; for imitation is a globe of precepts.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0081"
+  },
+  {
+    "category": "famous",
+    "text": "決心做該做的事，決定了就切實完成。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "Resolve to perform what you ought; perform without fail what you resolve.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0082"
+  },
+  {
+    "category": "famous",
+    "text": "他們無權替全人類決定答案，也無權剝奪他人判斷的機會。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "They have no authority to decide the question for all mankind, and exclude every other person from the means of judging.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0083"
+  },
+  {
+    "category": "famous",
+    "text": "我們即使對某物所知的命題很少，仍可能藉由直接認識而了解它。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "We may have knowledge of a thing by acquaintance even if we know very few propositions about it--theoretically we need not know any propositions about it.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0084"
+  },
+  {
+    "category": "famous",
+    "text": "曲則全，枉則直，窪則盈，敝則新，少則得，多則惑。",
+    "source": "老子・《道德經》二十二章",
+    "originalText": "曲則全，枉則直，窪則盈，敝則新，少則得，多則惑。",
+    "sourceWork": "《道德經》二十二章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0085"
+  },
+  {
+    "category": "famous",
+    "text": "自然啊！萬物出於你，存於你，也歸向你。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "O Nature! from thee are all things, in thee all things subsist, and to thee all tend.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0086"
+  },
+  {
+    "category": "famous",
+    "text": "我們改良點自己，保全些別人；想些互助的方法，收了互害的局面罷！",
+    "source": "魯迅・《熱風・隨感錄・六十四》",
+    "originalText": "我們改良點自己，保全些別人；想些互助的方法，收了互害的局面罷!",
+    "sourceWork": "《熱風・隨感錄・六十四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%86%B1%E9%A2%A8/%E9%9A%A8%E6%84%9F%E9%8C%84/%E5%85%AD%E5%8D%81%E5%9B%9B",
+    "id": "famous-0087"
+  },
+  {
+    "category": "famous",
+    "text": "對於不隨俗的人，世界會用不悅來鞭打他。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "For nonconformity the world whips you with its displeasure.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0088"
+  },
+  {
+    "id": "famous-0089",
+    "category": "famous",
+    "text": "不對任何人懷抱惡意，對所有人心存仁愛。",
+    "source": "林肯（台灣今日曆譯）",
+    "sourceUrl": "https://www.abrahamlincolnonline.org/lincoln/speeches/inaug2.htm",
+    "originalText": "With malice toward none; with charity for all;",
+    "sourceWork": "Second Inaugural Address · March 4, 1865（節錄）"
+  },
+  {
+    "id": "famous-0090",
+    "category": "famous",
+    "text": "沒有什麼魅力能比得上一顆溫柔的心。",
+    "source": "珍・奧斯汀《愛瑪》・愛瑪（台灣今日曆譯）",
+    "originalText": "There is no charm equal to tenderness of heart",
+    "sourceWork": "Emma · 愛瑪的自語（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/files/158/158-h/158-h.htm"
+  },
+  {
+    "id": "famous-0091",
+    "category": "famous",
+    "text": "簡潔是機智的靈魂。",
+    "source": "莎士比亞《哈姆雷特》・波洛涅斯（台灣今日曆譯）",
+    "originalText": "brevity is the soul of wit",
+    "sourceWork": "Hamlet · Act II, Scene II · Polonius（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/files/1524/1524-h/1524-h.htm"
+  },
+  {
+    "id": "famous-0092",
+    "category": "famous",
+    "text": "希望是長著羽毛的東西。",
+    "source": "艾蜜莉・狄金生（台灣今日曆譯）",
+    "originalText": "Hope is the thing with feathers",
+    "sourceWork": "Poems · HOPE（首行節錄；依所引早期編訂本）",
+    "sourceUrl": "https://www.gutenberg.org/files/12242/12242-h/12242-h.htm"
+  },
+  {
+    "id": "famous-0093",
+    "category": "famous",
+    "text": "一切藝術都是全然無用的。",
+    "source": "王爾德（台灣今日曆譯）",
+    "originalText": "All art is quite useless.",
+    "sourceWork": "The Picture of Dorian Gray · Preface",
+    "sourceUrl": "https://www.gutenberg.org/files/174/174-h/174-h.htm"
+  },
+  {
+    "category": "famous",
+    "text": "人不能直接選擇處境，卻能選擇思想，進而間接而確實地塑造處境。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "A man cannot directly choose his circumstances, but he can choose his thoughts, and so indirectly, yet surely, shape his circumstances.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0094"
+  },
+  {
+    "category": "famous",
+    "text": "能堅定建立自身原則的心智必須強大；因為普遍存在的智識怯懦，使許多人退縮或半途而廢。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "The mind must be strong that resolutely forms its own principles; for a kind of intellectual cowardice prevails which makes many men shrink from the task, or only do it by halves.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0095"
+  },
+  {
+    "category": "famous",
+    "text": "也要維護下級職位的權責；統籌指導，比事事插手更值得尊重。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Preserve likewise the rights of inferior places; and think it more honor, to direct in chief, than to be busy in all.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0096"
+  },
+  {
+    "category": "famous",
+    "text": "遇見美色，需要節制；遇見痛苦，需要堅忍；遇見辱罵，需要耐心。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "If you encounter a handsome person, you will find continence the faculty needed; if pain, then fortitude; if reviling, then patience.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0097"
+  },
+  {
+    "category": "famous",
+    "text": "不做絕望的事，是智慧的特徵。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "But it is a characteristic of wisdom not to do desperate things.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0098"
+  },
+  {
+    "category": "famous",
+    "text": "因此，我的樂觀不是溫吞而缺乏思考的滿足。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "So my optimism is no mild and unreasoning satisfaction.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0099"
+  },
+  {
+    "category": "famous",
+    "text": "飄風不終朝，驟雨不終日。",
+    "source": "老子・《道德經》二十三章",
+    "originalText": "飄風不終朝，驟雨不終日。",
+    "sourceWork": "《道德經》二十三章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0100"
+  },
+  {
+    "category": "famous",
+    "text": "我的書應帶著松樹的氣味，迴響著昆蟲的低鳴。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "My book should smell of pines and resound with the hum of insects.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0101"
+  },
+  {
+    "category": "famous",
+    "text": "從今以後別再擾亂自己，讓自己回到完全的純樸。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Trouble not thyself any more henceforth, reduce thyself unto perfect simplicity.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0102"
+  },
+  {
+    "category": "famous",
+    "text": "創作總根於愛。",
+    "source": "魯迅・《小雜感》",
+    "originalText": "創作總根於愛。",
+    "sourceWork": "《小雜感》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%8F%E9%9B%9C%E6%84%9F",
+    "id": "famous-0103"
+  },
+  {
+    "category": "famous",
+    "text": "粗暴只會平白引起不滿；嚴厲使人畏懼，粗暴使人憎恨。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "For roughness: it is a needless cause of discontent: severity breedeth fear, but roughness breedeth hate.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0104"
+  },
+  {
+    "category": "famous",
+    "text": "長久住在惡意、譏諷、猜疑與嫉妒的思想裡，就是把自己關進親手造的牢房。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "To live continually in thoughts of ill will, cynicism, suspicion, and envy, is to be confined in a self made prison-hole.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0105"
+  },
+  {
+    "category": "famous",
+    "text": "養成這樣的習慣，生活中的種種現象便不會將你淹沒。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "And when thus habituated, the phenomena of existence will not overwhelm you.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0106"
+  },
+  {
+    "category": "famous",
+    "text": "企者不立；跨者不行；自見者不明；自是者不彰；自伐者無功；自矜者不長。",
+    "source": "老子・《道德經》二十四章",
+    "originalText": "企者不立；跨者不行；自見者不明；自是者不彰；自伐者無功；自矜者不長。",
+    "sourceWork": "《道德經》二十四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0107"
+  },
+  {
+    "category": "famous",
+    "text": "放下偏見，永遠不嫌晚。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "It is never too late to give up our prejudices.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0108"
+  },
+  {
+    "category": "famous",
+    "text": "不虛度時間，持續做有用的事，省去不必要的行動。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "Lose no time; be always employ'd in something useful; cut off all unnecessary actions.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0109"
+  },
+  {
+    "category": "famous",
+    "text": "人具有判斷力，就是為了運用它。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "Judgment is given to men that they may use it.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0110"
+  },
+  {
+    "category": "famous",
+    "text": "無論多麼仔細檢驗都找不到反對理由的信念，若仍一概拒絕，既不合理，也不是哲學所提倡的。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "But to reject the beliefs which do not appear open to any objections, however closely we examine them, is not reasonable, and is not what philosophy advocates.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0111"
+  },
+  {
+    "category": "famous",
+    "text": "行動無論多麼不同，只要在當時誠實而自然，彼此就會有一致之處。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "There will be an agreement in whatever variety of actions, so they be each honest and natural in their hour.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0112"
+  },
+  {
+    "category": "famous",
+    "text": "即使居上位者的責備，也應莊重，而不是嘲弄。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Even reproofs from authority, ought to be grave, and not taunting.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0113"
+  },
+  {
+    "category": "famous",
+    "text": "只看見善而忽略惡是錯誤的，因為這會使人疏忽，讓災難乘隙而入。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "It is a mistake always to contemplate the good and ignore the evil, because by making people neglectful it lets in disaster.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0114"
+  },
+  {
+    "category": "famous",
+    "text": "若想進步，就要甘願在外在事物上被認為愚笨遲鈍。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "If you would improve, be content to be thought foolish and dull with regard to externals.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0115"
+  },
+  {
+    "category": "famous",
+    "text": "人法地，地法天，天法道，道法自然。",
+    "source": "老子・《道德經》二十五章",
+    "originalText": "人法地，地法天，天法道，道法自然。",
+    "sourceWork": "《道德經》二十五章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0116"
+  },
+  {
+    "category": "famous",
+    "text": "不能用理解的眼睛觀看的人，才是盲目的。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "He blind, who cannot see with the eyes of his understanding.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0117"
+  },
+  {
+    "category": "famous",
+    "text": "創作雖說抒寫自己的心，但總願意有人看。創作是有社會性的。",
+    "source": "魯迅・《小雜感》",
+    "originalText": "創作雖說抒寫自己的心，但總願意有人看。創作是有社會性的。",
+    "sourceWork": "《小雜感》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%8F%E9%9B%9C%E6%84%9F",
+    "id": "famous-0118"
+  },
+  {
+    "category": "famous",
+    "text": "一個人應在心中建立正當的目標，然後著手實現。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "A man should conceive of a legitimate purpose in his heart, and set out to accomplish it.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0119"
+  },
+  {
+    "category": "famous",
+    "text": "任何思考或做事的方法，無論多麼古老，都不能未經驗證就相信。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "No way of thinking or doing, however ancient, can be trusted without proof.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0120"
+  },
+  {
+    "category": "famous",
+    "text": "只以偏見為依據的心智，永遠不會穩固。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "The mind will ever be unstable that has only prejudices to rest on, and the current will run with destructive fury when there are no barriers to break its force.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0121"
+  },
+  {
+    "category": "famous",
+    "text": "獨立地行動，你過去獨立完成的事，會為現在的你作證。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Act singly, and what you have already done singly will justify you now.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0122"
+  },
+  {
+    "category": "famous",
+    "text": "榮譽使他變得更好，是高尚而寬厚心靈的可靠標誌。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "It is an assured sign of a worthy and generous spirit, whom honor amends.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0123"
+  },
+  {
+    "category": "famous",
+    "text": "重為輕根，靜為躁君。",
+    "source": "老子・《道德經》二十六章",
+    "originalText": "重為輕根，靜為躁君。",
+    "sourceWork": "《道德經》二十六章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0124"
+  },
+  {
+    "category": "famous",
+    "text": "不要渴望被認為無所不知；即使別人覺得你很了不起，也要自我省察。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Do not desire to be thought to know anything; and though you should appear to others to be somebody, distrust yourself.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0125"
+  },
+  {
+    "category": "famous",
+    "text": "年長者說你做不到的事，你試過後卻發現自己能做到。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "What old people say you cannot do you try and find that you can.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0126"
+  },
+  {
+    "category": "famous",
+    "text": "他應讓這個目標成為思想的中心。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "He should make this purpose the centralizing point of his thoughts.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0127"
+  },
+  {
+    "category": "famous",
+    "text": "讓自己的道路始終採取最簡捷的途徑。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Let thy course ever be the most compendious way.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0128"
+  },
+  {
+    "category": "famous",
+    "text": "人類的悲歡並不相通，我只覺得他們吵鬧。",
+    "source": "魯迅・《小雜感》",
+    "originalText": "人類的悲歡並不相通，我只覺得他們吵鬧。",
+    "sourceWork": "《小雜感》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%8F%E9%9B%9C%E6%84%9F",
+    "id": "famous-0129"
+  },
+  {
+    "category": "famous",
+    "text": "謀劃時宜看見危險，執行時則不必盯著危險，除非危險極大。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "For in counsel, it is good to see dangers; and in execution, not to see them, except they be very great.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0130"
+  },
+  {
+    "category": "famous",
+    "text": "我要站在這裡為人性發聲；我願它仁慈，也願它真實。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "will stand here for humanity, and though I would make it kind, I would make it true.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0131"
+  },
+  {
+    "category": "famous",
+    "text": "有一種出於無知與冷漠的樂觀，是危險的。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "There is a dangerous optimism of ignorance and indifference.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0132"
+  },
+  {
+    "category": "famous",
+    "text": "善人者，不善人之師；不善人者，善人之資。",
+    "source": "老子・《道德經》二十七章",
+    "originalText": "善人者，不善人之師；不善人者，善人之資。",
+    "sourceWork": "《道德經》二十七章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0133"
+  },
+  {
+    "category": "famous",
+    "text": "若你希望自己的欲望不致落空，這件事是在你掌握之中的。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "But if you wish not to be disappointed in your desires, that is in your own power.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0134"
+  },
+  {
+    "category": "famous",
+    "text": "不用欺騙傷人；思想純正公允，說話也要如此。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "Use no hurtful deceit; think innocently and justly, and, if you speak, speak accordingly.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0135"
+  },
+  {
+    "category": "famous",
+    "text": "個人與政府都必須盡其所能地行動。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "Men, and governments, must act to the best of their ability.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0136"
+  },
+  {
+    "category": "famous",
+    "text": "必須承認，犯錯的風險始終存在，因為人難免會出錯。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "That some risk of error remains must be admitted, since human beings are fallible.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0137"
+  },
+  {
+    "category": "famous",
+    "text": "容易寬恕別人的過錯，表示心靈已高於傷害，傷害無法射中它。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "If he easily pardons, and remits offences, it shows that his mind is planted above injuries; so that he cannot be shot.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0138"
+  },
+  {
+    "category": "famous",
+    "text": "自然與人生的多樣，如同我們各自不同的體質。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "Nature and human life are as various as our several constitutions.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0139"
+  },
+  {
+    "category": "famous",
+    "text": "我們把最初的智慧稱為直覺，後來的一切教導則是教習。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "We denote this primary wisdom as Intuition, whilst all later teachings are tuitions.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0140"
+  },
+  {
+    "category": "famous",
+    "text": "確立目標後，就應在心中畫出通往它的直路，不左顧右盼。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "Having conceived of his purpose, a man should mentally mark out a straight pathway to its achievement, looking neither to the right nor the left.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0141"
+  },
+  {
+    "category": "famous",
+    "text": "師之所處，荊棘生焉。大軍之後，必有凶年。",
+    "source": "老子・《道德經》三十章",
+    "originalText": "師之所處，荊棘生焉。大軍之後，必有凶年。",
+    "sourceWork": "《道德經》三十章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0142"
+  },
+  {
+    "category": "famous",
+    "text": "此時此刻，我正在怎樣使用自己的心靈？",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "What is the use that now at this present I make of my soul?",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0143"
+  },
+  {
+    "category": "famous",
+    "text": "勇者憤怒，抽刃向更強者；怯者憤怒，卻抽刃向更弱者。",
+    "source": "魯迅・《雜感》",
+    "originalText": "勇者憤怒，抽刃向更強者；怯者憤怒，卻抽刃向更弱者。",
+    "sourceWork": "《雜感》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E9%9B%9C%E6%84%9F_%28%E9%AD%AF%E8%BF%85%29",
+    "id": "famous-0144"
+  },
+  {
+    "category": "famous",
+    "text": "不要迫切地貪求，等它來到你面前。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Do not yearn in desire toward it, but wait till it reaches you.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0145"
+  },
+  {
+    "category": "famous",
+    "text": "男人和女人的教育，很大程度上都受所處社會的觀念與風俗影響。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "Men and women must be educated, in a great degree, by the opinions and manners of the society they live in.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0146"
+  },
+  {
+    "category": "famous",
+    "text": "對小小恩惠也心懷感謝的人，看重的是別人的心意，而非物品。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "If he be thankful for small benefits, it shows that he weighs men's minds, and not their trash.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0147"
+  },
+  {
+    "category": "famous",
+    "text": "不計代價的樂觀，就像蓋在沙上的房子。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "Optimism that does not count the cost is like a house builded on sand.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0148"
+  },
+  {
+    "category": "famous",
+    "text": "別人能煩擾我的力量，是我以軟弱的好奇心交給他們的。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "The power men possess to annoy me I give them by a weak curiosity.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0149"
+  },
+  {
+    "category": "famous",
+    "text": "誰能斷言，人生會向另一個人展開什麼景象？",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "Who shall say what prospect life offers to another?",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0150"
+  },
+  {
+    "category": "famous",
+    "text": "知人者智，自知者明。勝人者有力，自勝者強。",
+    "source": "老子・《道德經》三十三章",
+    "originalText": "知人者智，自知者明。勝人者有力，自勝者強。",
+    "sourceWork": "《道德經》三十三章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0151"
+  },
+  {
+    "category": "famous",
+    "text": "行動的意志，來自知道自己能夠行動。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "The will to do springs from the knowledge that we can do.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0152"
+  },
+  {
+    "category": "famous",
+    "text": "記住，你是戲劇中的演員；編劇選擇短劇，你便演短劇，選擇長劇，你便演長劇。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Remember that you are an actor in a drama of such sort as the Author chooses—if short, then in a short one; if long, then in a long one.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0153"
+  },
+  {
+    "category": "famous",
+    "text": "你的思想與日常思慮是什麼樣子，心靈終究就會成為那個樣子。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Such as thy thoughts and ordinary cogitations are, such will thy mind be in time.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0154"
+  },
+  {
+    "category": "famous",
+    "text": "其實地上本沒有路，走的人多了，也便成了路。",
+    "source": "魯迅・《故鄉》・敘述者",
+    "originalText": "其實地上本沒有路，走的人多了，也便成了路。",
+    "sourceWork": "《故鄉》・敘述者（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%95%85%E9%84%89",
+    "id": "famous-0155"
+  },
+  {
+    "category": "famous",
+    "text": "讓祖先的美德留給後人，讓他們的過錯隨本人而逝，才是合理的。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "But it is reason, the memory of their virtues remain to their posterity, and their faults die with themselves.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0156"
+  },
+  {
+    "category": "famous",
+    "text": "不以行動傷害他人，也不疏忽自己應盡的助人義務。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "Wrong none by doing injuries, or omitting the benefits that are your duty.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0157"
+  },
+  {
+    "category": "famous",
+    "text": "必須經過討論，才能看清經驗應如何解釋。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "There must be discussion, to show how experience is to be interpreted.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0158"
+  },
+  {
+    "category": "famous",
+    "text": "哲學可以合理地宣稱，它能降低犯錯的風險，有時甚至使風險小到實際上可以忽略。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "Philosophy may claim justly that it diminishes the risk of error, and that in some cases it renders the risk so small as to be practically negligible.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0159"
+  },
+  {
+    "category": "famous",
+    "text": "若你能愛本來的我，我們都會更加幸福。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "If you can love me for what I am, we shall be the happier.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0160"
+  },
+  {
+    "category": "famous",
+    "text": "以其終不自為大，故能成其大。",
+    "source": "老子・《道德經》三十四章",
+    "originalText": "以其終不自為大，故能成其大。",
+    "sourceWork": "《道德經》三十四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0161"
+  },
+  {
+    "category": "famous",
+    "text": "我想，我們可以放心地多信任一些，遠超過目前所做的。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "think that we may safely trust a good deal more than we do.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0162"
+  },
+  {
+    "category": "famous",
+    "text": "你的責任是演好獲得的角色；至於角色的選擇，屬於別人。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "For this is your business—to act well the given part, but to choose it belongs to another.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0163"
+  },
+  {
+    "category": "famous",
+    "text": "智識上的成就，來自獻身於求知，或追尋生命與自然中的美與真。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "Intellectual achievements are the result of thought consecrated to the search for knowledge, or for the beautiful and true in life and nature.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0164"
+  },
+  {
+    "category": "famous",
+    "text": "最重要的是以良政避免一國的財富與金錢集中在少數人手中。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Above all things, good policy is to be used, that the treasure and moneys, in a state, be not gathered into few hands.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0165"
+  },
+  {
+    "category": "famous",
+    "text": "這種奮鬥使我們深入事物的本質，明白世界雖充滿苦難，也充滿戰勝苦難的力量。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "It lets us into the soul of things and teaches us that although the world is full of suffering, it is full also of the overcoming of it.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0166"
+  },
+  {
+    "category": "famous",
+    "text": "我們躲避命運艱難的戰鬥，而力量正是在那裡誕生。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "We shun the rugged battle of fate, where strength is born.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0167"
+  },
+  {
+    "category": "famous",
+    "text": "道常無為而無不為。",
+    "source": "老子・《道德經》三十七章",
+    "originalText": "道常無為而無不為。",
+    "sourceWork": "《道德經》三十七章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0168"
+  },
+  {
+    "category": "famous",
+    "text": "心靈彷彿會染上念頭與想像的顏色。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "For the soul doth as it were receive its tincture from the fancies, and imaginations.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0169"
+  },
+  {
+    "category": "famous",
+    "text": "倘能夠大家去做愛做的事，而仍然各有飯吃，那是多麽幸福。",
+    "source": "魯迅・《讀書雜談》",
+    "originalText": "倘能夠大家去做愛做的事，而仍然各有飯吃，那是多麽幸福。",
+    "sourceWork": "《讀書雜談》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AB%87",
+    "id": "famous-0170"
+  },
+  {
+    "category": "famous",
+    "text": "一個人的美德若不是出於自己運用理性，稱他有德便是笑話。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "In fact, it is a farce to call any being virtuous whose virtues do not result from the exercise of its own reason.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0171"
+  },
+  {
+    "category": "famous",
+    "text": "自然既適應我們的力量，也適應我們的弱點。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "Nature is as well adapted to our weakness as to our strength.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0172"
+  },
+  {
+    "category": "famous",
+    "text": "首先要努力的，是不被表象弄得迷惑。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Try, therefore, in the first place, not to be bewildered by appearances.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0173"
+  },
+  {
+    "category": "famous",
+    "text": "金錢如糞肥，不散布出去就沒有益處。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "And money is like muck, not good except it be spread.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0174"
+  },
+  {
+    "category": "famous",
+    "text": "任何成就，都是努力的冠冕、思想的桂冠。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "Achievement, of whatever kind, is the crown of effort, the diadem of thought.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0175"
+  },
+  {
+    "category": "famous",
+    "text": "祈禱，是從最高的觀點凝視生活的事實。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Prayer is the contemplation of the facts of life from the highest point of view.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0176"
+  },
+  {
+    "category": "famous",
+    "text": "故貴以賤為本，高以下為基。",
+    "source": "老子・《道德經》三十九章",
+    "originalText": "故貴以賤為本，高以下為基。",
+    "sourceWork": "《道德經》三十九章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0177"
+  },
+  {
+    "category": "famous",
+    "text": "如今有哲學教授，卻沒有哲學家。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "There are nowadays professors of philosophy, but not philosophers.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0178"
+  },
+  {
+    "category": "famous",
+    "text": "旅行對年輕人是教育的一部分，對年長者則是閱歷的一部分。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "TRAVEL, in the younger sort, is a part of education, in the elder, a part of experience.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0179"
+  },
+  {
+    "category": "famous",
+    "text": "我努力增長上天賦予我的能力，看見每件事、每個人最好的一面，並使它成為生活的一部分。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "try to increase the power God has given me to see the best in everything and every one, and make that Best a part of my life.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0180"
+  },
+  {
+    "category": "famous",
+    "text": "無論生活在何處，你都有能力好好而快樂地生活。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Wheresoever thou mayest live, there it is in thy power to live well and happy.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0181"
+  },
+  {
+    "category": "famous",
+    "text": "一旦爭取到時間與喘息的空間，你就更容易掌握自己。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "For if you once gain time and respite, you will more easily command yourself.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0182"
+  },
+  {
+    "category": "famous",
+    "text": "避免走向極端；即使覺得受了委屈，也克制過度的怨恨。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "Avoid extreams; forbear resenting injuries so much as you think they deserve.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0183"
+  },
+  {
+    "category": "famous",
+    "text": "只了解自己這一方論點的人，對這個問題所知甚少。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "He who knows only his own side of the case, knows little of that.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0184"
+  },
+  {
+    "category": "famous",
+    "text": "哲學和其他學問一樣，首要目標是求知。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "Philosophy, like all other studies, aims primarily at knowledge.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0185"
+  },
+  {
+    "category": "famous",
+    "text": "應做的功課已完而有餘暇，大可以看看各樣的書，即使和本業毫不相幹的，也要泛覽。",
+    "source": "魯迅・《讀書雜談》",
+    "originalText": "應做的功課已完而有餘暇，大可以看看各樣的書，即使和本業毫不相幹的，也要泛覽。",
+    "sourceWork": "《讀書雜談》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AB%87",
+    "id": "famous-0186"
+  },
+  {
+    "category": "famous",
+    "text": "在這不可理喻的世界裡，誰知道什麼是因，什麼是果？",
+    "source": "張愛玲・《傾城之戀》敘述",
+    "originalText": "在這不可理喻的世界裡，誰知道什麼是因，什麼是果？",
+    "sourceWork": "《傾城之戀》（小說敘述；出版社節錄）",
+    "sourceUrl": "https://www.crown.com.tw/view.aspx?bc=001201",
+    "id": "famous-0187"
+  },
+  {
+    "category": "famous",
+    "text": "生活，是一種緩緩如夏日流水般的前進。",
+    "source": "三毛",
+    "originalText": "生活，是一種緩緩如夏日流水般的前進，",
+    "sourceWork": "〈說給自己聽〉・《心裏的夢田》（節錄）",
+    "sourceUrl": "https://www.crown.com.tw/view.aspx?bc=003106",
+    "id": "famous-0188"
+  },
+  {
+    "category": "famous",
+    "text": "我向來認為生命的目的是要真正享受人生。",
+    "source": "林語堂",
+    "originalText": "我向來認為生命的目的是要真正享受人生，",
+    "sourceWork": "2016 林語堂潤餅文化節刊物所引林語堂語（節錄）",
+    "sourceUrl": "https://www.linyutang.org.tw/big5/pimage/20161028164940004.pdf",
+    "id": "famous-0189"
+  },
+  {
+    "category": "famous",
+    "text": "反者道之動；弱者道之用。",
+    "source": "老子・《道德經》四十章",
+    "originalText": "反者道之動；弱者道之用。",
+    "sourceWork": "《道德經》四十章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0190"
+  },
+  {
+    "category": "famous",
+    "text": "不滿源於缺乏自信，是意志的虛弱。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Discontent is the want of self-reliance: it is infirmity of will.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0191"
+  },
+  {
+    "category": "famous",
+    "text": "靠正確思想取得的勝利，唯有保持警覺才能維繫。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "Victories attained by right thought can only be maintained by watchfulness.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0192"
+  },
+  {
+    "category": "famous",
+    "text": "人與人之間最大的信任，就是信任對方給予忠告。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "THE greatest trust, between man and man, is the trust of giving counsel.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0193"
+  },
+  {
+    "category": "famous",
+    "text": "記住，若你持之以恆，起初嘲笑你的人，日後也會欽佩你。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "For remember that, if you are persistent, those very persons who at first ridiculed will afterwards admire you.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0194"
+  },
+  {
+    "category": "famous",
+    "text": "人們讚美並視為成功的生活，只是眾多生活中的一種。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "The life which men praise and regard as successful is but one kind.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0195"
+  },
+  {
+    "category": "famous",
+    "text": "先讓女性的能力有發展空間、美德有成長機會，再判斷她們在智識上應居何位。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "Let their faculties have room to unfold, and their virtues to gain strength, and then determine where the whole sex must stand in the intellectual scale.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0196"
+  },
+  {
+    "category": "famous",
+    "text": "共同生活，是理性生命應有的善。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Society therefore is the proper good of a rational creature.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0197"
+  },
+  {
+    "category": "famous",
+    "text": "譬如學理科的，偏看看文學書，學文學的，偏看看科學書，看看別個在那裏研究的，究竟是怎麽一回事。",
+    "source": "魯迅・《讀書雜談》",
+    "originalText": "譬如學理科的，偏看看文學書，學文學的，偏看看科學書，看看別個在那裏研究的，究竟是怎麽一回事。",
+    "sourceWork": "《讀書雜談》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AB%87",
+    "id": "famous-0198"
+  },
+  {
+    "category": "famous",
+    "text": "大方無隅；大器晚成；大音希聲；大象無形；道隱無名。",
+    "source": "老子・《道德經》四十一章",
+    "originalText": "大方無隅；大器晚成；大音希聲；大象無形；道隱無名。",
+    "sourceWork": "《道德經》四十一章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0199"
+  },
+  {
+    "category": "famous",
+    "text": "藝術繁盛之處，都是心靈創造了藝術。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "The soul created the arts wherever they have flourished.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0200"
+  },
+  {
+    "category": "famous",
+    "text": "世界播滿善的種子；但若不把歡喜的思想化為實踐、耕耘自己的田地，就收不到一粒善的果實。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "The world is sown with good; but unless I turn my glad thoughts into practical living and till my own field, I cannot reap a kernel of the good.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0201"
+  },
+  {
+    "category": "famous",
+    "text": "若在某一項開銷上寬裕，就得在另一項上同樣節省。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "A man had need, if he be plentiful in some kind of expense, to be as saving again in some other.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0202"
+  },
+  {
+    "category": "famous",
+    "text": "想完成小事，就須付出小小犧牲；想成就大事，就須付出更多。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "He who would accomplish little must sacrifice little; he who would achieve much must sacrifice much; he who would attain highly must sacrifice greatly.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0203"
+  },
+  {
+    "category": "famous",
+    "text": "你更願意擁有一筆金錢，還是一位忠誠正直的朋友？",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Besides, which would you rather have, a sum of money or a faithful and honorable friend?",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0204"
+  },
+  {
+    "category": "famous",
+    "text": "為什麼要抬高一種生活，卻犧牲其他種生活？",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "Why should we exaggerate any one kind at the expense of the others?",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0205"
+  },
+  {
+    "category": "famous",
+    "text": "故物或損之而益，或益之而損。",
+    "source": "老子・《道德經》四十二章",
+    "originalText": "故物或損之而益，或益之而損。",
+    "sourceWork": "《道德經》四十二章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0206"
+  },
+  {
+    "category": "famous",
+    "text": "做好分派給你的事，你的希望與勇氣都不會太多。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Do that which is assigned you, and you cannot hope too much or dare too much.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0207"
+  },
+  {
+    "category": "famous",
+    "text": "保持身體、衣物與住處的清潔。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "Tolerate no uncleanliness in body, cloaths, or habitation.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0208"
+  },
+  {
+    "category": "famous",
+    "text": "對於感官無法直接確認的事物，流行的意見往往有其道理，卻很少是全部的真理。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "Popular opinions, on subjects not palpable to sense, are often true, but seldom or never the whole truth.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0209"
+  },
+  {
+    "category": "famous",
+    "text": "宇宙是否有統一的安排或目的，還是原子偶然聚合的結果？",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "Has the universe any unity of plan or purpose, or is it a fortuitous concourse of atoms?",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0210"
+  },
+  {
+    "category": "famous",
+    "text": "務必留給別人輪流說話的機會。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "And let him be sure to leave other men, their turns to speak.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0211"
+  },
+  {
+    "category": "famous",
+    "text": "我們是為了共同生活而生，這早已得到證明。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "For that we are made for society, it hath long since been demonstrated.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0212"
+  },
+  {
+    "category": "famous",
+    "text": "世界還沒有如此簡單，學問都各有用處，要定什麽是頭等還很難。",
+    "source": "魯迅・《讀書雜談》",
+    "originalText": "世界還沒有如此簡單，學問都各有用處，要定什麽是頭等還很難。",
+    "sourceWork": "《讀書雜談》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AB%87",
+    "id": "famous-0213"
+  },
+  {
+    "category": "famous",
+    "text": "每個人充分做好自己應做的事，就足夠了。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "It is enough if everyone fully performs his own proper business.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0214"
+  },
+  {
+    "category": "famous",
+    "text": "作曲家、雕刻家、畫家、詩人、先知與智者，是未來世界的創造者、天堂的建築師。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "Composer, sculptor, painter, poet, prophet, sage, these are the makers of the after-world, the architects of heaven.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0215"
+  },
+  {
+    "category": "famous",
+    "text": "天下之至柔，馳騁天下之至堅。",
+    "source": "老子・《道德經》四十三章",
+    "originalText": "天下之至柔，馳騁天下之至堅。",
+    "sourceWork": "《道德經》四十三章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0216"
+  },
+  {
+    "category": "famous",
+    "text": "我們認識的人很少，認識的外套與褲子倒很多。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "We know but few men, a great many coats and breeches.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0217"
+  },
+  {
+    "category": "famous",
+    "text": "每有一樣東西被給予，就有一樣東西被取走。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "For every thing that is given something is taken.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0218"
+  },
+  {
+    "category": "famous",
+    "text": "我能分擔的世界工作或許有限，但它本身是工作，就使它珍貴。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "My share in the work of the world may be limited; but the fact that it is work makes it precious.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0219"
+  },
+  {
+    "category": "famous",
+    "text": "談自己的事應當少，而且要慎選。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Speech of a man's self ought to be seldom, and well chosen.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0220"
+  },
+  {
+    "category": "famous",
+    "text": "我敢說，在女性得到更合乎理性的教育以前，人類美德與知識的進步仍將不斷受阻。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "I, therefore will venture to assert, that till women are more rationally educated, the progress of human virtue and improvement in knowledge must receive continual checks.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0221"
+  },
+  {
+    "category": "famous",
+    "text": "若你能為國家增添一位忠誠正直的公民，難道不是對它有益嗎？",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "And were you to supply it with another faithful and honorable citizen, would not he be of use to it?",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0222"
+  },
+  {
+    "category": "famous",
+    "text": "渴望不可能的事，是瘋狂之舉。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "To desire things impossible is the part of a mad man.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0223"
+  },
+  {
+    "category": "famous",
+    "text": "研究是要用理智，要冷靜的，而創作須情感，至少總得發點熱。",
+    "source": "魯迅・《讀書雜談》",
+    "originalText": "研究是要用理智，要冷靜的，而創作須情感，至少總得發點熱，",
+    "sourceWork": "《讀書雜談》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AB%87",
+    "id": "famous-0224"
+  },
+  {
+    "category": "famous",
+    "text": "知足不辱，知止不殆，可以長久。",
+    "source": "老子・《道德經》四十四章",
+    "originalText": "知足不辱，知止不殆，可以長久。",
+    "sourceWork": "《道德經》四十四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0225"
+  },
+  {
+    "category": "famous",
+    "text": "心中珍藏美好願景與崇高理想的人，終有一天會實現它。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "He who cherishes a beautiful vision, a lofty ideal in his heart, will one day realize it.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0226"
+  },
+  {
+    "category": "famous",
+    "text": "人們用彼此擁有什麼來衡量敬重，而非用彼此是什麼樣的人。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "They measure their esteem of each other by what each has, and not by what each is.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0227"
+  },
+  {
+    "category": "famous",
+    "text": "若有一番事業想做，就穿著舊衣服試試。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "If you have any enterprise before you, try it in your old clothes.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0228"
+  },
+  {
+    "category": "famous",
+    "text": "切入正題前鋪陳太多令人厭倦，一點鋪陳也沒有則顯得唐突。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "To use too many circumstances, ere one come to the matter, is wearisome; to use none at all, is blunt.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0229"
+  },
+  {
+    "category": "famous",
+    "text": "不因小事、常見或無可避免的意外而心煩。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "Be not disturbed at trifles, or at accidents common or unavoidable.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0230"
+  },
+  {
+    "category": "famous",
+    "text": "個人的自由必須以此為界：不能成為他人的困擾。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "The liberty of the individual must be thus far limited; he must not make himself a nuisance to other people.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0231"
+  },
+  {
+    "category": "famous",
+    "text": "善與惡對宇宙也有意義，還是只對人類有意義？",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "Are good and evil of importance to the universe or only to man?",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0232"
+  },
+  {
+    "category": "famous",
+    "text": "若那些是好事，就為對方擁有它們而高興；若是壞事，就別為自己沒有而悲傷。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "If these things are good, you ought to rejoice that he has them; and if they are evil, do not be grieved that you have them not.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0233"
+  },
+  {
+    "category": "famous",
+    "text": "大直若屈，大巧若拙，大辯若訥。",
+    "source": "老子・《道德經》四十五章",
+    "originalText": "大直若屈，大巧若拙，大辯若訥。",
+    "sourceWork": "《道德經》四十五章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0234"
+  },
+  {
+    "category": "famous",
+    "text": "工作的願望與意志，本身就是樂觀。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "Nay, the desire and will to work is optimism itself.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0235"
+  },
+  {
+    "category": "famous",
+    "text": "每一份甜都有它的酸，每一種惡都有它的善。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Every sweet hath its sour; every evil its good.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0236"
+  },
+  {
+    "category": "famous",
+    "text": "巨額財富真正的用途，在於分配；其餘只是想像。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Of great riches there is no real use, except it be in the distribution; the rest is but conceit.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0237"
+  },
+  {
+    "category": "famous",
+    "text": "他是自己性情與行動的主人。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "He is master of his own disposition, and of his own operation.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0238"
+  },
+  {
+    "category": "famous",
+    "text": "如果專是請教別人，則各人的嗜好不同，總是格不相入的。",
+    "source": "魯迅・《讀書雜談》",
+    "originalText": "如果專是請教別人，則各人的嗜好不同，總是格不相入的。",
+    "sourceWork": "《讀書雜談》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AB%87",
+    "id": "famous-0239"
+  },
+  {
+    "category": "famous",
+    "text": "你的願景承諾了你將成為的樣子；你的理想預示了你終將展現的面貌。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "Your Vision is the promise of what you shall one day be; your Ideal is the prophecy of what you shall at last unveil.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0240"
+  },
+  {
+    "category": "famous",
+    "text": "人們所需要的，不是用來做事的東西，而是值得做的事，或者更確切地說，值得成為的樣子。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "All men want, not something to do with, but something to do, or rather something to be.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0241"
+  },
+  {
+    "category": "famous",
+    "text": "記住，不採用相同的取得方法，你就無法期待在外在事物上與別人並駕齊驅。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "And remember that you cannot be permitted to rival others in externals without using the same means to obtain them.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0242"
+  },
+  {
+    "category": "famous",
+    "text": "禍莫大於不知足；咎莫大於欲得。",
+    "source": "老子・《道德經》四十六章",
+    "originalText": "禍莫大於不知足；咎莫大於欲得。",
+    "sourceWork": "《道德經》四十六章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0243"
+  },
+  {
+    "category": "famous",
+    "text": "不要追求令人自傲的財富；應追求能正當取得、節制使用、樂意分享、安然留下的財富。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Seek not proud riches, but such as thou mayest get justly, use soberly, distribute cheerfully, and leave contentedly.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0244"
+  },
+  {
+    "category": "famous",
+    "text": "自然中的每一樣事物，都包含自然的一切力量。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Every thing in nature contains all the powers of nature.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0245"
+  },
+  {
+    "category": "famous",
+    "text": "如果女性普遍身心較弱，其原因與其說是天性，不如說是教育。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "If women are in general feeble both in body and mind, it arises less from nature than from education.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0246"
+  },
+  {
+    "category": "famous",
+    "text": "每一代人都嘲笑舊時尚，卻虔誠地追隨新時尚。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "Every generation laughs at the old fashions, but follows religiously the new.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0247"
+  },
+  {
+    "category": "famous",
+    "text": "最偉大的成就，最初也曾只是一個夢。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "The greatest achievement was at first and for a time a dream.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0248"
+  },
+  {
+    "category": "famous",
+    "text": "幸福的命運，就是心靈良善的傾向、良善的願望與良善的行動。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "A happy lot and portion is, good inclinations of the soul, good desires, good actions.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0249"
+  },
+  {
+    "category": "famous",
+    "text": "無論讀，無論做，倘若旁征博訪，結果是往往會弄到擡驢子走的。",
+    "source": "魯迅・《讀書雜談》",
+    "originalText": "無論讀，無論做，倘若旁征博訪，結果是往往會弄到擡驢子走的。",
+    "sourceWork": "《讀書雜談》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AB%87",
+    "id": "famous-0250"
+  },
+  {
+    "category": "famous",
+    "text": "為學日益，為道日損。",
+    "source": "老子・《道德經》四十八章",
+    "originalText": "為學日益，為道日損。",
+    "sourceWork": "《道德經》四十八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0251"
+  },
+  {
+    "category": "famous",
+    "text": "不願付出取得那些東西的代價，卻想白白獲得，是不公正也不合理的。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "You are unjust, then, and unreasonable if you are unwilling to pay the price for which these things are sold, and would have them for nothing.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0252"
+  },
+  {
+    "category": "famous",
+    "text": "我也能工作；因為熱愛動腦動手，儘管有種種困難，我仍是樂觀的人。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "I, too, can work, and because I love to labor with my head and my hands, I am an optimist in spite of all.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0253"
+  },
+  {
+    "category": "famous",
+    "text": "人們記得預言說中的時候，卻從不記得它落空的時候；對夢也是如此。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "First, that men mark when they hit, and never mark when they miss; as they do generally also of dreams.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0254"
+  },
+  {
+    "category": "famous",
+    "text": "門栓與鐵欄不是我們最好的制度，交易中的精明也不是智慧的標誌。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Bolts and bars are not the best of our institutions, nor is shrewdness in trade a mark of wisdom.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0255"
+  },
+  {
+    "category": "famous",
+    "text": "我驚訝地發現，自己的缺點比想像中多；但看到它們減少，也令我欣慰。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "was surpris'd to find myself so much fuller of faults than I had imagined; but I had the satisfaction of seeing them diminish.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0256"
+  },
+  {
+    "category": "famous",
+    "text": "沒有人會認為，優良的行為就是什麼也不做，只相互模仿。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "No one's idea of excellence in conduct is that people should do absolutely nothing but copy one another.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0257"
+  },
+  {
+    "category": "famous",
+    "text": "要判斷這類嘗試，就必須考察人類知識，並思考它的方法與限制。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "In order to judge of such attempts, it is necessary to take a survey of human knowledge, and to form an opinion as to its methods and its limitations.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0258"
+  },
+  {
+    "category": "famous",
+    "text": "長遠而言，人只能擊中自己瞄準的目標。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "In the long run men hit only what they aim at.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0259"
+  },
+  {
+    "category": "famous",
+    "text": "見小曰明，守柔曰強。",
+    "source": "老子・《道德經》五十二章",
+    "originalText": "見小曰明，守柔曰強。",
+    "sourceWork": "《道德經》五十二章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0260"
+  },
+  {
+    "category": "famous",
+    "text": "把自己的心交給任何辱罵你的人，任它困惑失措，難道不值得羞愧嗎？",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "And do you feel no shame in delivering up your own mind to any reviler, to be disconcerted and confounded?",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0261"
+  },
+  {
+    "category": "famous",
+    "text": "橡樹沉睡在橡實中，鳥兒等待在蛋裡；靈魂最高的願景中，有一位天使正在甦醒。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "The oak sleeps in the acorn; the bird waits in the egg; and in the highest vision of the soul a waking angel stirs.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0262"
+  },
+  {
+    "category": "famous",
+    "text": "練習比實際運用更困難，會造就更高的熟練程度。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "For it breeds great perfection, if the practice be harder than the use.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0263"
+  },
+  {
+    "category": "famous",
+    "text": "最好的報復，是不要變得像對方一樣。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "The best kind of revenge is, not to become like unto them.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0264"
+  },
+  {
+    "category": "famous",
+    "text": "看別的書也一樣，仍要自己思索，自己觀察。",
+    "source": "魯迅・《讀書雜談》",
+    "originalText": "看別的書也一樣，仍要自己思索，自己觀察。",
+    "sourceWork": "《讀書雜談》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AB%87",
+    "id": "famous-0265"
+  },
+  {
+    "category": "famous",
+    "text": "愛能消融差異，如同太陽融化海中的冰山。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Love reduces them as the sun melts the iceberg in the sea.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0266"
+  },
+  {
+    "category": "famous",
+    "text": "大道甚夷，而人好徑。",
+    "source": "老子・《道德經》五十三章",
+    "originalText": "大道甚夷，而人好徑。",
+    "sourceWork": "《道德經》五十三章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0267"
+  },
+  {
+    "category": "famous",
+    "text": "我發現，雖然能讓自己有用的方式不多，可以做的工作卻沒有盡頭。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "But I have found out that though the ways in which I can make myself useful are few, yet the work open to me is endless.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0268"
+  },
+  {
+    "category": "famous",
+    "text": "因此，即使眼前會失敗，仍應瞄準較高的目標。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "Therefore, though they should fail immediately, they had better aim at something high.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0269"
+  },
+  {
+    "category": "famous",
+    "text": "你說想在奧林匹克競賽中獲勝；先考慮前因後果，再決定是否值得投入。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "“I would conquer at the Olympic Games.” But consider what precedes and what follows, and then, if it be for your advantage, engage in the affair.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0270"
+  },
+  {
+    "category": "famous",
+    "text": "不要不間斷地強迫自己養成習慣，應讓練習有所間歇。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Let not a man force a habit upon himself, with a perpetual continuance, but with some intermission.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0271"
+  },
+  {
+    "category": "famous",
+    "text": "讓我們向自然學習，它總以簡短的途徑工作。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Let us draw a lesson from nature, which always works by short ways.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0272"
+  },
+  {
+    "id": "famous-0273",
+    "category": "famous",
+    "text": "民有、民治、民享的政府，不應從地球上消失。",
+    "source": "林肯（台灣今日曆譯）",
+    "sourceUrl": "https://www.abrahamlincolnonline.org/lincoln/speeches/gettysburg.htm",
+    "originalText": "government of the people, by the people, for the people, shall not perish from the earth.",
+    "sourceWork": "Gettysburg Address · Bliss Copy（節錄）"
+  },
+  {
+    "id": "famous-0274",
+    "category": "famous",
+    "text": "世上有一半的人，無法理解另一半人的樂趣。",
+    "source": "珍・奧斯汀《愛瑪》・愛瑪（台灣今日曆譯）",
+    "originalText": "One half of the world cannot understand the pleasures of the other.",
+    "sourceWork": "Emma · 愛瑪對父親的話（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/files/158/158-h/158-h.htm"
+  },
+  {
+    "id": "famous-0275",
+    "category": "famous",
+    "text": "事物本無善惡，是思想使它如此。",
+    "source": "莎士比亞《哈姆雷特》・哈姆雷特（台灣今日曆譯）",
+    "originalText": "there is nothing either good or bad but thinking makes it so.",
+    "sourceWork": "Hamlet · Act II, Scene II · Hamlet（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/files/1524/1524-h/1524-h.htm"
+  },
+  {
+    "id": "famous-0276",
+    "category": "famous",
+    "text": "若我能阻止一顆心破碎，我便沒有白活。",
+    "source": "艾蜜莉・狄金生（台灣今日曆譯）",
+    "originalText": "If I can stop one heart from breaking,\nI shall not live in vain;",
+    "sourceWork": "Poems · If I can stop one heart from breaking（前兩行節錄）",
+    "sourceUrl": "https://www.gutenberg.org/files/12242/12242-h/12242-h.htm"
+  },
+  {
+    "id": "famous-0277",
+    "category": "famous",
+    "text": "下定義，就是設下限制。",
+    "source": "王爾德《道林・格雷的畫像》・亨利勳爵（台灣今日曆譯）",
+    "originalText": "To define is to limit.",
+    "sourceWork": "The Picture of Dorian Gray · Chapter XVII · Lord Henry",
+    "sourceUrl": "https://www.gutenberg.org/files/174/174-h/174-h.htm"
+  },
+  {
+    "category": "famous",
+    "text": "他們不知道黑暗與心痛，只看見光亮與喜悅，便稱之為幸運。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "They do not know the darkness and the heartaches; they only see the light and joy, and call it \"luck\".",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0278"
+  },
+  {
+    "category": "famous",
+    "text": "女人自幼被教導，美貌就是她們的權杖；心智於是順從身體，在鍍金的牢籠裡徘徊，只想裝飾自己的囚室。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "Taught from their infancy, that beauty is woman's sceptre, the mind shapes itself to the body, and, roaming round its gilt cage, only seeks to adorn its prison.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0279"
+  },
+  {
+    "category": "famous",
+    "text": "有些事物急於出現，有些事物急於消逝。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Some things hasten to be, and others to be no more.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0280"
+  },
+  {
+    "category": "famous",
+    "text": "實地經驗總比看，聽，空想確鑿。",
+    "source": "魯迅・《讀書雜談》",
+    "originalText": "實地經驗總比看，聽，空想確鑿。",
+    "sourceWork": "《讀書雜談》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AB%87",
+    "id": "famous-0281"
+  },
+  {
+    "category": "famous",
+    "text": "修之於身，其德乃真；修之於家，其德乃餘；修之於鄉，其德乃長；修之於邦，其德乃豐；修之於天下，其德乃普。",
+    "source": "老子・《道德經》五十四章",
+    "originalText": "修之於身，其德乃真；修之於家，其德乃餘；修之於鄉，其德乃長；修之於邦，其德乃豐；修之於天下，其德乃普。",
+    "sourceWork": "《道德經》五十四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0282"
+  },
+  {
+    "category": "famous",
+    "text": "我定下規矩，不直接否定別人的看法，也不把自己的意見說得斬釘截鐵。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "made it a rule to forbear all direct contradiction to the sentiments of others, and all positive assertion of my own.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0283"
+  },
+  {
+    "category": "famous",
+    "text": "自己選擇人生計畫的人，運用了自己的全部能力。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "He who chooses his plan for himself, employs all his faculties.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0284"
+  },
+  {
+    "category": "famous",
+    "text": "哲學的價值，其實很大一部分正在於它的不確定性。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "The value of philosophy is, in fact, to be sought largely in its very uncertainty.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0285"
+  },
+  {
+    "category": "famous",
+    "text": "一個人命運的主要模具，掌握在自己手中。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "But chiefly, the mould of a man's fortune is in his own hands.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0286"
+  },
+  {
+    "category": "famous",
+    "text": "把一切都衡量過後，若志向依然不變，就投入競賽吧。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "When you have reckoned up all this, if your inclination still holds, set about the combat.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0287"
+  },
+  {
+    "category": "famous",
+    "text": "一個階級的奢華，與另一個階級的貧困相互抵銷。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "The luxury of one class is counterbalanced by the indigence of another.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0288"
+  },
+  {
+    "category": "famous",
+    "text": "自然的簡單並不是輕易可以讀懂的，而是無窮無盡的。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "The simplicity of nature is not that which may easily be read, but is inexhaustible.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0289"
+  },
+  {
+    "category": "famous",
+    "text": "人類的一切事務都有努力與結果；努力的力量，是結果的尺度。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "In all human affairs there are efforts, and there are results, and the strength of the effort is the measure of the result.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0290"
+  },
+  {
+    "category": "famous",
+    "text": "我渴望完成偉大高尚的任務；但我的主要責任與喜悅，是把平凡任務當作偉大高尚的事完成。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "long to accomplish a great and noble task; but it is my chief duty and joy to accomplish humble tasks as though they were great and noble.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0291"
+  },
+  {
+    "category": "famous",
+    "text": "禍兮福之所倚，福兮禍之所伏。",
+    "source": "老子・《道德經》五十八章",
+    "originalText": "禍兮福之所倚，福兮禍之所伏。",
+    "sourceWork": "《道德經》五十八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0292"
+  },
+  {
+    "category": "famous",
+    "text": "年歲雖輕的人，只要沒有虛度時間，也可能擁有深厚閱歷。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "MAN that is young in years, may be old in hours, if he have lost no time.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0293"
+  },
+  {
+    "category": "famous",
+    "text": "作為安東尼，我的城邦與祖國是羅馬；作為人，則是整個世界。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "My city and country as I am Antoninus, is Rome; as a man, the whole world.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0294"
+  },
+  {
+    "category": "famous",
+    "text": "所以要觀察，還是先要經過思索和讀書。",
+    "source": "魯迅・《讀書雜談》",
+    "originalText": "所以要觀察，還是先要經過思索和讀書。",
+    "sourceWork": "《讀書雜談》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AB%87",
+    "id": "famous-0295"
+  },
+  {
+    "category": "famous",
+    "text": "先想清楚事情的性質，以及你自己的本性能承受什麼。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Consider first, man, what the matter is, and what your own nature is able to bear.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0296"
+  },
+  {
+    "category": "famous",
+    "text": "每個人都有引導；謙卑地傾聽，就能聽見合宜的話。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "There is guidance for each of us, and by lowly listening we shall hear the right word.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0297"
+  },
+  {
+    "category": "famous",
+    "text": "看哪，人已成為自己工具的工具。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "But lo! men have become the tools of their tools.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0298"
+  },
+  {
+    "category": "famous",
+    "text": "治大國，若烹小鮮。",
+    "source": "老子・《道德經》六十章",
+    "originalText": "治大國，若烹小鮮。",
+    "sourceWork": "《道德經》六十章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0299"
+  },
+  {
+    "category": "famous",
+    "text": "你在腦中讚頌的願景、在心中尊崇的理想，將成為你建立生命的依據與最終的模樣。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "The Vision that you glorify in your mind, the Ideal that you enthrone in your heart--this you will build your life by, this you will become.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0300"
+  },
+  {
+    "category": "famous",
+    "text": "美最好的部分，是畫作無法呈現、第一眼也看不出的。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "That is the best part of beauty, which a picture cannot express; no, nor the first sight of the life.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0301"
+  },
+  {
+    "category": "famous",
+    "text": "我認為，女性若不從小像東方王侯那樣被關起來，就應接受能讓自己獨立思考與行動的教育。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "It follows then, I think, that from their infancy women should either be shut up like eastern princes, or educated in such a manner as to be able to think and act for themselves.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0302"
+  },
+  {
+    "category": "famous",
+    "text": "與人相處時，避免反覆而過度地談論自己的事蹟與冒險。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "In company, avoid a frequent and excessive mention of your own actions and dangers.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0303"
+  },
+  {
+    "category": "famous",
+    "text": "對你而言，有一份真實、一個合適的位置，以及相宜的職責。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "For you there is a reality, a fit place and congenial duties.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0304"
+  },
+  {
+    "category": "famous",
+    "text": "我們要永遠把建造的樂趣交給木匠嗎？",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "Shall we forever resign the pleasure of construction to the carpenter?",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0305"
+  },
+  {
+    "category": "famous",
+    "text": "我的服務，是思考如何做好每天要求我做的事，並為別人能做到我做不到的事而歡喜。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "It is my service to think how I can best fulfil the demands that each day makes upon me, and to rejoice that others can do what I cannot.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0306"
+  },
+  {
+    "category": "famous",
+    "text": "對蜂巢沒有益處的事，也不會對蜜蜂有益。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "That which is not good for the bee-hive, cannot be good for the bee.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0307"
+  },
+  {
+    "category": "famous",
+    "text": "閱讀是我唯一允許自己的消遣。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "Reading was the only amusement I allow'd myself.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0308"
+  },
+  {
+    "category": "famous",
+    "text": "人行為不善，不是因為欲望強烈，而是因為良知薄弱。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "It is not because men's desires are strong that they act ill; it is because their consciences are weak.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0309"
+  },
+  {
+    "category": "famous",
+    "text": "哲學的沉思以最寬廣的眼光觀察時，不把宇宙分成敵友、助力與阻力、善與惡兩個陣營，而是公允地看待整體。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "Philosophic contemplation does not, in its widest survey, divide the universe into two hostile camps--friends and foes, helpful and hostile, good and bad--it views the whole impartially.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0310"
+  },
+  {
+    "category": "famous",
+    "text": "但專讀書也有弊病，所以必須和實社會接觸，使所讀的書活起來。",
+    "source": "魯迅・《讀書雜談》",
+    "originalText": "但專讀書也有弊病，所以必須和實社會接觸，使所讀的書活起來。",
+    "sourceWork": "《讀書雜談》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AE%80%E6%9B%B8%E9%9B%9C%E8%AB%87",
+    "id": "famous-0311"
+  },
+  {
+    "category": "famous",
+    "text": "圖難於其易，為大於其細；天下難事，必作於易，天下大事，必作於細。",
+    "source": "老子・《道德經》六十三章",
+    "originalText": "圖難於其易，為大於其細；天下難事，必作於易，天下大事，必作於細。",
+    "sourceWork": "《道德經》六十三章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0312"
+  },
+  {
+    "category": "famous",
+    "text": "卓越的美，總在比例上帶有一點奇特。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "There is no excellent beauty, that hath not some strangeness in the proportion.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0313"
+  },
+  {
+    "category": "famous",
+    "text": "心靈的平靜，是智慧的一顆美麗寶石。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "CALMNESS of mind is one of the beautiful jewels of wisdom.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0314"
+  },
+  {
+    "category": "famous",
+    "text": "若承擔超出能力的角色，不但演不好，還會放棄原本能勝任的角色。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "If you have assumed any character beyond your strength, you have both demeaned yourself ill in that and quitted one which you might have supported.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0315"
+  },
+  {
+    "category": "famous",
+    "text": "頂峰的高度，由基底的寬度決定。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "The height of the pinnacle is determined by the breadth of the base.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0316"
+  },
+  {
+    "category": "famous",
+    "text": "夫輕諾必寡信，多易必多難。",
+    "source": "老子・《道德經》六十三章",
+    "originalText": "夫輕諾必寡信，多易必多難。",
+    "sourceWork": "《道德經》六十三章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0317"
+  },
+  {
+    "category": "famous",
+    "text": "年輕人要學習生活，還有什麼比立即親自試著生活更好的方法？",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "How could youths better learn to live than by at once trying the experiment of living?",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0318"
+  },
+  {
+    "category": "famous",
+    "text": "讀書能帶來樂趣、修飾談吐，也能增進能力。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "STUDIES serve for delight, for ornament, and for ability.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0319"
+  },
+  {
+    "category": "famous",
+    "text": "需要他人幫助時，不要因此感到羞愧。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Be not therefore ashamed, whensoever thou must use the help of others.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0320"
+  },
+  {
+    "category": "famous",
+    "text": "真的猛士，敢於直面慘淡的人生，敢於正視淋漓的鮮血。",
+    "source": "魯迅・《記念劉和珍君》",
+    "originalText": "真的猛士，敢於直面慘淡的人生，敢於正視淋漓的鮮血。",
+    "sourceWork": "《記念劉和珍君》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A8%98%E5%BF%B5%E5%8A%89%E5%92%8C%E7%8F%8D%E5%90%9B",
+    "id": "famous-0321"
+  },
+  {
+    "category": "famous",
+    "text": "除非完全了解他的動機，否則你怎能知道他做得不好？",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "For unless you perfectly understand his motives, how should you know if he acts ill?",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0322"
+  },
+  {
+    "category": "famous",
+    "text": "哲學讓心靈得以看見真理，帶我們進入一個領域，在那裡，失明的我與你並無不同。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "Philosophy gives to the mind the prerogative of seeing truth, and bears us into a realm where I, who am blind, am not different from you who see.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0323"
+  },
+  {
+    "category": "famous",
+    "text": "習慣於重新估量事物，就是提升。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "To make habitually a new estimate,—that is elevation.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0324"
+  },
+  {
+    "category": "famous",
+    "text": "寧靜是長久而耐心地練習自制的成果。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "It is the result of long and patient effort in self-control.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0325"
+  },
+  {
+    "category": "famous",
+    "text": "合抱之木，生於毫末；九層之台，起於累土；千里之行，始於足下。",
+    "source": "老子・《道德經》六十四章",
+    "originalText": "合抱之木，生於毫末；九層之台，起於累土；千里之行，始於足下。",
+    "sourceWork": "《道德經》六十四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0326"
+  },
+  {
+    "category": "famous",
+    "text": "智者創造的機會，比他找到的更多。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "A wise man will make more opportunities, than he finds.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0327"
+  },
+  {
+    "category": "famous",
+    "text": "理性是促進改善的能力；更確切地說，是辨別真理的能力。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "Reason is, consequentially, the simple power of improvement; or, more properly speaking, of discerning truth.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0328"
+  },
+  {
+    "category": "famous",
+    "text": "彷彿主要目的是說得快，而不是說得有道理。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "As if the main object were to talk fast and not to talk sensibly.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0329"
+  },
+  {
+    "category": "famous",
+    "text": "經營報紙時，我謹慎排除一切誹謗與人身攻擊。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "In the conduct of my newspaper, I carefully excluded all libelling and personal abuse, which is of late years become so disgraceful to our country.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0330"
+  },
+  {
+    "category": "famous",
+    "text": "強烈的衝動，只是活力的另一個名稱。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "Strong impulses are but another name for energy.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0331"
+  },
+  {
+    "category": "famous",
+    "text": "純粹的哲學沉思，不以證明宇宙其餘部分與人類相似為目的。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "Philosophic contemplation, when it is unalloyed, does not aim at proving that the rest of the universe is akin to man.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0332"
+  },
+  {
+    "category": "famous",
+    "text": "不要自稱哲學家，也不要向不懂的人高談原則；用行動展現它們。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Never proclaim yourself a philosopher, nor make much talk among the ignorant about your principles, but show them by actions.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0333"
+  },
+  {
+    "category": "famous",
+    "text": "幾乎任何有用而有益的事，能夠不經變化就完成嗎？",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Can anything else almost (that is useful and profitable) be brought to pass without change?",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0334"
+  },
+  {
+    "category": "famous",
+    "text": "沉默呵，沉默呵！不在沉默中爆發，就在沉默中滅亡。",
+    "source": "魯迅・《記念劉和珍君》",
+    "originalText": "沉默呵，沉默呵！不在沉默中爆發，就在沉默中滅亡。",
+    "sourceWork": "《記念劉和珍君》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A8%98%E5%BF%B5%E5%8A%89%E5%92%8C%E7%8F%8D%E5%90%9B",
+    "id": "famous-0335"
+  },
+  {
+    "category": "famous",
+    "text": "我們的夢，是清醒時所知事物的延續。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "Our dreams are the sequel of our waking knowledge.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0336"
+  },
+  {
+    "category": "famous",
+    "text": "慎終如始，則無敗事。",
+    "source": "老子・《道德經》六十四章",
+    "originalText": "慎終如始，則無敗事。",
+    "sourceWork": "《道德經》六十四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0337"
+  },
+  {
+    "category": "famous",
+    "text": "適時而不流於俗套的適度讚美，才真正有益。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Certainly moderate praise, used with opportunity, and not vulgar, is that which doth the good.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0338"
+  },
+  {
+    "category": "famous",
+    "text": "我們稱為寧靜的那份人格平衡，是修養的最後一課，也是心靈的果實。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "That exquisite poise of character, which we call serenity is the last lesson of culture, the fruitage of the soul.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0339"
+  },
+  {
+    "category": "famous",
+    "text": "簡單而獨立的心靈，不會聽從任何王子的命令而勞作。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "A simple and independent mind does not toil at the bidding of any prince.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0340"
+  },
+  {
+    "category": "famous",
+    "text": "教育最高的成果，是寬容。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "The highest result of education is tolerance.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0341"
+  },
+  {
+    "category": "famous",
+    "text": "把尚未消化的東西匆忙說出來，有很大的危險。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "For there is great danger in hastily throwing out what is undigested.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0342"
+  },
+  {
+    "category": "famous",
+    "text": "想讓說出的話與寫下的字不過時，就要真誠地說、真誠地寫。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "The way to speak and write what shall not go out of fashion is to speak and write sincerely.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0343"
+  },
+  {
+    "category": "famous",
+    "text": "江海之所以能為百谷王者，以其善下之，故能為百谷王。",
+    "source": "老子・《道德經》六十六章",
+    "originalText": "江海之所以能為百谷王者，以其善下之，故能為百谷王。",
+    "sourceWork": "《道德經》六十六章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0344"
+  },
+  {
+    "category": "famous",
+    "text": "過度誇大人或事，會激起反駁，引來嫉妒與輕蔑。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Too much magnifying of man or matter, doth irritate contradiction, and procure envy and scorn.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0345"
+  },
+  {
+    "category": "famous",
+    "text": "鄰人犯下的過錯，就讓罪責留在它所屬的地方。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "That which thy neighbour hath committed, where the guilt of it lieth, there let it rest.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0346"
+  },
+  {
+    "category": "famous",
+    "text": "我們要運用腦髓，放出眼光，自己來拿！",
+    "source": "魯迅・《拿來主義》",
+    "originalText": "我們要運用腦髓，放出眼光，自己來拿！",
+    "sourceWork": "《拿來主義》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%8B%BF%E4%BE%86%E4%B8%BB%E7%BE%A9",
+    "id": "famous-0347"
+  },
+  {
+    "category": "famous",
+    "text": "緊緊握住思想的舵。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "Keep your hand firmly upon the helm of thought.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0348"
+  },
+  {
+    "category": "famous",
+    "text": "如果人們用同樣的心力來修整與磨練自己的舉止，會怎樣呢？",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "What if equal pains were taken to smooth and polish their manners?",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0349"
+  },
+  {
+    "category": "famous",
+    "text": "你還要拖延多久，才要求自己追求最好的進步，並且不違背理性的判斷？",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "How long, then, will you delay to demand of yourself the noblest improvements, and in no instance to transgress the judgments of reason?",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0350"
+  },
+  {
+    "category": "famous",
+    "text": "如果不想讓人知道自己做某件事，就永遠不要做。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "If you would not be known to do any thing, never do it.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0351"
+  },
+  {
+    "category": "famous",
+    "text": "我有三寶，持而保之。一曰慈，二曰儉，三曰不敢為天下先。",
+    "source": "老子・《道德經》六十七章",
+    "originalText": "我有三寶，持而保之。一曰慈，二曰儉，三曰不敢為天下先。",
+    "sourceWork": "《道德經》六十七章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0352"
+  },
+  {
+    "category": "famous",
+    "text": "憤怒必須受到限制，無論是程度還是持續的時間。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Anger must be limited and confined, both in race and in time.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0353"
+  },
+  {
+    "category": "famous",
+    "text": "我不希望女性擁有支配男人的權力，而希望她們能掌握自己。",
+    "source": "瑪麗・沃斯通克拉夫特（台灣今日曆譯）",
+    "originalText": "do not wish them to have power over men; but over themselves.",
+    "sourceWork": "A Vindication of the Rights of Woman（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/3420/pg3420.txt",
+    "id": "famous-0354"
+  },
+  {
+    "category": "famous",
+    "text": "我決定依次用一週的時間，專心練習每一項美德。",
+    "source": "班傑明・富蘭克林（台灣今日曆譯）",
+    "originalText": "determined to give a week's strict attention to each of the virtues successively.",
+    "sourceWork": "The Autobiography of Benjamin Franklin（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/148/pg148.txt",
+    "id": "famous-0355"
+  },
+  {
+    "category": "famous",
+    "text": "天生感情最豐富的人，也最有可能培養出深厚的情感。",
+    "source": "約翰・斯圖爾特・彌爾（台灣今日曆譯）",
+    "originalText": "Those who have most natural feeling, are always those whose cultivated feelings may be made the strongest.",
+    "sourceWork": "On Liberty（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "id": "famous-0356"
+  },
+  {
+    "category": "famous",
+    "text": "一切知識的獲得都擴展了自我；但不直接追求自我的擴展，反而最能達到它。",
+    "source": "伯特蘭・羅素（台灣今日曆譯）",
+    "originalText": "All acquisition of knowledge is an enlargement of the Self, but this enlargement is best attained when it is not directly sought.",
+    "sourceWork": "The Problems of Philosophy（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "id": "famous-0357"
+  },
+  {
+    "category": "famous",
+    "text": "樂觀是引向成就的信念。",
+    "source": "海倫・凱勒（台灣今日曆譯）",
+    "originalText": "Optimism is the faith that leads to achievement.",
+    "sourceWork": "Optimism（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/31622/pg31622.txt",
+    "id": "famous-0358"
+  },
+  {
+    "category": "famous",
+    "text": "讓心靈既深入結果，也深入原因。",
+    "source": "馬可・奧理略（台灣今日曆譯）",
+    "originalText": "Let thy mind penetrate both into the effects, and into the causes.",
+    "sourceWork": "Meditations（節錄；依 Meric Casaubon 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "id": "famous-0359"
+  },
+  {
+    "category": "famous",
+    "text": "然而首先要這人沉著，勇猛，有辨別，不自私。",
+    "source": "魯迅・《拿來主義》",
+    "originalText": "然而首先要這人沉著，勇猛，有辨別，不自私。",
+    "sourceWork": "《拿來主義》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%8B%BF%E4%BE%86%E4%B8%BB%E7%BE%A9",
+    "id": "famous-0360"
+  },
+  {
+    "category": "famous",
+    "text": "自制是力量；正確的思想是掌握；平靜是力量。",
+    "source": "詹姆斯・艾倫（台灣今日曆譯）",
+    "originalText": "Self-control is strength; Right Thought is mastery; Calmness is power.",
+    "sourceWork": "As a Man Thinketh（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/4507/pg4507.txt",
+    "id": "famous-0361"
+  },
+  {
+    "category": "famous",
+    "text": "一點明智的見解，比高至月亮的紀念碑更值得記住。",
+    "source": "梭羅（台灣今日曆譯）",
+    "originalText": "One piece of good sense would be more memorable than a monument as high as the moon.",
+    "sourceWork": "Walden, and On the Duty of Civil Disobedience（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "id": "famous-0362"
+  },
+  {
+    "category": "famous",
+    "text": "讓你認為最好的事，成為自己不可違背的準則。",
+    "source": "愛比克泰德（台灣今日曆譯）",
+    "originalText": "Let whatever appears to be the best be to you an inviolable law.",
+    "sourceWork": "The Enchiridion（節錄；依 Thomas Wentworth Higginson 英譯本）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/45109/pg45109.txt",
+    "id": "famous-0363"
+  },
+  {
+    "category": "famous",
+    "text": "我們知道，每一個行動的祖先都是思想。",
+    "source": "愛默生（台灣今日曆譯）",
+    "originalText": "We know that the ancestor of every action is a thought.",
+    "sourceWork": "Essays, First Series（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2944/pg2944.txt",
+    "id": "famous-0364"
+  },
+  {
+    "category": "famous",
+    "text": "善為士者，不武；善戰者，不怒；善勝敵者，不與；善用人者，為之下。",
+    "source": "老子・《道德經》六十八章",
+    "originalText": "善為士者，不武；善戰者，不怒；善勝敵者，不與；善用人者，為之下。",
+    "sourceWork": "《道德經》六十八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%80%81%E5%AD%90_%28%E5%8C%AF%E6%A0%A1%E7%89%88%29",
+    "id": "famous-0365"
+  },
+  {
+    "category": "famous",
+    "text": "失去耐心的人，也失去了對自己心靈的掌握。",
+    "source": "培根（台灣今日曆譯）",
+    "originalText": "Whosoever is out of patience, is out of possession of his soul.",
+    "sourceWork": "The Essays or Counsels, Civil and Moral（節錄）",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/575/pg575.txt",
+    "id": "famous-0366"
+  }
+]

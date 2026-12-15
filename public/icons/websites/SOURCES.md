@@ -28,6 +28,9 @@
 | 博客來 | books.ico | https://im1.book.com.tw/favicon.ico |
 | 露天市集 | ruten.ico | https://icons.duckduckgo.com/ip3/www.ruten.com.tw.ico |
 | 樂天市場 | rakuten.ico | https://icons.duckduckgo.com/ip3/www.rakuten.com.tw.ico |
+| 中華郵政國內、國際郵件追蹤 | post-tracking.ico | https://www.post.gov.tw/favicon.ico |
+| 中華郵政郵遞區號查詢 | icons/websites/post-tracking.ico | 與中華郵政郵件追蹤共用 |
+| 黑貓宅急便一般包裹查詢 | t-cat.ico | https://www.t-cat.com.tw/images/favicon.ico |
 | 中央社 | cna.ico | https://icons.duckduckgo.com/ip3/www.cna.com.tw.ico |
 | 聯合新聞網 | udn.ico | https://icons.duckduckgo.com/ip3/udn.com.ico |
 | 自由時報 | ltn.png | https://icons.duckduckgo.com/ip3/www.ltn.com.tw.ico |
@@ -64,6 +67,8 @@
 | Miro | miro.png | https://icons.duckduckgo.com/ip3/miro.com.ico |
 | Figma | figma.ico | https://icons.duckduckgo.com/ip3/www.figma.com.ico |
 | Canva | canva.ico | https://icons.duckduckgo.com/ip3/www.canva.com.ico |
+| Pexels | pexels.ico | https://icons.duckduckgo.com/ip3/www.pexels.com.ico |
+| Unsplash | unsplash.ico | https://unsplash.com/favicon.ico |
 | iLovePDF | ilovepdf.png | https://icons.duckduckgo.com/ip3/www.ilovepdf.com.ico |
 | PiliApp 特殊符號 | piliapp.ico | https://icons.duckduckgo.com/ip3/tw.piliapp.com.ico |
 | PiliApp Emoji 大全 | piliapp.ico | 與 PiliApp 特殊符號共用圖示 |
@@ -71,6 +76,7 @@
 | GitHub | icons/github.ico | Existing bundled asset; see ../SOURCES.md or ../google/SOURCES.md |
 | Cloudflare | cloudflare.png | https://icons.duckduckgo.com/ip3/www.cloudflare.com.ico |
 | Coursera | coursera.png | https://icons.duckduckgo.com/ip3/www.coursera.org.ico |
+| 經濟部商工登記公示資料查詢 | findbiz.png | [維基百科署徽圖檔](https://zh.wikipedia.org/wiki/File:ROC_Administration_of_Commerce_Seal.svg) |
 | Yahoo 奇摩股市 | yahoo-stock.png | https://icons.duckduckgo.com/ip3/tw.stock.yahoo.com.ico |
 | 鉅亨網 Anue | cnyes.ico | https://icons.duckduckgo.com/ip3/www.cnyes.com.ico |
 | 公開資訊觀測站 MOPS | mops.ico | https://icons.duckduckgo.com/ip3/www.twse.com.tw.ico |
@@ -83,5 +89,6 @@
 | 中央氣象署 | cwa.ico | https://icons.duckduckgo.com/ip3/www.cwa.gov.tw.ico |
 | 台鐵 | tra.ico | https://icons.duckduckgo.com/ip3/www.railway.gov.tw.ico |
 | 台灣高鐵 | thsrc.ico | https://icons.duckduckgo.com/ip3/www.thsrc.com.tw.ico |
+| TDX 運輸資料流通服務平臺 | tdx.png | [官方 GitHub 頭像](https://avatars.githubusercontent.com/u/44422898?v=4&s=128) |
 | Booking.com | booking.png | https://icons.duckduckgo.com/ip3/www.booking.com.ico |
 | Klook | klook.png | https://icons.duckduckgo.com/ip3/www.klook.com.ico |

@@ -1,0 +1,4423 @@
+[
+  {
+    "id": "classics-0001",
+    "category": "classics",
+    "text": "學而時習之，不亦說乎？",
+    "source": "《論語・學而》",
+    "sourceUrl": "https://ctext.org/analects/xue-er/zh",
+    "originalText": "學而時習之，不亦說乎？",
+    "sourceWork": "《論語・學而》（節錄）",
+    "tags": [
+      "四書"
+    ]
+  },
+  {
+    "category": "classics",
+    "text": "君子之於禽獸也，見其生，不忍見其死；聞其聲，不忍食其肉。",
+    "source": "《孟子・梁惠王上》",
+    "originalText": "君子之於禽獸也，見其生，不忍見其死；聞其聲，不忍食其肉。",
+    "sourceWork": "《孟子・梁惠王上・7》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0002"
+  },
+  {
+    "id": "classics-0003",
+    "category": "classics",
+    "text": "天行健，君子以自強不息。",
+    "source": "《周易・乾・象傳》",
+    "sourceUrl": "https://ctext.org/text.pl?if=gb&node=25011&show=parallel",
+    "originalText": "天行健，君子以自強不息。",
+    "sourceWork": "《周易・乾・象傳》（節錄）",
+    "tags": [
+      "五經"
+    ]
+  },
+  {
+    "category": "classics",
+    "text": "發慮憲，求善良，足以謏聞，不足以動眾；就賢體遠，足以動眾，未足以化民。",
+    "source": "《禮記・學記》",
+    "originalText": "發慮憲，求善良，足以謏聞，不足以動眾；就賢體遠，足以動眾，未足以化民。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0004"
+  },
+  {
+    "category": "classics",
+    "text": "人不知而不慍，不亦君子乎？",
+    "source": "《論語・學而第一》",
+    "originalText": "人不知而不慍，不亦君子乎？",
+    "sourceWork": "《論語・學而第一》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0005"
+  },
+  {
+    "category": "classics",
+    "text": "天命之謂性；率性之謂道；修道之謂敎。",
+    "source": "《中庸》",
+    "originalText": "天命之謂性；率性之謂道；修道之謂敎。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0006"
+  },
+  {
+    "category": "classics",
+    "text": "儆戒無虞，罔失法度。",
+    "source": "《尚書・大禹謨》",
+    "originalText": "儆戒無虞，罔失法度。",
+    "sourceWork": "《尚書・大禹謨》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%A4%A7%E7%A6%B9%E8%AC%A8",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0007"
+  },
+  {
+    "category": "classics",
+    "text": "老吾老，以及人之老；幼吾幼，以及人之幼；天下可運於掌。",
+    "source": "《孟子・梁惠王上》",
+    "originalText": "老吾老，以及人之老；幼吾幼，以及人之幼；天下可運於掌。",
+    "sourceWork": "《孟子・梁惠王上・7》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0008"
+  },
+  {
+    "category": "classics",
+    "text": "君子務本，本立而道生；孝弟也者，其為仁之本與？",
+    "source": "《論語・學而第一》",
+    "originalText": "君子務本，本立而道生；孝弟也者，其為仁之本與？",
+    "sourceWork": "《論語・學而第一》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0009"
+  },
+  {
+    "category": "classics",
+    "text": "大學之道，在明明德，在親民，在止於至善。",
+    "source": "《大學》",
+    "originalText": "大學之道，在明明德，在親民，在止於至善。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0010"
+  },
+  {
+    "category": "classics",
+    "text": "有匪君子，如切如磋，如琢如磨。",
+    "source": "《詩經・淇奧》",
+    "originalText": "有匪君子，如切如磋，如琢如磨",
+    "sourceWork": "《詩經・淇奧》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E6%B7%87%E5%A5%A7",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0011"
+  },
+  {
+    "category": "classics",
+    "text": "巧言令色，鮮矣仁。",
+    "source": "《論語・學而第一》",
+    "originalText": "巧言令色，鮮矣仁。",
+    "sourceWork": "《論語・學而第一》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0012"
+  },
+  {
+    "category": "classics",
+    "text": "左右皆曰賢，未可也；諸大夫皆曰賢，未可也；國人皆曰賢，然後察之；見賢焉，然後用之。",
+    "source": "《孟子・梁惠王下》",
+    "originalText": "左右皆曰賢，未可也；諸大夫皆曰賢，未可也；國人皆曰賢，然後察之；見賢焉，然後用之。",
+    "sourceWork": "《孟子・梁惠王下・7》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0013"
+  },
+  {
+    "category": "classics",
+    "text": "動靜有常，剛柔斷矣。",
+    "source": "《周易・繫辭上》",
+    "originalText": "動靜有常，剛柔斷矣。",
+    "sourceWork": "《周易・繫辭上》・第一章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E4%B8%80%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0014"
+  },
+  {
+    "category": "classics",
+    "text": "君子如欲化民成俗，其必由學乎！",
+    "source": "《禮記・學記》",
+    "originalText": "君子如欲化民成俗，其必由學乎！",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0015"
+  },
+  {
+    "category": "classics",
+    "text": "道千乘之國，敬事而信，節用而愛人，使民以時。",
+    "source": "《論語・學而第一》",
+    "originalText": "道千乘之國，敬事而信，節用而愛人，使民以時。",
+    "sourceWork": "《論語・學而第一》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0016"
+  },
+  {
+    "category": "classics",
+    "text": "弟子入則孝，出則弟，謹而信，汎愛眾，而親仁。",
+    "source": "《論語・學而第一》",
+    "originalText": "弟子入則孝，出則弟，謹而信，汎愛眾，而親仁。",
+    "sourceWork": "《論語・學而第一》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0017"
+  },
+  {
+    "category": "classics",
+    "text": "左右皆曰不可，勿聽；諸大夫皆曰不可，勿聽；國人皆曰不可，然後察之；見不可焉，然後去之。",
+    "source": "《孟子・梁惠王下》",
+    "originalText": "左右皆曰不可，勿聽；諸大夫皆曰不可，勿聽；國人皆曰不可，然後察之；見不可焉，然後去之。",
+    "sourceWork": "《孟子・梁惠王下・7》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0018"
+  },
+  {
+    "category": "classics",
+    "text": "道也者，不可須臾離也；可離，非道也。",
+    "source": "《中庸》",
+    "originalText": "道也者，不可須臾離也；可離，非道也。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0019"
+  },
+  {
+    "category": "classics",
+    "text": "多行不義，必自斃，子姑待之。",
+    "source": "《春秋左氏傳・隱公》・隱公元年",
+    "originalText": "多行不義，必自斃，子姑待之",
+    "sourceWork": "《春秋左氏傳・隱公》・隱公元年（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E9%9A%B1%E5%85%AC#%E9%9A%B1%E5%85%AC%E5%85%83%E5%B9%B4",
+    "tags": [
+      "五經",
+      "春秋傳"
+    ],
+    "id": "classics-0020"
+  },
+  {
+    "category": "classics",
+    "text": "愼終追遠，民德歸厚矣。",
+    "source": "《論語・學而第一》",
+    "originalText": "愼終追遠，民德歸厚矣。",
+    "sourceWork": "《論語・學而第一》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0021"
+  },
+  {
+    "category": "classics",
+    "text": "任賢勿貳，去邪勿疑。",
+    "source": "《尚書・大禹謨》",
+    "originalText": "任賢勿貳，去邪勿疑。",
+    "sourceWork": "《尚書・大禹謨》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%A4%A7%E7%A6%B9%E8%AC%A8",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0022"
+  },
+  {
+    "category": "classics",
+    "text": "方以類聚，物以羣分，吉凶生矣。",
+    "source": "《周易・繫辭上》",
+    "originalText": "方以類聚，物以羣分，吉凶生矣。",
+    "sourceWork": "《周易・繫辭上》・第一章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E4%B8%80%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0023"
+  },
+  {
+    "category": "classics",
+    "text": "玉不琢，不成器；人不學，不知道。",
+    "source": "《禮記・學記》",
+    "originalText": "玉不琢，不成器；人不學，不知道。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0024"
+  },
+  {
+    "category": "classics",
+    "text": "君子創業垂統，為可繼也。",
+    "source": "《孟子・梁惠王下》",
+    "originalText": "君子創業垂統，為可繼也。",
+    "sourceWork": "《孟子・梁惠王下・14》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0025"
+  },
+  {
+    "category": "classics",
+    "text": "禮之用，和為貴；先王之道，斯為美；小大由之。",
+    "source": "《論語・學而第一》",
+    "originalText": "禮之用，和為貴；先王之道，斯為美；小大由之。",
+    "sourceWork": "《論語・學而第一》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0026"
+  },
+  {
+    "category": "classics",
+    "text": "知止而後有定，定而後能靜，靜而後能安，安而後能慮，慮而後能得。",
+    "source": "《大學》",
+    "originalText": "知止而後有定，定而後能靜，靜而後能安，安而後能慮，慮而後能得。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0027"
+  },
+  {
+    "category": "classics",
+    "text": "不患人之不己知，患不知人也。",
+    "source": "《論語・學而第一》",
+    "originalText": "不患人之不己知，患不知人也。",
+    "sourceWork": "《論語・學而第一》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%B8%E8%80%8C%E7%AC%AC%E4%B8%80",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0028"
+  },
+  {
+    "category": "classics",
+    "text": "吾聞之也：君子不以其所以養人者害人。",
+    "source": "《孟子・梁惠王下》",
+    "originalText": "吾聞之也：君子不以其所以養人者害人。",
+    "sourceWork": "《孟子・梁惠王下・15》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0029"
+  },
+  {
+    "category": "classics",
+    "text": "投我以木瓜，報之以瓊琚。",
+    "source": "《詩經・木瓜》",
+    "originalText": "投我以木瓜，報之以瓊琚",
+    "sourceWork": "《詩經・木瓜》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E6%9C%A8%E7%93%9C",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0030"
+  },
+  {
+    "category": "classics",
+    "text": "是故君子戒愼乎其所不睹，恐懼乎其所不聞。",
+    "source": "《中庸》",
+    "originalText": "是故君子戒愼乎其所不睹，恐懼乎其所不聞。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0031"
+  },
+  {
+    "category": "classics",
+    "text": "在天成象，在地成形，變化見矣。",
+    "source": "《周易・繫辭上》",
+    "originalText": "在天成象，在地成形，變化見矣。",
+    "sourceWork": "《周易・繫辭上》・第一章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E4%B8%80%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0032"
+  },
+  {
+    "category": "classics",
+    "text": "為政以德，譬如北辰，居其所，而眾星共之。",
+    "source": "《論語・為政第二》",
+    "originalText": "為政以德，譬如北辰，居其所，而眾星共之。",
+    "sourceWork": "《論語・為政第二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E7%82%BA%E6%94%BF%E7%AC%AC%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0033"
+  },
+  {
+    "category": "classics",
+    "text": "是故古之王者建國君民，教學為先。",
+    "source": "《禮記・學記》",
+    "originalText": "是故古之王者建國君民，教學為先。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0034"
+  },
+  {
+    "category": "classics",
+    "text": "以力假仁者霸，霸必有大國；以德行仁者王，王不待大，湯以七十里，文王以百里。",
+    "source": "《孟子・公孫丑上》",
+    "originalText": "以力假仁者霸，霸必有大國；以德行仁者王，王不待大，湯以七十里，文王以百里。",
+    "sourceWork": "《孟子・公孫丑上・3》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0035"
+  },
+  {
+    "category": "classics",
+    "text": "詩三百，一言以蔽之，曰思無邪。",
+    "source": "《論語・為政第二》",
+    "originalText": "詩三百，一言以蔽之，曰思無邪。",
+    "sourceWork": "《論語・為政第二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E7%82%BA%E6%94%BF%E7%AC%AC%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0036"
+  },
+  {
+    "category": "classics",
+    "text": "罔違道以干百姓之譽，罔咈百姓以從己之欲。",
+    "source": "《尚書・大禹謨》",
+    "originalText": "罔違道以干百姓之譽，罔咈百姓以從己之欲。",
+    "sourceWork": "《尚書・大禹謨》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%A4%A7%E7%A6%B9%E8%AC%A8",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0037"
+  },
+  {
+    "category": "classics",
+    "text": "道之以政，齊之以刑，民免而無恥；道之以德，齊之以禮，有恥且格。",
+    "source": "《論語・為政第二》",
+    "originalText": "道之以政，齊之以刑，民免而無恥；道之以德，齊之以禮，有恥且格。",
+    "sourceWork": "《論語・為政第二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E7%82%BA%E6%94%BF%E7%AC%AC%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0038"
+  },
+  {
+    "category": "classics",
+    "text": "仁則榮，不仁則辱。",
+    "source": "《孟子・公孫丑上》",
+    "originalText": "仁則榮，不仁則辱。",
+    "sourceWork": "《孟子・公孫丑上・4》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0039"
+  },
+  {
+    "category": "classics",
+    "text": "易與天地準，故能彌綸天地之道。",
+    "source": "《周易・繫辭上》",
+    "originalText": "易與天地準，故能彌綸天地之道。",
+    "sourceWork": "《周易・繫辭上》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0040"
+  },
+  {
+    "category": "classics",
+    "text": "雖有嘉肴，弗食，不知其旨也；雖有至道，弗學，不知其善也。",
+    "source": "《禮記・學記》",
+    "originalText": "雖有嘉肴，弗食，不知其旨也；雖有至道，弗學，不知其善也。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0041"
+  },
+  {
+    "category": "classics",
+    "text": "吾十有五而志於學；三十而立；四十而不惑；五十而知天命；六十而耳順；七十而從心所欲，不踰矩。",
+    "source": "《論語・為政第二》",
+    "originalText": "吾十有五而志於學；三十而立；四十而不惑；五十而知天命；六十而耳順；七十而從心所欲，不踰矩。",
+    "sourceWork": "《論語・為政第二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E7%82%BA%E6%94%BF%E7%AC%AC%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0042"
+  },
+  {
+    "category": "classics",
+    "text": "致中和，天地位焉，萬物育焉。",
+    "source": "《中庸》",
+    "originalText": "致中和，天地位焉，萬物育焉。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0043"
+  },
+  {
+    "category": "classics",
+    "text": "尊賢使能，俊傑在位，則天下之士皆悅而願立於其朝矣。",
+    "source": "《孟子・公孫丑上》",
+    "originalText": "尊賢使能，俊傑在位，則天下之士皆悅而願立於其朝矣。",
+    "sourceWork": "《孟子・公孫丑上・5》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0044"
+  },
+  {
+    "category": "classics",
+    "text": "溫故而知新，可以為師矣。",
+    "source": "《論語・為政第二》",
+    "originalText": "溫故而知新，可以為師矣。",
+    "sourceWork": "《論語・為政第二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E7%82%BA%E6%94%BF%E7%AC%AC%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0045"
+  },
+  {
+    "category": "classics",
+    "text": "物有本末，事有終始，知所先後，則近道矣。",
+    "source": "《大學》",
+    "originalText": "物有本末，事有終始，知所先後，則近道矣。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0046"
+  },
+  {
+    "category": "classics",
+    "text": "先行其言，而後從之。",
+    "source": "《論語・為政第二》",
+    "originalText": "先行其言，而後從之。",
+    "sourceWork": "《論語・為政第二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E7%82%BA%E6%94%BF%E7%AC%AC%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0047"
+  },
+  {
+    "category": "classics",
+    "text": "我有嘉賓，鼓瑟吹笙。",
+    "source": "《詩經・鹿鳴》",
+    "originalText": "我有嘉賓，鼓瑟吹笙",
+    "sourceWork": "《詩經・鹿鳴》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E9%B9%BF%E9%B3%B4",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0048"
+  },
+  {
+    "category": "classics",
+    "text": "仰以觀於天文，俯以察於地理，是故知幽明之故。",
+    "source": "《周易・繫辭上》",
+    "originalText": "仰以觀於天文，俯以察於地理，是故知幽明之故。",
+    "sourceWork": "《周易・繫辭上》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0049"
+  },
+  {
+    "category": "classics",
+    "text": "人皆有不忍人之心。",
+    "source": "《孟子・公孫丑上》",
+    "originalText": "人皆有不忍人之心。",
+    "sourceWork": "《孟子・公孫丑上・6》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0050"
+  },
+  {
+    "category": "classics",
+    "text": "是故學，然後知不足，教，然後知困。",
+    "source": "《禮記・學記》",
+    "originalText": "是故學，然後知不足，教，然後知困。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0051"
+  },
+  {
+    "category": "classics",
+    "text": "君子周而不比，小人比而不周。",
+    "source": "《論語・為政第二》",
+    "originalText": "君子周而不比，小人比而不周。",
+    "sourceWork": "《論語・為政第二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E7%82%BA%E6%94%BF%E7%AC%AC%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0052"
+  },
+  {
+    "category": "classics",
+    "text": "德惟善政，政在養民。",
+    "source": "《尚書・大禹謨》",
+    "originalText": "德惟善政，政在養民。",
+    "sourceWork": "《尚書・大禹謨》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%A4%A7%E7%A6%B9%E8%AC%A8",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0053"
+  },
+  {
+    "category": "classics",
+    "text": "學而不思則罔，思而不學則殆。",
+    "source": "《論語・為政第二》",
+    "originalText": "學而不思則罔，思而不學則殆。",
+    "sourceWork": "《論語・為政第二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E7%82%BA%E6%94%BF%E7%AC%AC%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0054"
+  },
+  {
+    "category": "classics",
+    "text": "惻隱之心，仁之端也；羞惡之心，義之端也；辭讓之心，禮之端也；是非之心，智之端也。",
+    "source": "《孟子・公孫丑上》",
+    "originalText": "惻隱之心，仁之端也；羞惡之心，義之端也；辭讓之心，禮之端也；是非之心，智之端也。",
+    "sourceWork": "《孟子・公孫丑上・6》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0055"
+  },
+  {
+    "category": "classics",
+    "text": "君子之中庸也，君子而時中。",
+    "source": "《中庸》",
+    "originalText": "君子之中庸也，君子而時中。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0056"
+  },
+  {
+    "category": "classics",
+    "text": "輔車相依，脣亡齒寒。",
+    "source": "《春秋左氏傳・僖公》・僖公五年",
+    "originalText": "輔車相依，脣亡齒寒",
+    "sourceWork": "《春秋左氏傳・僖公》・僖公五年（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%83%96%E5%85%AC#%E5%83%96%E5%85%AC%E4%BA%94%E5%B9%B4",
+    "tags": [
+      "五經",
+      "春秋傳"
+    ],
+    "id": "classics-0057"
+  },
+  {
+    "category": "classics",
+    "text": "人而無信，不知其可也。",
+    "source": "《論語・為政第二》",
+    "originalText": "人而無信，不知其可也。",
+    "sourceWork": "《論語・為政第二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E7%82%BA%E6%94%BF%E7%AC%AC%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0058"
+  },
+  {
+    "category": "classics",
+    "text": "原始反終，故知死生之說。",
+    "source": "《周易・繫辭上》",
+    "originalText": "原始反終，故知死生之說。",
+    "sourceWork": "《周易・繫辭上》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0059"
+  },
+  {
+    "category": "classics",
+    "text": "知不足，然後能自反也；知困，然後能自強也，故曰：「教學相長」也。",
+    "source": "《禮記・學記》",
+    "originalText": "知不足，然後能自反也；知困，然後能自強也，故曰：「教學相長」也。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0060"
+  },
+  {
+    "category": "classics",
+    "text": "仁者如射：射者正己而後發；發而不中，不怨勝己者，反求諸己而已矣。",
+    "source": "《孟子・公孫丑上》",
+    "originalText": "仁者如射：射者正己而後發；發而不中，不怨勝己者，反求諸己而已矣。",
+    "sourceWork": "《孟子・公孫丑上・7》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0061"
+  },
+  {
+    "category": "classics",
+    "text": "《關雎》，樂而不淫，哀而不傷。",
+    "source": "《論語・八佾第三》",
+    "originalText": "《關雎》，樂而不淫，哀而不傷。",
+    "sourceWork": "《論語・八佾第三》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%85%AB%E4%BD%BE%E7%AC%AC%E4%B8%89",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0062"
+  },
+  {
+    "category": "classics",
+    "text": "自天子以至於庶人，壹是皆以脩身為本。",
+    "source": "《大學》",
+    "originalText": "自天子以至於庶人，壹是皆以脩身為本。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0063"
+  },
+  {
+    "category": "classics",
+    "text": "富與貴，是人之所欲也，不以其道得之，不處也。",
+    "source": "《論語・里仁第四》",
+    "originalText": "富與貴，是人之所欲也，不以其道得之，不處也。",
+    "sourceWork": "《論語・里仁第四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0064"
+  },
+  {
+    "category": "classics",
+    "text": "子路，人告之以有過則喜。",
+    "source": "《孟子・公孫丑上》",
+    "originalText": "子路，人告之以有過則喜。",
+    "sourceWork": "《孟子・公孫丑上・8》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0065"
+  },
+  {
+    "category": "classics",
+    "text": "克勤於邦，克儉於家，不自滿假，惟汝賢。",
+    "source": "《尚書・大禹謨》",
+    "originalText": "克勤於邦，克儉於家，不自滿假，惟汝賢。",
+    "sourceWork": "《尚書・大禹謨》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%A4%A7%E7%A6%B9%E8%AC%A8",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0066"
+  },
+  {
+    "category": "classics",
+    "text": "一陰一陽之謂道：繼之者善也，成之者性也；仁者見之謂之仁，知者見之謂之知；百姓日用而不知，故君子之道鮮矣。",
+    "source": "《周易・繫辭上》",
+    "originalText": "一陰一陽之謂道：繼之者善也，成之者性也；仁者見之謂之仁，知者見之謂之知；百姓日用而不知，故君子之道鮮矣。",
+    "sourceWork": "《周易・繫辭上》・第五章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E4%BA%94%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0067"
+  },
+  {
+    "category": "classics",
+    "text": "執其兩端，用其中於民。",
+    "source": "《中庸》",
+    "originalText": "執其兩端，用其中於民。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0068"
+  },
+  {
+    "category": "classics",
+    "text": "戰戰兢兢，如臨深淵，如履薄冰。",
+    "source": "《詩經・小旻》",
+    "originalText": "戰戰兢兢，如臨深淵，如履薄冰",
+    "sourceWork": "《詩經・小旻》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E5%B0%8F%E6%97%BB",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0069"
+  },
+  {
+    "category": "classics",
+    "text": "朝聞道，夕死可矣！",
+    "source": "《論語・里仁第四》",
+    "originalText": "朝聞道，夕死可矣！",
+    "sourceWork": "《論語・里仁第四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0070"
+  },
+  {
+    "category": "classics",
+    "text": "古之教者，家有塾，黨有庠，術有序，國有學。",
+    "source": "《禮記・學記》",
+    "originalText": "古之教者，家有塾，黨有庠，術有序，國有學。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0071"
+  },
+  {
+    "category": "classics",
+    "text": "故君子莫大乎與人為善。",
+    "source": "《孟子・公孫丑上》",
+    "originalText": "故君子莫大乎與人為善。",
+    "sourceWork": "《孟子・公孫丑上・8》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0072"
+  },
+  {
+    "category": "classics",
+    "text": "士志於道，而恥惡衣惡食者，未足與議也！",
+    "source": "《論語・里仁第四》",
+    "originalText": "士志於道，而恥惡衣惡食者，未足與議也！",
+    "sourceWork": "《論語・里仁第四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0073"
+  },
+  {
+    "category": "classics",
+    "text": "放於利而行，多怨。",
+    "source": "《論語・里仁第四》",
+    "originalText": "放於利而行，多怨。",
+    "sourceWork": "《論語・里仁第四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0074"
+  },
+  {
+    "category": "classics",
+    "text": "天時不如地利，地利不如人和。",
+    "source": "《孟子・公孫丑下》",
+    "originalText": "天時不如地利，地利不如人和。",
+    "sourceWork": "《孟子・公孫丑下・1》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0075"
+  },
+  {
+    "category": "classics",
+    "text": "富有之謂大業，日新之謂盛德，生生之謂易，成象之謂乾，效法之謂坤，極數知來之謂占，通變之謂事，陰陽不測之謂神。",
+    "source": "《周易・繫辭上》",
+    "originalText": "富有之謂大業，日新之謂盛德，生生之謂易，成象之謂乾，效法之謂坤，極數知來之謂占，通變之謂事，陰陽不測之謂神。",
+    "sourceWork": "《周易・繫辭上》・第五章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E4%BA%94%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0076"
+  },
+  {
+    "category": "classics",
+    "text": "夫子之道，忠恕而已矣！",
+    "source": "《論語・里仁第四》",
+    "originalText": "夫子之道，忠恕而已矣！",
+    "sourceWork": "《論語・里仁第四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0077"
+  },
+  {
+    "category": "classics",
+    "text": "大學之教也時，教必有正業，退息必有居。",
+    "source": "《禮記・學記》",
+    "originalText": "大學之教也時，教必有正業，退息必有居。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0078"
+  },
+  {
+    "category": "classics",
+    "text": "回之為人也：擇乎中庸，得一善，則拳拳服膺，而弗失之矣。",
+    "source": "《中庸》",
+    "originalText": "回之為人也：擇乎中庸，得一善，則拳拳服膺，而弗失之矣。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0079"
+  },
+  {
+    "category": "classics",
+    "text": "人心惟危，道心惟微，惟精惟一，允執厥中。",
+    "source": "《尚書・大禹謨》",
+    "originalText": "人心惟危，道心惟微，惟精惟一，允執厥中。",
+    "sourceWork": "《尚書・大禹謨》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%A4%A7%E7%A6%B9%E8%AC%A8",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0080"
+  },
+  {
+    "category": "classics",
+    "text": "君子喻於義，小人喻於利。",
+    "source": "《論語・里仁第四》",
+    "originalText": "君子喻於義，小人喻於利。",
+    "sourceWork": "《論語・里仁第四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0081"
+  },
+  {
+    "category": "classics",
+    "text": "得道者多助，失道者寡助。",
+    "source": "《孟子・公孫丑下》",
+    "originalText": "得道者多助，失道者寡助。",
+    "sourceWork": "《孟子・公孫丑下・1》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0082"
+  },
+  {
+    "category": "classics",
+    "text": "所謂誠其意者，毋自欺也，如惡惡臭，如好好色，此之謂自謙，故君子必慎其獨也！",
+    "source": "《大學》",
+    "originalText": "所謂誠其意者，毋自欺也，如惡惡臭，如好好色，此之謂自謙，故君子必慎其獨也！",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0083"
+  },
+  {
+    "category": "classics",
+    "text": "見賢思齊焉，見不賢而內自省也。",
+    "source": "《論語・里仁第四》",
+    "originalText": "見賢思齊焉，見不賢而內自省也。",
+    "sourceWork": "《論語・里仁第四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0084"
+  },
+  {
+    "category": "classics",
+    "text": "廣大配天地，變通配四時，陰陽之義配日月，易簡之善配至德。",
+    "source": "《周易・繫辭上》",
+    "originalText": "廣大配天地，變通配四時，陰陽之義配日月，易簡之善配至德。",
+    "sourceWork": "《周易・繫辭上》・第六章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%85%AD%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0085"
+  },
+  {
+    "category": "classics",
+    "text": "且古之君子，過則改之；今之君子，過則順之。",
+    "source": "《孟子・公孫丑下》",
+    "originalText": "且古之君子，過則改之；今之君子，過則順之。",
+    "sourceWork": "《孟子・公孫丑下・9》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0086"
+  },
+  {
+    "category": "classics",
+    "text": "他山之石，可以攻玉。",
+    "source": "《詩經・鶴鳴》",
+    "originalText": "他山之石，可以攻玉",
+    "sourceWork": "《詩經・鶴鳴》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E9%B6%B4%E9%B3%B4",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0087"
+  },
+  {
+    "category": "classics",
+    "text": "故君子之於學也，藏焉，修焉，息焉，游焉。",
+    "source": "《禮記・學記》",
+    "originalText": "故君子之於學也，藏焉，修焉，息焉，游焉。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0088"
+  },
+  {
+    "category": "classics",
+    "text": "君子欲訥於言而敏於行。",
+    "source": "《論語・里仁第四》",
+    "originalText": "君子欲訥於言而敏於行。",
+    "sourceWork": "《論語・里仁第四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0089"
+  },
+  {
+    "category": "classics",
+    "text": "德不孤，必有鄰。",
+    "source": "《論語・里仁第四》",
+    "originalText": "德不孤，必有鄰。",
+    "sourceWork": "《論語・里仁第四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0090"
+  },
+  {
+    "category": "classics",
+    "text": "古之君子，其過也如日月之食，民皆見之；及其更也，民皆仰之。",
+    "source": "《孟子・公孫丑下》",
+    "originalText": "古之君子，其過也如日月之食，民皆見之；及其更也，民皆仰之。",
+    "sourceWork": "《孟子・公孫丑下・9》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%AD%AB%E4%B8%91%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0091"
+  },
+  {
+    "category": "classics",
+    "text": "寬柔以敎，不報無道，南方之強也。",
+    "source": "《中庸》",
+    "originalText": "寬柔以敎，不報無道，南方之強也。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0092"
+  },
+  {
+    "category": "classics",
+    "text": "皮之不存，毛將安傅？",
+    "source": "《春秋左氏傳・僖公》・僖公十四年",
+    "originalText": "皮之不存，毛將安傅",
+    "sourceWork": "《春秋左氏傳・僖公》・僖公十四年（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%83%96%E5%85%AC#%E5%83%96%E5%85%AC%E5%8D%81%E5%9B%9B%E5%B9%B4",
+    "tags": [
+      "五經",
+      "春秋傳"
+    ],
+    "id": "classics-0093"
+  },
+  {
+    "category": "classics",
+    "text": "夫易，聖人所以崇德而廣業也，知崇禮卑，崇效天，卑法地。",
+    "source": "《周易・繫辭上》",
+    "originalText": "夫易，聖人所以崇德而廣業也，知崇禮卑，崇效天，卑法地。",
+    "sourceWork": "《周易・繫辭上》・第七章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E4%B8%83%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0094"
+  },
+  {
+    "category": "classics",
+    "text": "始吾於人也，聽其言而信其行；今吾於人也，聽其言而觀其行；於予與改是。",
+    "source": "《論語・公冶長第五》",
+    "originalText": "始吾於人也，聽其言而信其行；今吾於人也，聽其言而觀其行；於予與改是。",
+    "sourceWork": "《論語・公冶長第五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%86%B6%E9%95%B7%E7%AC%AC%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0095"
+  },
+  {
+    "category": "classics",
+    "text": "無稽之言勿聽，弗詢之謀勿庸。",
+    "source": "《尚書・大禹謨》",
+    "originalText": "無稽之言勿聽，弗詢之謀勿庸。",
+    "sourceWork": "《尚書・大禹謨》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%A4%A7%E7%A6%B9%E8%AC%A8",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0096"
+  },
+  {
+    "category": "classics",
+    "text": "夫然，故安其學而親其師，樂其友而信其道。",
+    "source": "《禮記・學記》",
+    "originalText": "夫然，故安其學而親其師，樂其友而信其道。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0097"
+  },
+  {
+    "category": "classics",
+    "text": "民事不可緩也。",
+    "source": "《孟子・滕文公上》",
+    "originalText": "民事不可緩也。",
+    "sourceWork": "《孟子・滕文公上・3》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E6%BB%95%E6%96%87%E5%85%AC%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0098"
+  },
+  {
+    "category": "classics",
+    "text": "敏而好學，不恥下問，是以謂之文也。",
+    "source": "《論語・公冶長第五》",
+    "originalText": "敏而好學，不恥下問，是以謂之文也。",
+    "sourceWork": "《論語・公冶長第五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%86%B6%E9%95%B7%E7%AC%AC%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0099"
+  },
+  {
+    "category": "classics",
+    "text": "有君子之道四焉：其行己也恭，其事上也敬，其養民也惠，其使民也義。",
+    "source": "《論語・公冶長第五》",
+    "originalText": "有君子之道四焉：其行己也恭，其事上也敬，其養民也惠，其使民也義。",
+    "sourceWork": "《論語・公冶長第五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%86%B6%E9%95%B7%E7%AC%AC%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0100"
+  },
+  {
+    "category": "classics",
+    "text": "此謂誠於中，形於外，故君子必慎其獨也。",
+    "source": "《大學》",
+    "originalText": "此謂誠於中，形於外，故君子必慎其獨也。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0101"
+  },
+  {
+    "category": "classics",
+    "text": "居天下之廣居，立天下之正位，行天下之大道；得志與民由之，不得志，獨行其道；富貴不能淫，貧賤不能移，威武不能屈──此之謂大丈夫。",
+    "source": "《孟子・滕文公下》",
+    "originalText": "居天下之廣居，立天下之正位，行天下之大道；得志與民由之，不得志，獨行其道；富貴不能淫，貧賤不能移，威武不能屈──此之謂大丈夫。",
+    "sourceWork": "《孟子・滕文公下・2》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E6%BB%95%E6%96%87%E5%85%AC%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0102"
+  },
+  {
+    "category": "classics",
+    "text": "擬之而後言，議之而後動，擬議以成其變化。",
+    "source": "《周易・繫辭上》",
+    "originalText": "擬之而後言，議之而後動，擬議以成其變化。",
+    "sourceWork": "《周易・繫辭上》・第八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%85%AB%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0103"
+  },
+  {
+    "category": "classics",
+    "text": "君子遵道而行，半塗而廢：吾弗能已矣。",
+    "source": "《中庸》",
+    "originalText": "君子遵道而行，半塗而廢：吾弗能已矣。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0104"
+  },
+  {
+    "category": "classics",
+    "text": "老者安之，朋友信之，少者懷之。",
+    "source": "《論語・公冶長第五》",
+    "originalText": "老者安之，朋友信之，少者懷之。",
+    "sourceWork": "《論語・公冶長第五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%86%B6%E9%95%B7%E7%AC%AC%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0105"
+  },
+  {
+    "category": "classics",
+    "text": "敬孫務時敏，厥修乃來。",
+    "source": "《禮記・學記》",
+    "originalText": "敬孫務時敏，厥修乃來。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0106"
+  },
+  {
+    "category": "classics",
+    "text": "鶴鳴於九皐，聲聞於天。",
+    "source": "《詩經・鶴鳴》",
+    "originalText": "鶴鳴於九皐，聲聞於天",
+    "sourceWork": "《詩經・鶴鳴》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E9%B6%B4%E9%B3%B4",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0107"
+  },
+  {
+    "category": "classics",
+    "text": "十室之邑，必有忠信如丘者焉，不如丘之好學也。",
+    "source": "《論語・公冶長第五》",
+    "originalText": "十室之邑，必有忠信如丘者焉，不如丘之好學也。",
+    "sourceWork": "《論語・公冶長第五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%85%AC%E5%86%B6%E9%95%B7%E7%AC%AC%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0108"
+  },
+  {
+    "category": "classics",
+    "text": "非其道，則一簞食不可受於人。",
+    "source": "《孟子・滕文公下》",
+    "originalText": "非其道，則一簞食不可受於人。",
+    "sourceWork": "《孟子・滕文公下・4》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E6%BB%95%E6%96%87%E5%85%AC%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0109"
+  },
+  {
+    "category": "classics",
+    "text": "滿招損，謙受益，時乃天道。",
+    "source": "《尚書・大禹謨》",
+    "originalText": "滿招損，謙受益，時乃天道。",
+    "sourceWork": "《尚書・大禹謨》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%A4%A7%E7%A6%B9%E8%AC%A8",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0110"
+  },
+  {
+    "category": "classics",
+    "text": "質勝文則野，文勝質則史。",
+    "source": "《論語・雍也第六》",
+    "originalText": "質勝文則野，文勝質則史。",
+    "sourceWork": "《論語・雍也第六》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%9B%8D%E4%B9%9F%E7%AC%AC%E5%85%AD",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0111"
+  },
+  {
+    "category": "classics",
+    "text": "君子居其室，出其言善，則千里之外應之，況其邇者乎！",
+    "source": "《周易・繫辭上》",
+    "originalText": "君子居其室，出其言善，則千里之外應之，況其邇者乎！",
+    "sourceWork": "《周易・繫辭上》・第八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%85%AB%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0112"
+  },
+  {
+    "category": "classics",
+    "text": "愛人不親，反其仁；治人不治，反其智；禮人不答，反其敬。",
+    "source": "《孟子・離婁上》",
+    "originalText": "愛人不親，反其仁；治人不治，反其智；禮人不答，反其敬。",
+    "sourceWork": "《孟子・離婁上・4》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0113"
+  },
+  {
+    "category": "classics",
+    "text": "文質彬彬，然後君子。",
+    "source": "《論語・雍也第六》",
+    "originalText": "文質彬彬，然後君子。",
+    "sourceWork": "《論語・雍也第六》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%9B%8D%E4%B9%9F%E7%AC%AC%E5%85%AD",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0114"
+  },
+  {
+    "category": "classics",
+    "text": "大學之法，禁於未發之謂豫，當其可之謂時，不陵節而施之謂孫，相觀而善之謂摩。",
+    "source": "《禮記・學記》",
+    "originalText": "大學之法，禁於未發之謂豫，當其可之謂時，不陵節而施之謂孫，相觀而善之謂摩。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0115"
+  },
+  {
+    "category": "classics",
+    "text": "遯世不見知而不悔：唯聖者能之。",
+    "source": "《中庸》",
+    "originalText": "遯世不見知而不悔：唯聖者能之。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0116"
+  },
+  {
+    "category": "classics",
+    "text": "知之者，不如好之者，好之者，不如樂之者。",
+    "source": "《論語・雍也第六》",
+    "originalText": "知之者，不如好之者，好之者，不如樂之者。",
+    "sourceWork": "《論語・雍也第六》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%9B%8D%E4%B9%9F%E7%AC%AC%E5%85%AD",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0117"
+  },
+  {
+    "category": "classics",
+    "text": "人有恆言，皆曰『天下國家』，天下之本在國，國之本在家，家之本在身。",
+    "source": "《孟子・離婁上》",
+    "originalText": "人有恆言，皆曰『天下國家』，天下之本在國，國之本在家，家之本在身。",
+    "sourceWork": "《孟子・離婁上・5》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0118"
+  },
+  {
+    "category": "classics",
+    "text": "富潤屋，德潤身，心廣體胖，故君子必誠其意。",
+    "source": "《大學》",
+    "originalText": "富潤屋，德潤身，心廣體胖，故君子必誠其意。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0119"
+  },
+  {
+    "category": "classics",
+    "text": "務民之義，敬鬼神而遠之，可謂知矣。",
+    "source": "《論語・雍也第六》",
+    "originalText": "務民之義，敬鬼神而遠之，可謂知矣。",
+    "sourceWork": "《論語・雍也第六》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%9B%8D%E4%B9%9F%E7%AC%AC%E5%85%AD",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0120"
+  },
+  {
+    "category": "classics",
+    "text": "言出乎身加乎民；行發乎邇見乎遠。",
+    "source": "《周易・繫辭上》",
+    "originalText": "言出乎身加乎民；行發乎邇見乎遠。",
+    "sourceWork": "《周易・繫辭上》・第八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%85%AB%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0121"
+  },
+  {
+    "category": "classics",
+    "text": "自暴者，不可與有言也；自棄者，不可與有為也。",
+    "source": "《孟子・離婁上》",
+    "originalText": "自暴者，不可與有言也；自棄者，不可與有為也。",
+    "sourceWork": "《孟子・離婁上・10》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0122"
+  },
+  {
+    "category": "classics",
+    "text": "發然後禁，則捍格而不勝；時過然後學，則勤苦而難成；雜施而不孫，則壞亂而不修；獨學而無友，則孤陋而寡聞；燕朋逆其師；燕辟廢其學。",
+    "source": "《禮記・學記》",
+    "originalText": "發然後禁，則捍格而不勝；時過然後學，則勤苦而難成；雜施而不孫，則壞亂而不修；獨學而無友，則孤陋而寡聞；燕朋逆其師；燕辟廢其學。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0123"
+  },
+  {
+    "category": "classics",
+    "text": "述而不作，信而好古，竊比於我老彭。",
+    "source": "《論語・述而第七》",
+    "originalText": "述而不作，信而好古，竊比於我老彭。",
+    "sourceWork": "《論語・述而第七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0124"
+  },
+  {
+    "category": "classics",
+    "text": "若升高必自下，若陟遐必自邇；無輕民事惟難，無安厥位惟危，慎終於始。",
+    "source": "《尚書・太甲下》",
+    "originalText": "若升高必自下，若陟遐必自邇；無輕民事惟難，無安厥位惟危，慎終於始。",
+    "sourceWork": "《尚書・太甲下》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%A4%AA%E7%94%B2%E4%B8%8B",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0125"
+  },
+  {
+    "category": "classics",
+    "text": "投我以桃，報之以李。",
+    "source": "《詩經・抑》",
+    "originalText": "投我以桃，報之以李",
+    "sourceWork": "《詩經・抑》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E6%8A%91",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0126"
+  },
+  {
+    "category": "classics",
+    "text": "默而識之，學而不厭，誨人不倦，何有於我哉？",
+    "source": "《論語・述而第七》",
+    "originalText": "默而識之，學而不厭，誨人不倦，何有於我哉？",
+    "sourceWork": "《論語・述而第七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0127"
+  },
+  {
+    "category": "classics",
+    "text": "道在邇，而求諸遠；事在易，而求諸難。",
+    "source": "《孟子・離婁上》",
+    "originalText": "道在邇，而求諸遠；事在易，而求諸難。",
+    "sourceWork": "《孟子・離婁上・11》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0128"
+  },
+  {
+    "category": "classics",
+    "text": "人之為道而遠人，不可以為道。",
+    "source": "《中庸》",
+    "originalText": "人之為道而遠人，不可以為道。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0129"
+  },
+  {
+    "category": "classics",
+    "text": "居安思危，思則有備，有備無患。",
+    "source": "《春秋左氏傳・襄公》・襄公十一年",
+    "originalText": "居安思危．思則有備．有備無患",
+    "sourceWork": "《春秋左氏傳・襄公》・襄公十一年（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E8%A5%84%E5%85%AC#%E8%A5%84%E5%85%AC%E5%8D%81%E4%B8%80%E5%B9%B4",
+    "tags": [
+      "五經",
+      "春秋傳"
+    ],
+    "id": "classics-0130"
+  },
+  {
+    "category": "classics",
+    "text": "言行，君子之樞機；樞機之發，榮辱之主也。",
+    "source": "《周易・繫辭上》",
+    "originalText": "言行，君子之樞機；樞機之發，榮辱之主也。",
+    "sourceWork": "《周易・繫辭上》・第八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%85%AB%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0131"
+  },
+  {
+    "category": "classics",
+    "text": "德之不脩，學之不講，聞義不能徙，不善不能改，是吾憂也。",
+    "source": "《論語・述而第七》",
+    "originalText": "德之不脩，學之不講，聞義不能徙，不善不能改，是吾憂也。",
+    "sourceWork": "《論語・述而第七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0132"
+  },
+  {
+    "category": "classics",
+    "text": "君子既知教之所由興，又知教之所由廢，然後可以為人師也。",
+    "source": "《禮記・學記》",
+    "originalText": "君子既知教之所由興，又知教之所由廢，然後可以為人師也。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0133"
+  },
+  {
+    "category": "classics",
+    "text": "存乎人者，莫良於眸子，眸子不能掩其惡。",
+    "source": "《孟子・離婁上》",
+    "originalText": "存乎人者，莫良於眸子，眸子不能掩其惡。",
+    "sourceWork": "《孟子・離婁上・15》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0134"
+  },
+  {
+    "category": "classics",
+    "text": "不憤不啟；不悱不發。",
+    "source": "《論語・述而第七》",
+    "originalText": "不憤不啟；不悱不發。",
+    "sourceWork": "《論語・述而第七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0135"
+  },
+  {
+    "category": "classics",
+    "text": "富而可求也，雖執鞭之士，吾亦為之；如不可求，從吾所好。",
+    "source": "《論語・述而第七》",
+    "originalText": "富而可求也，雖執鞭之士，吾亦為之；如不可求，從吾所好。",
+    "sourceWork": "《論語・述而第七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0136"
+  },
+  {
+    "category": "classics",
+    "text": "茍日新，日日新，又日新。",
+    "source": "《大學》",
+    "originalText": "茍日新，日日新，又日新。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0137"
+  },
+  {
+    "category": "classics",
+    "text": "言行，君子之所以動天地也，可不慎乎！",
+    "source": "《周易・繫辭上》",
+    "originalText": "言行，君子之所以動天地也，可不慎乎！",
+    "sourceWork": "《周易・繫辭上》・第八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%85%AB%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0138"
+  },
+  {
+    "category": "classics",
+    "text": "恭者不侮人，儉者不奪人。",
+    "source": "《孟子・離婁上》",
+    "originalText": "恭者不侮人，儉者不奪人。",
+    "sourceWork": "《孟子・離婁上・16》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0139"
+  },
+  {
+    "category": "classics",
+    "text": "有言逆於汝心，必求諸道；有言遜於汝志，必求諸非道。",
+    "source": "《尚書・太甲下》",
+    "originalText": "有言逆於汝心，必求諸道；有言遜於汝志，必求諸非道。",
+    "sourceWork": "《尚書・太甲下》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%A4%AA%E7%94%B2%E4%B8%8B",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0140"
+  },
+  {
+    "category": "classics",
+    "text": "飯疏食，飮水，曲肱而枕之，樂亦在其中矣。",
+    "source": "《論語・述而第七》",
+    "originalText": "飯疏食，飮水，曲肱而枕之，樂亦在其中矣。",
+    "sourceWork": "《論語・述而第七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0141"
+  },
+  {
+    "category": "classics",
+    "text": "施諸己而不願，亦勿施於人。",
+    "source": "《中庸》",
+    "originalText": "施諸己而不願，亦勿施於人。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0142"
+  },
+  {
+    "category": "classics",
+    "text": "故君子之教，喻也，道而弗牽，強而弗抑，開而弗達。",
+    "source": "《禮記・學記》",
+    "originalText": "故君子之教，喻也，道而弗牽，強而弗抑，開而弗達。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0143"
+  },
+  {
+    "category": "classics",
+    "text": "我非生而知之者，好古，敏以求之者也。",
+    "source": "《論語・述而第七》",
+    "originalText": "我非生而知之者，好古，敏以求之者也。",
+    "sourceWork": "《論語・述而第七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0144"
+  },
+  {
+    "category": "classics",
+    "text": "有不虞之譽，有求全之毀。",
+    "source": "《孟子・離婁上》",
+    "originalText": "有不虞之譽，有求全之毀。",
+    "sourceWork": "《孟子・離婁上・21》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0145"
+  },
+  {
+    "category": "classics",
+    "text": "白圭之玷，尚可磨也；斯言之玷，不可為也。",
+    "source": "《詩經・抑》",
+    "originalText": "白圭之玷，尚可磨也。斯言之玷，不可為也",
+    "sourceWork": "《詩經・抑》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E6%8A%91",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0146"
+  },
+  {
+    "category": "classics",
+    "text": "三人行，必有我師焉。",
+    "source": "《論語・述而第七》",
+    "originalText": "三人行，必有我師焉。",
+    "sourceWork": "《論語・述而第七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0147"
+  },
+  {
+    "category": "classics",
+    "text": "君子之道，或出或處，或默或語。",
+    "source": "《周易・繫辭上》",
+    "originalText": "君子之道，或出或處，或默或語。",
+    "sourceWork": "《周易・繫辭上》・第八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%85%AB%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0148"
+  },
+  {
+    "category": "classics",
+    "text": "人之易其言也，無責耳矣。",
+    "source": "《孟子・離婁上》",
+    "originalText": "人之易其言也，無責耳矣。",
+    "sourceWork": "《孟子・離婁上・22》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0149"
+  },
+  {
+    "category": "classics",
+    "text": "丘也幸，苟有過，人必知之。",
+    "source": "《論語・述而第七》",
+    "originalText": "丘也幸，苟有過，人必知之。",
+    "sourceWork": "《論語・述而第七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0150"
+  },
+  {
+    "category": "classics",
+    "text": "道而弗牽則和，強而弗抑則易，開而弗達則思；和易以思，可謂善喻矣。",
+    "source": "《禮記・學記》",
+    "originalText": "道而弗牽則和，強而弗抑則易，開而弗達則思；和易以思，可謂善喻矣。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0151"
+  },
+  {
+    "category": "classics",
+    "text": "庸德之行，庸言之謹；有所不足，不敢不勉；有餘，不敢盡。",
+    "source": "《中庸》",
+    "originalText": "庸德之行，庸言之謹；有所不足，不敢不勉；有餘，不敢盡。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0152"
+  },
+  {
+    "category": "classics",
+    "text": "奢則不孫，儉則固；與其不孫也，甯固。",
+    "source": "《論語・述而第七》",
+    "originalText": "奢則不孫，儉則固；與其不孫也，甯固。",
+    "sourceWork": "《論語・述而第七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0153"
+  },
+  {
+    "category": "classics",
+    "text": "惟木從繩則正，後從諫則聖。",
+    "source": "《尚書・說命上》",
+    "originalText": "惟木從繩則正，後從諫則聖。",
+    "sourceWork": "《尚書・說命上》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E8%AA%AA%E5%91%BD%E4%B8%8A",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0154"
+  },
+  {
+    "category": "classics",
+    "text": "人之患在好為人師。",
+    "source": "《孟子・離婁上》",
+    "originalText": "人之患在好為人師。",
+    "sourceWork": "《孟子・離婁上・23》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0155"
+  },
+  {
+    "category": "classics",
+    "text": "是故君子無所不用其極。",
+    "source": "《大學》",
+    "originalText": "是故君子無所不用其極。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0156"
+  },
+  {
+    "category": "classics",
+    "text": "二人同心，其利斷金。",
+    "source": "《周易・繫辭上》",
+    "originalText": "二人同心，其利斷金。",
+    "sourceWork": "《周易・繫辭上》・第八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%85%AB%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0157"
+  },
+  {
+    "category": "classics",
+    "text": "君子坦蕩蕩，小人長戚戚。",
+    "source": "《論語・述而第七》",
+    "originalText": "君子坦蕩蕩，小人長戚戚。",
+    "sourceWork": "《論語・述而第七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0158"
+  },
+  {
+    "category": "classics",
+    "text": "君仁莫不仁，君義莫不義。",
+    "source": "《孟子・離婁下》",
+    "originalText": "君仁莫不仁，君義莫不義。",
+    "sourceWork": "《孟子・離婁下・5》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0159"
+  },
+  {
+    "category": "classics",
+    "text": "恭而無禮則勞，愼而無禮則葸，勇而無禮則亂，直而無禮則絞。",
+    "source": "《論語・泰伯第八》",
+    "originalText": "恭而無禮則勞，愼而無禮則葸，勇而無禮則亂，直而無禮則絞。",
+    "sourceWork": "《論語・泰伯第八》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%B3%B0%E4%BC%AF%E7%AC%AC%E5%85%AB",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0160"
+  },
+  {
+    "category": "classics",
+    "text": "學者有四失，教者必知之。",
+    "source": "《禮記・學記》",
+    "originalText": "學者有四失，教者必知之。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0161"
+  },
+  {
+    "category": "classics",
+    "text": "以能問於不能，以多問於寡，有若無，實若虛，犯而不校。",
+    "source": "《論語・泰伯第八》",
+    "originalText": "以能問於不能，以多問於寡，有若無，實若虛，犯而不校。",
+    "sourceWork": "《論語・泰伯第八》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%B3%B0%E4%BC%AF%E7%AC%AC%E5%85%AB",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0162"
+  },
+  {
+    "category": "classics",
+    "text": "靡不有初，鮮克有終。",
+    "source": "《詩經・蕩》",
+    "originalText": "靡不有初，鮮克有終",
+    "sourceWork": "《詩經・蕩》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E8%95%A9",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0163"
+  },
+  {
+    "category": "classics",
+    "text": "非禮之禮，非義之義，大人弗為。",
+    "source": "《孟子・離婁下》",
+    "originalText": "非禮之禮，非義之義，大人弗為。",
+    "sourceWork": "《孟子・離婁下・6》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0164"
+  },
+  {
+    "category": "classics",
+    "text": "君子素其位而行，不願乎其外。",
+    "source": "《中庸》",
+    "originalText": "君子素其位而行，不願乎其外。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0165"
+  },
+  {
+    "category": "classics",
+    "text": "大上有立德，其次有立功，其次有立言，雖久不廢，此之謂不朽。",
+    "source": "《春秋左氏傳・襄公》・襄公二十四年",
+    "originalText": "大上有立德．其次有立功．其次有立言．雖久不廢．此之謂不朽",
+    "sourceWork": "《春秋左氏傳・襄公》・襄公二十四年（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E8%A5%84%E5%85%AC#%E8%A5%84%E5%85%AC%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%B9%B4",
+    "tags": [
+      "五經",
+      "春秋傳"
+    ],
+    "id": "classics-0166"
+  },
+  {
+    "category": "classics",
+    "text": "同心之言，其臭如蘭。",
+    "source": "《周易・繫辭上》",
+    "originalText": "同心之言，其臭如蘭。",
+    "sourceWork": "《周易・繫辭上》・第八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%85%AB%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0167"
+  },
+  {
+    "category": "classics",
+    "text": "士不可以不弘毅，任重而道遠。",
+    "source": "《論語・泰伯第八》",
+    "originalText": "士不可以不弘毅，任重而道遠。",
+    "sourceWork": "《論語・泰伯第八》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%B3%B0%E4%BC%AF%E7%AC%AC%E5%85%AB",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0168"
+  },
+  {
+    "category": "classics",
+    "text": "慮善以動，動惟厥時。",
+    "source": "《尚書・說命中》",
+    "originalText": "慮善以動，動惟厥時。",
+    "sourceWork": "《尚書・說命中》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E8%AA%AA%E5%91%BD%E4%B8%AD",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0169"
+  },
+  {
+    "category": "classics",
+    "text": "人之學也，或失則多，或失則寡，或失則易，或失則止。",
+    "source": "《禮記・學記》",
+    "originalText": "人之學也，或失則多，或失則寡，或失則易，或失則止。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0170"
+  },
+  {
+    "category": "classics",
+    "text": "興於詩，立於禮，成於樂。",
+    "source": "《論語・泰伯第八》",
+    "originalText": "興於詩，立於禮，成於樂。",
+    "sourceWork": "《論語・泰伯第八》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%B3%B0%E4%BC%AF%E7%AC%AC%E5%85%AB",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0171"
+  },
+  {
+    "category": "classics",
+    "text": "人有不為也，而後可以有為。",
+    "source": "《孟子・離婁下》",
+    "originalText": "人有不為也，而後可以有為。",
+    "sourceWork": "《孟子・離婁下・8》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0172"
+  },
+  {
+    "category": "classics",
+    "text": "如有周公之才之美，使驕且吝，其餘不足觀也已！",
+    "source": "《論語・泰伯第八》",
+    "originalText": "如有周公之才之美，使驕且吝，其餘不足觀也已！",
+    "sourceWork": "《論語・泰伯第八》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%B3%B0%E4%BC%AF%E7%AC%AC%E5%85%AB",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0173"
+  },
+  {
+    "category": "classics",
+    "text": "為人君，止於仁；為人臣，止於敬；為人子，止於孝；為人父，止於慈；與國人交，止於信。",
+    "source": "《大學》",
+    "originalText": "為人君，止於仁；為人臣，止於敬；為人子，止於孝；為人父，止於慈；與國人交，止於信。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0174"
+  },
+  {
+    "category": "classics",
+    "text": "勞而不伐，有功而不德，厚之至也；語以其功下人者也。",
+    "source": "《周易・繫辭上》",
+    "originalText": "勞而不伐，有功而不德，厚之至也；語以其功下人者也。",
+    "sourceWork": "《周易・繫辭上》・第八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%85%AB%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0175"
+  },
+  {
+    "category": "classics",
+    "text": "言人之不善，當如後患何？",
+    "source": "《孟子・離婁下》",
+    "originalText": "言人之不善，當如後患何？",
+    "sourceWork": "《孟子・離婁下・9》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0176"
+  },
+  {
+    "category": "classics",
+    "text": "篤信好學，守死善道。",
+    "source": "《論語・泰伯第八》",
+    "originalText": "篤信好學，守死善道。",
+    "sourceWork": "《論語・泰伯第八》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%B3%B0%E4%BC%AF%E7%AC%AC%E5%85%AB",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0177"
+  },
+  {
+    "category": "classics",
+    "text": "在上位，不陵下；在下位，不援上；正己而不求於人，則無怨。",
+    "source": "《中庸》",
+    "originalText": "在上位，不陵下；在下位，不援上；正己而不求於人，則無怨。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0178"
+  },
+  {
+    "category": "classics",
+    "text": "知其心，然後能救其失也。",
+    "source": "《禮記・學記》",
+    "originalText": "知其心，然後能救其失也。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0179"
+  },
+  {
+    "category": "classics",
+    "text": "不在其位，不謀其政。",
+    "source": "《論語・泰伯第八》",
+    "originalText": "不在其位，不謀其政。",
+    "sourceWork": "《論語・泰伯第八》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%B3%B0%E4%BC%AF%E7%AC%AC%E5%85%AB",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0180"
+  },
+  {
+    "category": "classics",
+    "text": "大人者，言不必信，行不必果，惟義所在。",
+    "source": "《孟子・離婁下》",
+    "originalText": "大人者，言不必信，行不必果，惟義所在。",
+    "sourceWork": "《孟子・離婁下・11》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0181"
+  },
+  {
+    "category": "classics",
+    "text": "學如不及，猶恐失之。",
+    "source": "《論語・泰伯第八》",
+    "originalText": "學如不及，猶恐失之。",
+    "sourceWork": "《論語・泰伯第八》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%B3%B0%E4%BC%AF%E7%AC%AC%E5%85%AB",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0182"
+  },
+  {
+    "category": "classics",
+    "text": "德言盛，禮言恭；謙也者，致恭以存其位者也。",
+    "source": "《周易・繫辭上》",
+    "originalText": "德言盛，禮言恭；謙也者，致恭以存其位者也。",
+    "sourceWork": "《周易・繫辭上》・第八章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%85%AB%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0183"
+  },
+  {
+    "category": "classics",
+    "text": "有其善，喪厥善；矜其能，喪厥功。",
+    "source": "《尚書・說命中》",
+    "originalText": "有其善，喪厥善；矜其能，喪厥功。",
+    "sourceWork": "《尚書・說命中》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E8%AA%AA%E5%91%BD%E4%B8%AD",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0184"
+  },
+  {
+    "category": "classics",
+    "text": "周雖舊邦，其命維新。",
+    "source": "《詩經・文王》",
+    "originalText": "周雖舊邦，其命維新",
+    "sourceWork": "《詩經・文王》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E6%96%87%E7%8E%8B",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0185"
+  },
+  {
+    "category": "classics",
+    "text": "大人者，不失其赤子之心者也。",
+    "source": "《孟子・離婁下》",
+    "originalText": "大人者，不失其赤子之心者也。",
+    "sourceWork": "《孟子・離婁下・12》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0186"
+  },
+  {
+    "category": "classics",
+    "text": "後生可畏，焉知來者之不如今也？",
+    "source": "《論語・子罕第九》",
+    "originalText": "後生可畏，焉知來者之不如今也？",
+    "sourceWork": "《論語・子罕第九》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0187"
+  },
+  {
+    "category": "classics",
+    "text": "教也者，長善而救其失者也。",
+    "source": "《禮記・學記》",
+    "originalText": "教也者，長善而救其失者也。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0188"
+  },
+  {
+    "category": "classics",
+    "text": "上不怨天，下不尤人。",
+    "source": "《中庸》",
+    "originalText": "上不怨天，下不尤人。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0189"
+  },
+  {
+    "category": "classics",
+    "text": "主忠信，毋友不如己者，過則勿憚改。",
+    "source": "《論語・子罕第九》",
+    "originalText": "主忠信，毋友不如己者，過則勿憚改。",
+    "sourceWork": "《論語・子罕第九》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0190"
+  },
+  {
+    "category": "classics",
+    "text": "君子深造之以道，欲其自得之也。",
+    "source": "《孟子・離婁下》",
+    "originalText": "君子深造之以道，欲其自得之也。",
+    "sourceWork": "《孟子・離婁下・14》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0191"
+  },
+  {
+    "category": "classics",
+    "text": "易，無思也，無為也，寂然不動，感而遂通天下之故。",
+    "source": "《周易・繫辭上》",
+    "originalText": "易，無思也，無為也，寂然不動，感而遂通天下之故。",
+    "sourceWork": "《周易・繫辭上》・第十章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%8D%81%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0192"
+  },
+  {
+    "category": "classics",
+    "text": "所謂脩身在正其心者，身有所忿懥，則不得其正；有所恐懼，則不得其正；有所好樂，則不得其正；有所憂患，則不得其正。",
+    "source": "《大學》",
+    "originalText": "所謂脩身在正其心者，身有所忿懥，則不得其正；有所恐懼，則不得其正；有所好樂，則不得其正；有所憂患，則不得其正。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0193"
+  },
+  {
+    "category": "classics",
+    "text": "三軍可奪帥也，匹夫不可奪志也。",
+    "source": "《論語・子罕第九》",
+    "originalText": "三軍可奪帥也，匹夫不可奪志也。",
+    "sourceWork": "《論語・子罕第九》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0194"
+  },
+  {
+    "category": "classics",
+    "text": "博學而詳說之，將以反說約也。",
+    "source": "《孟子・離婁下》",
+    "originalText": "博學而詳說之，將以反說約也。",
+    "sourceWork": "《孟子・離婁下・15》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0195"
+  },
+  {
+    "category": "classics",
+    "text": "歲寒，然後知松柏之後凋也。",
+    "source": "《論語・子罕第九》",
+    "originalText": "歲寒，然後知松柏之後凋也。",
+    "sourceWork": "《論語・子罕第九》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0196"
+  },
+  {
+    "category": "classics",
+    "text": "善歌者，使人繼其聲；善教者，使人繼其志。",
+    "source": "《禮記・學記》",
+    "originalText": "善歌者，使人繼其聲；善教者，使人繼其志。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0197"
+  },
+  {
+    "category": "classics",
+    "text": "惟事事乃其有備，有備無患。",
+    "source": "《尚書・說命中》",
+    "originalText": "惟事事乃其有備，有備無患。",
+    "sourceWork": "《尚書・說命中》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E8%AA%AA%E5%91%BD%E4%B8%AD",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0198"
+  },
+  {
+    "category": "classics",
+    "text": "知者不惑，仁者不憂，勇者不懼。",
+    "source": "《論語・子罕第九》",
+    "originalText": "知者不惑，仁者不憂，勇者不懼。",
+    "sourceWork": "《論語・子罕第九》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0199"
+  },
+  {
+    "category": "classics",
+    "text": "夫易，開物成務，冒天下之道，如斯而已者也。",
+    "source": "《周易・繫辭上》",
+    "originalText": "夫易，開物成務，冒天下之道，如斯而已者也。",
+    "sourceWork": "《周易・繫辭上》・第十一章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%8D%81%E4%B8%80%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0200"
+  },
+  {
+    "category": "classics",
+    "text": "源泉混混，不舍晝夜，盈科而後進，放乎四海；有本者如是，是之取爾。",
+    "source": "《孟子・離婁下》",
+    "originalText": "源泉混混，不舍晝夜，盈科而後進，放乎四海；有本者如是，是之取爾。",
+    "sourceWork": "《孟子・離婁下・18》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0201"
+  },
+  {
+    "category": "classics",
+    "text": "失諸正鵠，反求諸其身。",
+    "source": "《中庸》",
+    "originalText": "失諸正鵠，反求諸其身。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0202"
+  },
+  {
+    "category": "classics",
+    "text": "信，國之寶也，民之所庇也。",
+    "source": "《春秋左氏傳・僖公》・僖公二十五年",
+    "originalText": "信，國之寶也，民之所庇也",
+    "sourceWork": "《春秋左氏傳・僖公》・僖公二十五年（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%83%96%E5%85%AC#%E5%83%96%E5%85%AC%E4%BA%8C%E5%8D%81%E4%BA%94%E5%B9%B4",
+    "tags": [
+      "五經",
+      "春秋傳"
+    ],
+    "id": "classics-0203"
+  },
+  {
+    "category": "classics",
+    "text": "維此文王，小心翼翼。",
+    "source": "《詩經・大明》",
+    "originalText": "維此文王，小心翼翼",
+    "sourceWork": "《詩經・大明》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E5%A4%A7%E6%98%8E",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0204"
+  },
+  {
+    "category": "classics",
+    "text": "克己復禮為仁。",
+    "source": "《論語・顏淵第十二》",
+    "originalText": "克己復禮為仁。",
+    "sourceWork": "《論語・顏淵第十二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0205"
+  },
+  {
+    "category": "classics",
+    "text": "其言也約而達，微而臧，罕譬而喻，可謂繼志矣。",
+    "source": "《禮記・學記》",
+    "originalText": "其言也約而達，微而臧，罕譬而喻，可謂繼志矣。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0206"
+  },
+  {
+    "category": "classics",
+    "text": "非禮勿視，非禮勿聽，非禮勿言，非禮勿動。",
+    "source": "《論語・顏淵第十二》",
+    "originalText": "非禮勿視，非禮勿聽，非禮勿言，非禮勿動。",
+    "sourceWork": "《論語・顏淵第十二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0207"
+  },
+  {
+    "category": "classics",
+    "text": "故聲聞過情，君子恥之。",
+    "source": "《孟子・離婁下》",
+    "originalText": "故聲聞過情，君子恥之。",
+    "sourceWork": "《孟子・離婁下・18》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0208"
+  },
+  {
+    "category": "classics",
+    "text": "出門如見大賓，使民如承大祭，己所不欲，勿施於人。",
+    "source": "《論語・顏淵第十二》",
+    "originalText": "出門如見大賓，使民如承大祭，己所不欲，勿施於人。",
+    "sourceWork": "《論語・顏淵第十二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0209"
+  },
+  {
+    "category": "classics",
+    "text": "書不盡言，言不盡意。",
+    "source": "《周易・繫辭上》",
+    "originalText": "書不盡言，言不盡意。",
+    "sourceWork": "《周易・繫辭上》・第十二章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0210"
+  },
+  {
+    "category": "classics",
+    "text": "心不在焉，視而不見，聽而不聞，食而不知其味。",
+    "source": "《大學》",
+    "originalText": "心不在焉，視而不見，聽而不聞，食而不知其味。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0211"
+  },
+  {
+    "category": "classics",
+    "text": "人之所以異於禽獸者幾希，庶民去之，君子存之。",
+    "source": "《孟子・離婁下》",
+    "originalText": "人之所以異於禽獸者幾希，庶民去之，君子存之。",
+    "sourceWork": "《孟子・離婁下・19》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0212"
+  },
+  {
+    "category": "classics",
+    "text": "無啟寵納侮，無恥過作非。",
+    "source": "《尚書・說命中》",
+    "originalText": "無啟寵納侮，無恥過作非。",
+    "sourceWork": "《尚書・說命中》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E8%AA%AA%E5%91%BD%E4%B8%AD",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0213"
+  },
+  {
+    "category": "classics",
+    "text": "君子不憂不懼。",
+    "source": "《論語・顏淵第十二》",
+    "originalText": "君子不憂不懼。",
+    "sourceWork": "《論語・顏淵第十二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0214"
+  },
+  {
+    "category": "classics",
+    "text": "君子之道，辟如行遠必自邇，辟如登高必自卑。",
+    "source": "《中庸》",
+    "originalText": "君子之道，辟如行遠必自邇，辟如登高必自卑。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0215"
+  },
+  {
+    "category": "classics",
+    "text": "是故擇師不可不慎也。",
+    "source": "《禮記・學記》",
+    "originalText": "是故擇師不可不慎也。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0216"
+  },
+  {
+    "category": "classics",
+    "text": "內省不疚，夫何憂何懼！",
+    "source": "《論語・顏淵第十二》",
+    "originalText": "內省不疚，夫何憂何懼！",
+    "sourceWork": "《論語・顏淵第十二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0217"
+  },
+  {
+    "category": "classics",
+    "text": "君子以仁存心，以禮存心。",
+    "source": "《孟子・離婁下》",
+    "originalText": "君子以仁存心，以禮存心。",
+    "sourceWork": "《孟子・離婁下・28》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0218"
+  },
+  {
+    "category": "classics",
+    "text": "是故形而上者謂之道，形而下者謂之器，化而裁之謂之變，推而行之謂之通，舉而錯之天下之民謂之事業。",
+    "source": "《周易・繫辭上》",
+    "originalText": "是故形而上者謂之道，形而下者謂之器，化而裁之謂之變，推而行之謂之通，舉而錯之天下之民謂之事業。",
+    "sourceWork": "《周易・繫辭上》・第十二章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8A#%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0219"
+  },
+  {
+    "category": "classics",
+    "text": "主忠信，徙義：崇德也。",
+    "source": "《論語・顏淵第十二》",
+    "originalText": "主忠信，徙義：崇德也。",
+    "sourceWork": "《論語・顏淵第十二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0220"
+  },
+  {
+    "category": "classics",
+    "text": "既明且哲，以保其身。",
+    "source": "《詩經・烝民》",
+    "originalText": "既明且哲，以保其身",
+    "sourceWork": "《詩經・烝民》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E7%83%9D%E6%B0%91",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0221"
+  },
+  {
+    "category": "classics",
+    "text": "仁者愛人，有禮者敬人。",
+    "source": "《孟子・離婁下》",
+    "originalText": "仁者愛人，有禮者敬人。",
+    "sourceWork": "《孟子・離婁下・28》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E9%9B%A2%E5%A9%81%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0222"
+  },
+  {
+    "category": "classics",
+    "text": "居之無倦，行之以忠。",
+    "source": "《論語・顏淵第十二》",
+    "originalText": "居之無倦，行之以忠。",
+    "sourceWork": "《論語・顏淵第十二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0223"
+  },
+  {
+    "category": "classics",
+    "text": "凡學之道，嚴師為難。",
+    "source": "《禮記・學記》",
+    "originalText": "凡學之道，嚴師為難。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0224"
+  },
+  {
+    "category": "classics",
+    "text": "夫孝者，善繼人之志，善述人之事者也。",
+    "source": "《中庸》",
+    "originalText": "夫孝者，善繼人之志，善述人之事者也。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0225"
+  },
+  {
+    "category": "classics",
+    "text": "君子成人之美，不成人之惡。",
+    "source": "《論語・顏淵第十二》",
+    "originalText": "君子成人之美，不成人之惡。",
+    "sourceWork": "《論語・顏淵第十二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0226"
+  },
+  {
+    "category": "classics",
+    "text": "非知之艱，行之惟艱。",
+    "source": "《尚書・說命中》",
+    "originalText": "非知之艱，行之惟艱。",
+    "sourceWork": "《尚書・說命中》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E8%AA%AA%E5%91%BD%E4%B8%AD",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0227"
+  },
+  {
+    "category": "classics",
+    "text": "不挾長，不挾貴，不挾兄弟而友。",
+    "source": "《孟子・萬章下》",
+    "originalText": "不挾長，不挾貴，不挾兄弟而友。",
+    "sourceWork": "《孟子・萬章下・3》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E8%90%AC%E7%AB%A0%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0228"
+  },
+  {
+    "category": "classics",
+    "text": "天下同歸而殊途，一致而百慮，天下何思何慮！",
+    "source": "《周易・繫辭下》",
+    "originalText": "天下同歸而殊途，一致而百慮，天下何思何慮！",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0229"
+  },
+  {
+    "category": "classics",
+    "text": "故好而知其惡，惡而知其美者，天下鮮矣！",
+    "source": "《大學》",
+    "originalText": "故好而知其惡，惡而知其美者，天下鮮矣！",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0230"
+  },
+  {
+    "category": "classics",
+    "text": "忠吿而善道之，不可則止，毋自辱焉。",
+    "source": "《論語・顏淵第十二》",
+    "originalText": "忠吿而善道之，不可則止，毋自辱焉。",
+    "sourceWork": "《論語・顏淵第十二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0231"
+  },
+  {
+    "category": "classics",
+    "text": "君子以文會友，以友輔仁。",
+    "source": "《論語・顏淵第十二》",
+    "originalText": "君子以文會友，以友輔仁。",
+    "sourceWork": "《論語・顏淵第十二》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%A1%8F%E6%B7%B5%E7%AC%AC%E5%8D%81%E4%BA%8C",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0232"
+  },
+  {
+    "category": "classics",
+    "text": "惻隱之心，人皆有之；羞惡之心，人皆有之；恭敬之心，人皆有之；是非之心，人皆有之。",
+    "source": "《孟子・告子上》",
+    "originalText": "惻隱之心，人皆有之；羞惡之心，人皆有之；恭敬之心，人皆有之；是非之心，人皆有之。",
+    "sourceWork": "《孟子・告子上・6》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%91%8A%E5%AD%90%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0233"
+  },
+  {
+    "category": "classics",
+    "text": "師嚴然後道尊，道尊然後民知敬學。",
+    "source": "《禮記・學記》",
+    "originalText": "師嚴然後道尊，道尊然後民知敬學。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0234"
+  },
+  {
+    "category": "classics",
+    "text": "君子於其所不知，蓋闕如也。",
+    "source": "《論語・子路第十三》",
+    "originalText": "君子於其所不知，蓋闕如也。",
+    "sourceWork": "《論語・子路第十三》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0235"
+  },
+  {
+    "category": "classics",
+    "text": "日往則月來，月往則日來，日月相推而明生焉。",
+    "source": "《周易・繫辭下》",
+    "originalText": "日往則月來，月往則日來，日月相推而明生焉。",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0236"
+  },
+  {
+    "category": "classics",
+    "text": "從其大體為大人，從其小體為小人。",
+    "source": "《孟子・告子上》",
+    "originalText": "從其大體為大人，從其小體為小人。",
+    "sourceWork": "《孟子・告子上・15》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%91%8A%E5%AD%90%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0237"
+  },
+  {
+    "category": "classics",
+    "text": "知、仁、勇三者，天下之達德也。",
+    "source": "《中庸》",
+    "originalText": "知、仁、勇三者，天下之達德也。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0238"
+  },
+  {
+    "category": "classics",
+    "text": "禮，國之幹也；敬，禮之輿也。",
+    "source": "《春秋左氏傳・僖公》・僖公十一年",
+    "originalText": "禮，國之幹也；敬，禮之輿也",
+    "sourceWork": "《春秋左氏傳・僖公》・僖公十一年（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%83%96%E5%85%AC#%E5%83%96%E5%85%AC%E5%8D%81%E4%B8%80%E5%B9%B4",
+    "tags": [
+      "五經",
+      "春秋傳"
+    ],
+    "id": "classics-0239"
+  },
+  {
+    "category": "classics",
+    "text": "故君子名之必可言也，言之必可行也。",
+    "source": "《論語・子路第十三》",
+    "originalText": "故君子名之必可言也，言之必可行也。",
+    "sourceWork": "《論語・子路第十三》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0240"
+  },
+  {
+    "category": "classics",
+    "text": "今夕何夕，見此良人。",
+    "source": "《詩經・綢繆》",
+    "originalText": "今夕何夕？見此良人",
+    "sourceWork": "《詩經・綢繆》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E7%B6%A2%E7%B9%86",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0241"
+  },
+  {
+    "category": "classics",
+    "text": "人求多聞，時惟建事。",
+    "source": "《尚書・說命下》",
+    "originalText": "人求多聞，時惟建事。",
+    "sourceWork": "《尚書・說命下》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E8%AA%AA%E5%91%BD%E4%B8%8B",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0242"
+  },
+  {
+    "category": "classics",
+    "text": "君子於其言，無所苟而已矣。",
+    "source": "《論語・子路第十三》",
+    "originalText": "君子於其言，無所苟而已矣。",
+    "sourceWork": "《論語・子路第十三》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0243"
+  },
+  {
+    "category": "classics",
+    "text": "善學者，師逸而功倍，又從而庸之；不善學者，師勤而功半，又從而怨之。",
+    "source": "《禮記・學記》",
+    "originalText": "善學者，師逸而功倍，又從而庸之；不善學者，師勤而功半，又從而怨之。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0244"
+  },
+  {
+    "category": "classics",
+    "text": "仁之勝不仁也，猶水之勝火。",
+    "source": "《孟子・告子上》",
+    "originalText": "仁之勝不仁也，猶水之勝火。",
+    "sourceWork": "《孟子・告子上・18》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%91%8A%E5%AD%90%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0245"
+  },
+  {
+    "category": "classics",
+    "text": "寒往則暑來，暑往則寒來，寒暑相推而歲成焉。",
+    "source": "《周易・繫辭下》",
+    "originalText": "寒往則暑來，暑往則寒來，寒暑相推而歲成焉。",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0246"
+  },
+  {
+    "category": "classics",
+    "text": "其身正，不令而行；其身不正，雖令不從。",
+    "source": "《論語・子路第十三》",
+    "originalText": "其身正，不令而行；其身不正，雖令不從。",
+    "sourceWork": "《論語・子路第十三》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0247"
+  },
+  {
+    "category": "classics",
+    "text": "一家仁，一國興仁；一家讓，一國興讓；一人貪戾，一國作亂。",
+    "source": "《大學》",
+    "originalText": "一家仁，一國興仁；一家讓，一國興讓；一人貪戾，一國作亂。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0248"
+  },
+  {
+    "category": "classics",
+    "text": "羿之教人射，必志於彀；學者亦必志於彀。",
+    "source": "《孟子・告子上》",
+    "originalText": "羿之教人射，必志於彀；學者亦必志於彀。",
+    "sourceWork": "《孟子・告子上・20》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%91%8A%E5%AD%90%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0249"
+  },
+  {
+    "category": "classics",
+    "text": "近者說，遠者來。",
+    "source": "《論語・子路第十三》",
+    "originalText": "近者說，遠者來。",
+    "sourceWork": "《論語・子路第十三》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0250"
+  },
+  {
+    "category": "classics",
+    "text": "或生而知之；或學而知之；或困而知之：及其知之，一也。",
+    "source": "《中庸》",
+    "originalText": "或生而知之；或學而知之；或困而知之：及其知之，一也。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0251"
+  },
+  {
+    "category": "classics",
+    "text": "善問者如攻堅木，先其易者，後其節目，及其久也，相說以解；不善問者反此。",
+    "source": "《禮記・學記》",
+    "originalText": "善問者如攻堅木，先其易者，後其節目，及其久也，相說以解；不善問者反此。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0252"
+  },
+  {
+    "category": "classics",
+    "text": "無欲速，無見小利。",
+    "source": "《論語・子路第十三》",
+    "originalText": "無欲速，無見小利。",
+    "sourceWork": "《論語・子路第十三》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0253"
+  },
+  {
+    "category": "classics",
+    "text": "故天將降大任於是人也，必先苦其心志，勞其筋骨，餓其體膚，空乏其身，行拂亂其所為；所以動心忍性，曾益其所不能。",
+    "source": "《孟子・告子下》",
+    "originalText": "故天將降大任於是人也，必先苦其心志，勞其筋骨，餓其體膚，空乏其身，行拂亂其所為；所以動心忍性，曾益其所不能。",
+    "sourceWork": "《孟子・告子下・15》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%91%8A%E5%AD%90%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0254"
+  },
+  {
+    "category": "classics",
+    "text": "君子藏器於身，待時而動，何不利之有。",
+    "source": "《周易・繫辭下》",
+    "originalText": "君子藏器於身，待時而動，何不利之有。",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0255"
+  },
+  {
+    "category": "classics",
+    "text": "居處恭，執事敬，與人忠。",
+    "source": "《論語・子路第十三》",
+    "originalText": "居處恭，執事敬，與人忠。",
+    "sourceWork": "《論語・子路第十三》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0256"
+  },
+  {
+    "category": "classics",
+    "text": "惟學遜志，務時敏，厥修乃來。",
+    "source": "《尚書・說命下》",
+    "originalText": "惟學遜志，務時敏，厥修乃來。",
+    "sourceWork": "《尚書・說命下》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E8%AA%AA%E5%91%BD%E4%B8%8B",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0257"
+  },
+  {
+    "category": "classics",
+    "text": "然後知生於憂患，而死於安樂也。",
+    "source": "《孟子・告子下》",
+    "originalText": "然後知生於憂患，而死於安樂也。",
+    "sourceWork": "《孟子・告子下・15》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E5%91%8A%E5%AD%90%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0258"
+  },
+  {
+    "category": "classics",
+    "text": "君子和而不同，小人同而不和。",
+    "source": "《論語・子路第十三》",
+    "originalText": "君子和而不同，小人同而不和。",
+    "sourceWork": "《論語・子路第十三》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0259"
+  },
+  {
+    "category": "classics",
+    "text": "關關雎鳩，在河之洲。窈窕淑女，君子好逑。",
+    "source": "《詩經・關雎》",
+    "originalText": "關關雎鳩，在河之洲。窈窕淑女，君子好.mw-parser-output.variant-text{color:light-dark(black,white);border-bottom:1pxdottedred;background:light-dark(linen,#311);cursor:pointer;position:relative}.mw-parser-output.variant-tooltip{display:none;position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:#333;color:#fff;padding:3px8px;border-radius:4px;white-space:nowrap;font-size:0.9em;z-index:100}.mw-parser-output.variant-text:hover.variant-tooltip,.mw-parser-output.variant-text:focus.variant-tooltip,.mw-parser-output.variant-text:active.variant-tooltip{display:block}逑",
+    "sourceWork": "《詩經・關雎》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E9%97%9C%E9%9B%8E",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0260"
+  },
+  {
+    "category": "classics",
+    "text": "善待問者，如撞鐘，叩之以小者則小鳴，叩之以大者則大鳴，待其從容，然後盡其聲；不善答問者反此。",
+    "source": "《禮記・學記》",
+    "originalText": "善待問者，如撞鐘，叩之以小者則小鳴，叩之以大者則大鳴，待其從容，然後盡其聲；不善答問者反此。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0261"
+  },
+  {
+    "category": "classics",
+    "text": "君子泰而不驕；小人驕而不泰。",
+    "source": "《論語・子路第十三》",
+    "originalText": "君子泰而不驕；小人驕而不泰。",
+    "sourceWork": "《論語・子路第十三》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0262"
+  },
+  {
+    "category": "classics",
+    "text": "或安而行之；或利而行之；或勉強而行之：及其成功，一也。",
+    "source": "《中庸》",
+    "originalText": "或安而行之；或利而行之；或勉強而行之：及其成功，一也。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0263"
+  },
+  {
+    "category": "classics",
+    "text": "善不積不足以成名，惡不積不足以滅身，小人以小善為無益而弗為也，以小惡為無傷而弗去也；故惡積而不可揜，罪大而不可解。",
+    "source": "《周易・繫辭下》",
+    "originalText": "善不積不足以成名，惡不積不足以滅身，小人以小善為無益而弗為也，以小惡為無傷而弗去也；故惡積而不可揜，罪大而不可解。",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0264"
+  },
+  {
+    "category": "classics",
+    "text": "盡其心者，知其性也。",
+    "source": "《孟子・盡心上》",
+    "originalText": "盡其心者，知其性也。",
+    "sourceWork": "《孟子・盡心上・1》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0265"
+  },
+  {
+    "category": "classics",
+    "text": "是故君子有諸己而後求諸人，無諸己而後非諸人。",
+    "source": "《大學》",
+    "originalText": "是故君子有諸己而後求諸人，無諸己而後非諸人。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0266"
+  },
+  {
+    "category": "classics",
+    "text": "剛毅木訥，近仁。",
+    "source": "《論語・子路第十三》",
+    "originalText": "剛毅木訥，近仁。",
+    "sourceWork": "《論語・子路第十三》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0267"
+  },
+  {
+    "category": "classics",
+    "text": "有德者必有言，有言者不必有德。",
+    "source": "《論語・憲問第十四》",
+    "originalText": "有德者必有言，有言者不必有德。",
+    "sourceWork": "《論語・憲問第十四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0268"
+  },
+  {
+    "category": "classics",
+    "text": "『求則得之，舍則失之』，是求有益於得也，求在我者也。",
+    "source": "《孟子・盡心上》",
+    "originalText": "『求則得之，舍則失之』，是求有益於得也，求在我者也。",
+    "sourceWork": "《孟子・盡心上・3》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0269"
+  },
+  {
+    "category": "classics",
+    "text": "記問之學，不足以為人師。",
+    "source": "《禮記・學記》",
+    "originalText": "記問之學，不足以為人師。",
+    "sourceWork": "《禮記・學記》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%AD%B8%E8%A8%98",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0270"
+  },
+  {
+    "category": "classics",
+    "text": "惟教學半，念終始典於學，厥德修罔覺。",
+    "source": "《尚書・說命下》",
+    "originalText": "惟教學半，念終始典於學，厥德修罔覺。",
+    "sourceWork": "《尚書・說命下》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E8%AA%AA%E5%91%BD%E4%B8%8B",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0271"
+  },
+  {
+    "category": "classics",
+    "text": "貧而無怨，難；富而無驕，易。",
+    "source": "《論語・憲問第十四》",
+    "originalText": "貧而無怨，難；富而無驕，易。",
+    "sourceWork": "《論語・憲問第十四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0272"
+  },
+  {
+    "category": "classics",
+    "text": "是故君子安而不忘危，存而不忘亡，治而不忘亂，是以身安而國家可保也。",
+    "source": "《周易・繫辭下》",
+    "originalText": "是故君子安而不忘危，存而不忘亡，治而不忘亂，是以身安而國家可保也。",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0273"
+  },
+  {
+    "category": "classics",
+    "text": "萬物皆備於我矣，反身而誠，樂莫大焉。",
+    "source": "《孟子・盡心上》",
+    "originalText": "萬物皆備於我矣，反身而誠，樂莫大焉。",
+    "sourceWork": "《孟子・盡心上・4》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0274"
+  },
+  {
+    "category": "classics",
+    "text": "凡事，豫則立，不豫則廢。",
+    "source": "《中庸》",
+    "originalText": "凡事，豫則立，不豫則廢。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0275"
+  },
+  {
+    "category": "classics",
+    "text": "政如農功，日夜思之。",
+    "source": "《春秋左氏傳・襄公》・襄公二十五年",
+    "originalText": "政如農功．日夜思之",
+    "sourceWork": "《春秋左氏傳・襄公》・襄公二十五年（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E8%A5%84%E5%85%AC#%E8%A5%84%E5%85%AC%E4%BA%8C%E5%8D%81%E4%BA%94%E5%B9%B4",
+    "tags": [
+      "五經",
+      "春秋傳"
+    ],
+    "id": "classics-0276"
+  },
+  {
+    "category": "classics",
+    "text": "其言之不怍，則為之也難！",
+    "source": "《論語・憲問第十四》",
+    "originalText": "其言之不怍，則為之也難！",
+    "sourceWork": "《論語・憲問第十四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0277"
+  },
+  {
+    "category": "classics",
+    "text": "君子上達，小人下達。",
+    "source": "《論語・憲問第十四》",
+    "originalText": "君子上達，小人下達。",
+    "sourceWork": "《論語・憲問第十四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0278"
+  },
+  {
+    "category": "classics",
+    "text": "敖不可長，欲不可從，志不可滿，樂不可極。",
+    "source": "《禮記・曲禮上》",
+    "originalText": "敖不可長，欲不可從，志不可滿，樂不可極。",
+    "sourceWork": "《禮記・曲禮上》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0279"
+  },
+  {
+    "category": "classics",
+    "text": "蒹葭蒼蒼，白露為霜。所謂伊人，在水一方。",
+    "source": "《詩經・蒹葭》",
+    "originalText": "蒹葭蒼蒼，白露為霜。所謂伊人，在水一方",
+    "sourceWork": "《詩經・蒹葭》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E8%92%B9%E8%91%AD",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0280"
+  },
+  {
+    "category": "classics",
+    "text": "行之而不著焉，習矣而不察焉，終身由之而不知其道者，眾也。",
+    "source": "《孟子・盡心上》",
+    "originalText": "行之而不著焉，習矣而不察焉，終身由之而不知其道者，眾也。",
+    "sourceWork": "《孟子・盡心上・5》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0281"
+  },
+  {
+    "category": "classics",
+    "text": "德薄而位尊，知小而謀大，力小而任重，鮮不及矣。",
+    "source": "《周易・繫辭下》",
+    "originalText": "德薄而位尊，知小而謀大，力小而任重，鮮不及矣。",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0282"
+  },
+  {
+    "category": "classics",
+    "text": "古之學者為己，今之學者為人。",
+    "source": "《論語・憲問第十四》",
+    "originalText": "古之學者為己，今之學者為人。",
+    "sourceWork": "《論語・憲問第十四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0283"
+  },
+  {
+    "category": "classics",
+    "text": "所惡於上，毋以使下；所惡於下，毋以事上；所惡於前，毋以先後；所惡於後，毋以從前；所惡於右，毋以交於左；所惡於左，毋以交於右。",
+    "source": "《大學》",
+    "originalText": "所惡於上，毋以使下；所惡於下，毋以事上；所惡於前，毋以先後；所惡於後，毋以從前；所惡於右，毋以交於左；所惡於左，毋以交於右。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0284"
+  },
+  {
+    "category": "classics",
+    "text": "窮則獨善其身；達則兼善天下。",
+    "source": "《孟子・盡心上》",
+    "originalText": "窮則獨善其身；達則兼善天下。",
+    "sourceWork": "《孟子・盡心上・9》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0285"
+  },
+  {
+    "category": "classics",
+    "text": "君子恥其言而過其行。",
+    "source": "《論語・憲問第十四》",
+    "originalText": "君子恥其言而過其行。",
+    "sourceWork": "《論語・憲問第十四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0286"
+  },
+  {
+    "category": "classics",
+    "text": "以公滅私，民其允懷。",
+    "source": "《尚書・周官》",
+    "originalText": "以公滅私，民其允懷。",
+    "sourceWork": "《尚書・周官》・《尚書·周官》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%91%A8%E5%AE%98#%E3%80%8A%E5%B0%9A%E6%9B%B8%C2%B7%E5%91%A8%E5%AE%98%E3%80%8B",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0287"
+  },
+  {
+    "category": "classics",
+    "text": "誠之者，擇善而固執之者也。",
+    "source": "《中庸》",
+    "originalText": "誠之者，擇善而固執之者也。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0288"
+  },
+  {
+    "category": "classics",
+    "text": "賢者狎而敬之，畏而愛之。",
+    "source": "《禮記・曲禮上》",
+    "originalText": "賢者狎而敬之，畏而愛之。",
+    "sourceWork": "《禮記・曲禮上》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0289"
+  },
+  {
+    "category": "classics",
+    "text": "不患人之不己知，患其不能也。",
+    "source": "《論語・憲問第十四》",
+    "originalText": "不患人之不己知，患其不能也。",
+    "sourceWork": "《論語・憲問第十四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0290"
+  },
+  {
+    "category": "classics",
+    "text": "君子上交不諂，下交不瀆，其知幾乎！",
+    "source": "《周易・繫辭下》",
+    "originalText": "君子上交不諂，下交不瀆，其知幾乎！",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0291"
+  },
+  {
+    "category": "classics",
+    "text": "無為其所不為，無欲其所不欲，如此而已矣。",
+    "source": "《孟子・盡心上》",
+    "originalText": "無為其所不為，無欲其所不欲，如此而已矣。",
+    "sourceWork": "《孟子・盡心上・17》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0292"
+  },
+  {
+    "category": "classics",
+    "text": "不逆詐，不億不信，抑亦先覺者，是賢乎！",
+    "source": "《論語・憲問第十四》",
+    "originalText": "不逆詐，不億不信，抑亦先覺者，是賢乎！",
+    "sourceWork": "《論語・憲問第十四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0293"
+  },
+  {
+    "category": "classics",
+    "text": "驥不稱其力，稱其德也。",
+    "source": "《論語・憲問第十四》",
+    "originalText": "驥不稱其力，稱其德也。",
+    "sourceWork": "《論語・憲問第十四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0294"
+  },
+  {
+    "category": "classics",
+    "text": "君子所性，仁義禮智根於心。",
+    "source": "《孟子・盡心上》",
+    "originalText": "君子所性，仁義禮智根於心。",
+    "sourceWork": "《孟子・盡心上・21》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0295"
+  },
+  {
+    "category": "classics",
+    "text": "愛而知其惡，憎而知其善。",
+    "source": "《禮記・曲禮上》",
+    "originalText": "愛而知其惡，憎而知其善。",
+    "sourceWork": "《禮記・曲禮上》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0296"
+  },
+  {
+    "category": "classics",
+    "text": "不怨天，不尤人，下學而上達，知我者，其天乎！",
+    "source": "《論語・憲問第十四》",
+    "originalText": "不怨天，不尤人，下學而上達，知我者，其天乎！",
+    "sourceWork": "《論語・憲問第十四》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0297"
+  },
+  {
+    "category": "classics",
+    "text": "青青子衿，悠悠我心。",
+    "source": "《詩經・子衿》",
+    "originalText": "青青子衿，悠悠我心",
+    "sourceWork": "《詩經・子衿》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E5%AD%90%E8%A1%BF",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0298"
+  },
+  {
+    "category": "classics",
+    "text": "博學之，審問之，愼思之，明辨之，篤行之。",
+    "source": "《中庸》",
+    "originalText": "博學之，審問之，愼思之，明辨之，篤行之。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0299"
+  },
+  {
+    "category": "classics",
+    "text": "君子見幾而作，不俟終日。",
+    "source": "《周易・繫辭下》",
+    "originalText": "君子見幾而作，不俟終日。",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0300"
+  },
+  {
+    "category": "classics",
+    "text": "戒爾卿士，功崇惟志，業廣惟勤，惟克果斷，乃罔後艱。",
+    "source": "《尚書・周官》",
+    "originalText": "戒爾卿士，功崇惟志，業廣惟勤，惟克果斷，乃罔後艱。",
+    "sourceWork": "《尚書・周官》・《尚書·周官》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%91%A8%E5%AE%98#%E3%80%8A%E5%B0%9A%E6%9B%B8%C2%B7%E5%91%A8%E5%AE%98%E3%80%8B",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0301"
+  },
+  {
+    "category": "classics",
+    "text": "孔子登東山而小魯，登泰山而小天下。",
+    "source": "《孟子・盡心上》",
+    "originalText": "孔子登東山而小魯，登泰山而小天下。",
+    "sourceWork": "《孟子・盡心上・24》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0302"
+  },
+  {
+    "category": "classics",
+    "text": "工欲善其事，必先利其器。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "工欲善其事，必先利其器。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0303"
+  },
+  {
+    "category": "classics",
+    "text": "德者本也，財者末也，外本內末，爭民施奪。",
+    "source": "《大學》",
+    "originalText": "德者本也，財者末也，外本內末，爭民施奪。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0304"
+  },
+  {
+    "category": "classics",
+    "text": "人無遠慮，必有近憂。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "人無遠慮，必有近憂。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0305"
+  },
+  {
+    "category": "classics",
+    "text": "流水之為物也，不盈科不行；君子之志於道也，不成章不達。",
+    "source": "《孟子・盡心上》",
+    "originalText": "流水之為物也，不盈科不行；君子之志於道也，不成章不達。",
+    "sourceWork": "《孟子・盡心上・24》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0306"
+  },
+  {
+    "category": "classics",
+    "text": "臨財毋苟得，臨難毋苟免。",
+    "source": "《禮記・曲禮上》",
+    "originalText": "臨財毋苟得，臨難毋苟免。",
+    "sourceWork": "《禮記・曲禮上》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0307"
+  },
+  {
+    "category": "classics",
+    "text": "君子知微知彰，知柔知剛，萬夫之望。",
+    "source": "《周易・繫辭下》",
+    "originalText": "君子知微知彰，知柔知剛，萬夫之望。",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0308"
+  },
+  {
+    "category": "classics",
+    "text": "躬自厚，而薄責於人，則遠怨矣！",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "躬自厚，而薄責於人，則遠怨矣！",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0309"
+  },
+  {
+    "category": "classics",
+    "text": "雞鳴而起，孳孳為善者，舜之徒也。",
+    "source": "《孟子・盡心上》",
+    "originalText": "雞鳴而起，孳孳為善者，舜之徒也。",
+    "sourceWork": "《孟子・盡心上・25》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0310"
+  },
+  {
+    "category": "classics",
+    "text": "果能此道矣，雖愚必明，雖柔必強。",
+    "source": "《中庸》",
+    "originalText": "果能此道矣，雖愚必明，雖柔必強。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0311"
+  },
+  {
+    "category": "classics",
+    "text": "禮，天之經也，地之義也，民之行也。",
+    "source": "《春秋左氏傳・昭公》・昭公二十五年",
+    "originalText": "禮．天之經也．地之義也．民之行也",
+    "sourceWork": "《春秋左氏傳・昭公》・昭公二十五年（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E6%98%AD%E5%85%AC#%E6%98%AD%E5%85%AC%E4%BA%8C%E5%8D%81%E4%BA%94%E5%B9%B4",
+    "tags": [
+      "五經",
+      "春秋傳"
+    ],
+    "id": "classics-0312"
+  },
+  {
+    "category": "classics",
+    "text": "君子求諸己，小人求諸人。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "君子求諸己，小人求諸人。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0313"
+  },
+  {
+    "category": "classics",
+    "text": "作德心逸日休，作偽心勞日拙。",
+    "source": "《尚書・周官》",
+    "originalText": "作德心逸日休，作偽心勞日拙。",
+    "sourceWork": "《尚書・周官》・《尚書·周官》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E5%91%A8%E5%AE%98#%E3%80%8A%E5%B0%9A%E6%9B%B8%C2%B7%E5%91%A8%E5%AE%98%E3%80%8B",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0314"
+  },
+  {
+    "category": "classics",
+    "text": "君子矜而不爭，群而不黨。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "君子矜而不爭，群而不黨。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0315"
+  },
+  {
+    "category": "classics",
+    "text": "夫禮者，所以定親疏，決嫌疑，別同異，明是非也。",
+    "source": "《禮記・曲禮上》",
+    "originalText": "夫禮者，所以定親疏，決嫌疑，別同異，明是非也。",
+    "sourceWork": "《禮記・曲禮上》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0316"
+  },
+  {
+    "category": "classics",
+    "text": "恭敬而無實，君子不可虛拘。",
+    "source": "《孟子・盡心上》",
+    "originalText": "恭敬而無實，君子不可虛拘。",
+    "sourceWork": "《孟子・盡心上・37》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0317"
+  },
+  {
+    "category": "classics",
+    "text": "有不善，未嘗不知；知之，未嘗復行也。",
+    "source": "《周易・繫辭下》",
+    "originalText": "有不善，未嘗不知；知之，未嘗復行也。",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0318"
+  },
+  {
+    "category": "classics",
+    "text": "哀哀父母，生我劬勞。",
+    "source": "《詩經・蓼莪》",
+    "originalText": "哀哀父母，生我劬勞",
+    "sourceWork": "《詩經・蓼莪》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E8%93%BC%E8%8E%AA",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0319"
+  },
+  {
+    "category": "classics",
+    "text": "君子不以言擧人，不以人廢言。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "君子不以言擧人，不以人廢言。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0320"
+  },
+  {
+    "category": "classics",
+    "text": "是故財聚則民散，財散則民聚。",
+    "source": "《大學》",
+    "originalText": "是故財聚則民散，財散則民聚。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0321"
+  },
+  {
+    "category": "classics",
+    "text": "巧言亂德，小不忍，則亂大謀。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "巧言亂德，小不忍，則亂大謀。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0322"
+  },
+  {
+    "category": "classics",
+    "text": "君子之所以教者五：有如時雨化之者，有成德者，有達財者，有答問者，有私淑艾者。",
+    "source": "《孟子・盡心上》",
+    "originalText": "君子之所以教者五：有如時雨化之者，有成德者，有達財者，有答問者，有私淑艾者。",
+    "sourceWork": "《孟子・盡心上・40》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0323"
+  },
+  {
+    "category": "classics",
+    "text": "故君子尊德性，而道問學，致廣大，而盡精微，極高明，而道中庸。",
+    "source": "《中庸》",
+    "originalText": "故君子尊德性，而道問學，致廣大，而盡精微，極高明，而道中庸。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0324"
+  },
+  {
+    "category": "classics",
+    "text": "眾惡之，必察焉；眾好之，必察焉。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "眾惡之，必察焉；眾好之，必察焉。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0325"
+  },
+  {
+    "category": "classics",
+    "text": "禮，不踰節，不侵侮，不好狎。",
+    "source": "《禮記・曲禮上》",
+    "originalText": "禮，不踰節，不侵侮，不好狎。",
+    "sourceWork": "《禮記・曲禮上》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0326"
+  },
+  {
+    "category": "classics",
+    "text": "君子安其身而後動，易其心而後語，定其交而後求。",
+    "source": "《周易・繫辭下》",
+    "originalText": "君子安其身而後動，易其心而後語，定其交而後求。",
+    "sourceWork": "《周易・繫辭下》・第四章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E5%9B%9B%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0327"
+  },
+  {
+    "category": "classics",
+    "text": "大匠不為拙工改廢繩墨；羿不為拙射變其彀率。",
+    "source": "《孟子・盡心上》",
+    "originalText": "大匠不為拙工改廢繩墨；羿不為拙射變其彀率。",
+    "sourceWork": "《孟子・盡心上・41》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8A",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0328"
+  },
+  {
+    "category": "classics",
+    "text": "人能弘道，非道弘人。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "人能弘道，非道弘人。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0329"
+  },
+  {
+    "category": "classics",
+    "text": "不役耳目，百度惟貞，玩人喪德，玩物喪志。",
+    "source": "《尚書・旅獒》",
+    "originalText": "不役耳目，百度惟貞，玩人喪德，玩物喪志。",
+    "sourceWork": "《尚書・旅獒》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E6%97%85%E7%8D%92",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0330"
+  },
+  {
+    "category": "classics",
+    "text": "過而不改，是謂過矣。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "過而不改，是謂過矣。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0331"
+  },
+  {
+    "category": "classics",
+    "text": "盡信《書》，則不如無《書》。",
+    "source": "《孟子・盡心下》",
+    "originalText": "盡信《書》，則不如無《書》。",
+    "sourceWork": "《孟子・盡心下・3》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0332"
+  },
+  {
+    "category": "classics",
+    "text": "脩身踐言，謂之善行。",
+    "source": "《禮記・曲禮上》",
+    "originalText": "脩身踐言，謂之善行。",
+    "sourceWork": "《禮記・曲禮上》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0333"
+  },
+  {
+    "category": "classics",
+    "text": "吾嘗終日不食，終夜不寑，以思；無益，不如學也。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "吾嘗終日不食，終夜不寑，以思；無益，不如學也。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0334"
+  },
+  {
+    "category": "classics",
+    "text": "夫易，彰往而察來，而微顯闡幽，開而當名辨物，正言斷辭，則備矣。",
+    "source": "《周易・繫辭下》",
+    "originalText": "夫易，彰往而察來，而微顯闡幽，開而當名辨物，正言斷辭，則備矣。",
+    "sourceWork": "《周易・繫辭下》・第五章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E4%BA%94%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0335"
+  },
+  {
+    "category": "classics",
+    "text": "故君子之道，本諸身，徵諸庶民。",
+    "source": "《中庸》",
+    "originalText": "故君子之道，本諸身，徵諸庶民。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0336"
+  },
+  {
+    "category": "classics",
+    "text": "豈曰無衣？與子同袍。",
+    "source": "《詩經・無衣(秦風)》",
+    "originalText": "豈曰無衣、與子同袍",
+    "sourceWork": "《詩經・無衣(秦風)》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E7%84%A1%E8%A1%A3_%28%E7%A7%A6%E9%A2%A8%29",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0337"
+  },
+  {
+    "category": "classics",
+    "text": "梓匠輪輿，能與人規矩，不能使人巧。",
+    "source": "《孟子・盡心下》",
+    "originalText": "梓匠輪輿，能與人規矩，不能使人巧。",
+    "sourceWork": "《孟子・盡心下・5》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0338"
+  },
+  {
+    "category": "classics",
+    "text": "當仁，不讓於師。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "當仁，不讓於師。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0339"
+  },
+  {
+    "category": "classics",
+    "text": "是故君子有大道，必忠信以得之，驕泰以失之。",
+    "source": "《大學》",
+    "originalText": "是故君子有大道，必忠信以得之，驕泰以失之。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0340"
+  },
+  {
+    "category": "classics",
+    "text": "道不同，不相為謀。",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "道不同，不相為謀。",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0341"
+  },
+  {
+    "category": "classics",
+    "text": "周於利者，兇年不能殺；周於德者，邪世不能亂。",
+    "source": "《孟子・盡心下》",
+    "originalText": "周於利者，兇年不能殺；周於德者，邪世不能亂。",
+    "sourceWork": "《孟子・盡心下・10》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0342"
+  },
+  {
+    "category": "classics",
+    "text": "是以君子恭敬、撙節、退讓以明禮。",
+    "source": "《禮記・曲禮上》",
+    "originalText": "是以君子恭敬、撙節、退讓以明禮。",
+    "sourceWork": "《禮記・曲禮上》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0343"
+  },
+  {
+    "category": "classics",
+    "text": "易之為書也不可遠，為道也屢遷；變動不居，周流六虛，上下無常，剛柔相易，不可為典要，唯變所適。",
+    "source": "《周易・繫辭下》",
+    "originalText": "易之為書也不可遠，為道也屢遷；變動不居，周流六虛，上下無常，剛柔相易，不可為典要，唯變所適。",
+    "sourceWork": "《周易・繫辭下》・第七章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E4%B8%83%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0344"
+  },
+  {
+    "category": "classics",
+    "text": "不作無益害有益，功乃成；不貴異物賤用物，民乃足。",
+    "source": "《尚書・旅獒》",
+    "originalText": "不作無益害有益，功乃成；不貴異物賤用物，民乃足。",
+    "sourceWork": "《尚書・旅獒》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E6%97%85%E7%8D%92",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0345"
+  },
+  {
+    "category": "classics",
+    "text": "辭，達而已矣！",
+    "source": "《論語・衞靈公第十五》",
+    "originalText": "辭，達而已矣！",
+    "sourceWork": "《論語・衞靈公第十五》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0346"
+  },
+  {
+    "category": "classics",
+    "text": "民為貴，社稷次之，君為輕。",
+    "source": "《孟子・盡心下》",
+    "originalText": "民為貴，社稷次之，君為輕。",
+    "sourceWork": "《孟子・盡心下・14》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0347"
+  },
+  {
+    "category": "classics",
+    "text": "君子之道，淡而不厭、簡而文、溫而理。",
+    "source": "《中庸》",
+    "originalText": "君子之道，淡而不厭、簡而文、溫而理。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0348"
+  },
+  {
+    "category": "classics",
+    "text": "寬以濟猛，猛以濟寬，政是以和。",
+    "source": "《春秋左氏傳・昭公》・昭公二十年",
+    "originalText": "寬以濟猛．猛以濟寬．政是以和",
+    "sourceWork": "《春秋左氏傳・昭公》・昭公二十年（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E6%98%AD%E5%85%AC#%E6%98%AD%E5%85%AC%E4%BA%8C%E5%8D%81%E5%B9%B4",
+    "tags": [
+      "五經",
+      "春秋傳"
+    ],
+    "id": "classics-0349"
+  },
+  {
+    "category": "classics",
+    "text": "益者三友，損者三友：友直，友諒，友多聞，益矣；友便辟，友善柔，友便佞，損矣。",
+    "source": "《論語・季氏第十六》",
+    "originalText": "益者三友，損者三友：友直，友諒，友多聞，益矣；友便辟，友善柔，友便佞，損矣。",
+    "sourceWork": "《論語・季氏第十六》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%A3%E6%B0%8F%E7%AC%AC%E5%8D%81%E5%85%AD",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0350"
+  },
+  {
+    "category": "classics",
+    "text": "君子有九思：視思明，聽思聰，色思溫，貌思恭，言思忠，事思敬，疑思問，忿思難，見得思義。",
+    "source": "《論語・季氏第十六》",
+    "originalText": "君子有九思：視思明，聽思聰，色思溫，貌思恭，言思忠，事思敬，疑思問，忿思難，見得思義。",
+    "sourceWork": "《論語・季氏第十六》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%AD%A3%E6%B0%8F%E7%AC%AC%E5%8D%81%E5%85%AD",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0351"
+  },
+  {
+    "category": "classics",
+    "text": "禮尚往來：往而不來，非禮也；來而不往，亦非禮也。",
+    "source": "《禮記・曲禮上》",
+    "originalText": "禮尚往來：往而不來，非禮也；來而不往，亦非禮也。",
+    "sourceWork": "《禮記・曲禮上》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0352"
+  },
+  {
+    "category": "classics",
+    "text": "初率其辭而揆其方，既有典常，苟非其人，道不虛行。",
+    "source": "《周易・繫辭下》",
+    "originalText": "初率其辭而揆其方，既有典常，苟非其人，道不虛行。",
+    "sourceWork": "《周易・繫辭下》・第七章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E4%B8%83%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0353"
+  },
+  {
+    "category": "classics",
+    "text": "賢者以其昭昭，使人昭昭；今以其昏昏，使人昭昭。",
+    "source": "《孟子・盡心下》",
+    "originalText": "賢者以其昭昭，使人昭昭；今以其昏昏，使人昭昭。",
+    "sourceWork": "《孟子・盡心下・20》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0354"
+  },
+  {
+    "category": "classics",
+    "text": "性相近也，習相遠也。",
+    "source": "《論語・陽貨第十七》",
+    "originalText": "性相近也，習相遠也。",
+    "sourceWork": "《論語・陽貨第十七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%99%BD%E8%B2%A8%E7%AC%AC%E5%8D%81%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0355"
+  },
+  {
+    "category": "classics",
+    "text": "我心匪石，不可轉也。我心匪席，不可卷也。",
+    "source": "《詩經・柏舟》",
+    "originalText": "我心匪石，不可轉也。我心匪席，不可卷也",
+    "sourceWork": "《詩經・柏舟》（節錄；標點整理）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%A9%A9%E7%B6%93/%E6%9F%8F%E8%88%9F",
+    "tags": [
+      "五經",
+      "詩經"
+    ],
+    "id": "classics-0356"
+  },
+  {
+    "category": "classics",
+    "text": "仁者以財發身，不仁者以身發財。",
+    "source": "《大學》",
+    "originalText": "仁者以財發身，不仁者以身發財。",
+    "sourceWork": "《大學》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0357"
+  },
+  {
+    "category": "classics",
+    "text": "道聽而塗說，德之棄也。",
+    "source": "《論語・陽貨第十七》",
+    "originalText": "道聽而塗說，德之棄也。",
+    "sourceWork": "《論語・陽貨第十七》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E9%99%BD%E8%B2%A8%E7%AC%AC%E5%8D%81%E4%B8%83",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0358"
+  },
+  {
+    "category": "classics",
+    "text": "言近而指遠者，善言也；守約而施博者，善道也。",
+    "source": "《孟子・盡心下》",
+    "originalText": "言近而指遠者，善言也；守約而施博者，善道也。",
+    "sourceWork": "《孟子・盡心下・32》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0359"
+  },
+  {
+    "category": "classics",
+    "text": "夙夜罔或不勤，不矜細行，終累大德；為山九仞，功虧一簣；允迪茲，生民保厥居，惟乃世王。",
+    "source": "《尚書・旅獒》",
+    "originalText": "夙夜罔或不勤，不矜細行，終累大德；為山九仞，功虧一簣；允迪茲，生民保厥居，惟乃世王。",
+    "sourceWork": "《尚書・旅獒》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E6%97%85%E7%8D%92",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0360"
+  },
+  {
+    "category": "classics",
+    "text": "故君子不動而敬，不言而信。",
+    "source": "《中庸》",
+    "originalText": "故君子不動而敬，不言而信。",
+    "sourceWork": "《中庸》（《禮記》本）（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0361"
+  },
+  {
+    "category": "classics",
+    "text": "君子惠而不費，勞而不怨，欲而不貪，泰而不驕，威而不猛。",
+    "source": "《論語・堯曰第二十》",
+    "originalText": "君子惠而不費，勞而不怨，欲而不貪，泰而不驕，威而不猛。",
+    "sourceWork": "《論語・堯曰第二十》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%A0%AF%E6%9B%B0%E7%AC%AC%E4%BA%8C%E5%8D%81",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0362"
+  },
+  {
+    "category": "classics",
+    "text": "富貴而知好禮，則不驕不淫；貧賤而知好禮，則志不懾。",
+    "source": "《禮記・曲禮上》",
+    "originalText": "富貴而知好禮，則不驕不淫；貧賤而知好禮，則志不懾。",
+    "sourceWork": "《禮記・曲禮上》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0363"
+  },
+  {
+    "category": "classics",
+    "text": "將叛者其辭慚，中心疑者其辭枝；吉人之辭寡，躁人之辭多；誣善之人其辭游，失其守者其辭屈。",
+    "source": "《周易・繫辭下》",
+    "originalText": "將叛者其辭慚，中心疑者其辭枝；吉人之辭寡，躁人之辭多；誣善之人其辭游，失其守者其辭屈。",
+    "sourceWork": "《周易・繫辭下》・第九章（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93/%E7%B9%AB%E8%BE%AD%E4%B8%8B#%E7%AC%AC%E4%B9%9D%E7%AB%A0",
+    "tags": [
+      "五經"
+    ],
+    "id": "classics-0364"
+  },
+  {
+    "category": "classics",
+    "text": "養心莫善於寡慾。",
+    "source": "《孟子・盡心下》",
+    "originalText": "養心莫善於寡慾。",
+    "sourceWork": "《孟子・盡心下・35》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E5%85%A8%E8%A6%BD#%E7%9B%A1%E5%BF%83%E4%B8%8B",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0365"
+  },
+  {
+    "category": "classics",
+    "text": "不知命，無以為君子也；不知禮，無以立也；不知言，無以知人也。",
+    "source": "《論語・堯曰第二十》",
+    "originalText": "不知命，無以為君子也；不知禮，無以立也；不知言，無以知人也。",
+    "sourceWork": "《論語・堯曰第二十》（節錄）",
+    "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD#%E5%A0%AF%E6%9B%B0%E7%AC%AC%E4%BA%8C%E5%8D%81",
+    "tags": [
+      "四書"
+    ],
+    "id": "classics-0366"
+  }
+]

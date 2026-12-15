@@ -3,7 +3,7 @@ import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
-const output = path.resolve('store-assets/chrome-web-store/zh_TW/v1.1.0');
+const output = path.resolve('browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0');
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({ headless: true });
 const styles = [

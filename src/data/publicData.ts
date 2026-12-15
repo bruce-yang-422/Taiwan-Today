@@ -2,7 +2,7 @@ import taiwan from '../../data/history-taiwan.json';
 import world from '../../data/history-world.json';
 import tech from '../../data/history-tech.json';
 import entertainment from '../../data/history-entertainment.json';
-import quotes from '../../data/quotes.json';
+import quoteManifest from '../../data/quotes/manifest.json';
 import festivals from '../../data/festivals.json';
 import holidays from '../../data/holidays.json';
 import longHolidays from '../../data/long-holidays.json';
@@ -12,11 +12,20 @@ import { parsePersonalHistory } from '../calendar/personalHistory';
 import type { HistoryEntry } from '../calendar/history';
 import { unwrapData } from './document';
 
-export const REQUIRED_FILES = ['history-taiwan.json', 'history-world.json', 'history-tech.json', 'history-entertainment.json', 'quotes.json', 'festivals.json'];
+const quoteSources = import.meta.glob<unknown[]>(
+  ['../../data/quotes/*.json', '!../../data/quotes/manifest.json'],
+  { eager: true, import: 'default' },
+);
+const quotePacks = quoteManifest.categories.map(category => ({ category, name: `quotes/${category}.json` }));
+const quoteFiles = quotePacks.map(pack => pack.name);
+const bundledQuotes = Object.fromEntries(quoteFiles.map(name => [name, quoteSources[`../../data/${name}`]]));
+const legacyQuoteFile = 'quotes.json';
+
+const requiredFiles = ['history-taiwan.json', 'history-world.json', 'history-tech.json', 'history-entertainment.json', 'festivals.json'];
 export const BUNDLED_HOLIDAY_FILES = ['holidays.json', 'long-holidays.json'];
 export const bundledFiles: Record<string, unknown> = {
   'history-taiwan.json': taiwan, 'history-world.json': world,
-  'history-tech.json': tech, 'history-entertainment.json': entertainment, 'quotes.json': quotes,
+  'history-tech.json': tech, 'history-entertainment.json': entertainment, ...bundledQuotes,
   'festivals.json': festivals, 'holidays.json': holidays, 'long-holidays.json': longHolidays,
   'calendar-2026.json': calendar2026, 'calendar-2027.json': calendar2027,
 };
@@ -46,7 +55,12 @@ function date(value: unknown): string {
   return s;
 }
 export function allowedFile(name: string) {
-  return REQUIRED_FILES.includes(name) || BUNDLED_HOLIDAY_FILES.includes(name) || /^calendar-(19\d{2}|20\d{2}|2100)\.json$/.test(name);
+  return requiredFiles.includes(name) || quoteFiles.includes(name) || name === legacyQuoteFile ||
+    BUNDLED_HOLIDAY_FILES.includes(name) || /^calendar-(19\d{2}|20\d{2}|2100)\.json$/.test(name);
+}
+export function hasRequiredPublicFiles(names: ReadonlySet<string>) {
+  if (!requiredFiles.every(name => names.has(name))) return false;
+  return names.has(legacyQuoteFile) ? !quoteFiles.some(name => names.has(name)) : quoteFiles.every(name => names.has(name));
 }
 /** Topic packs (e.g. tech, entertainment) share the entry shape but not the region whitelist used for personal imports. */
 function parseTopicHistory(value: unknown, region: string): HistoryEntry[] {
@@ -79,18 +93,21 @@ function parseTopicHistory(value: unknown, region: string): HistoryEntry[] {
 }
 export function parsePublicData(files: Record<string, unknown>): PublicData {
   files = Object.fromEntries(Object.entries(files).map(([name, value]) => [name, unwrapData(value)]));
-  if (REQUIRED_FILES.some(name => !(name in files)) || Object.keys(files).some(name => !allowedFile(name))) throw new Error('更新檔案清單不完整或不支援');
+  const names = Object.keys(files);
+  if (!hasRequiredPublicFiles(new Set(names)) || names.some(name => !allowedFile(name))) throw new Error('更新檔案清單不完整或不支援');
   const history = (name: string, region: string) => {
     const entries = parsePersonalHistory(files[name]);
     if (!entries.length || entries.some(e => e.region !== region || !e.sourceUrl)) throw new Error('公共紀事分類或來源錯誤');
     return entries;
   };
   const ids = new Set<string>();
-  const parsedQuotes = list(files['quotes.json']).map(raw => {
-    const q = object(raw), id = text(q.id), category = text(q.category);
-    if (ids.has(id) || !['daily', 'negative', 'sheng-yen', 'classics', 'famous', 'literature', 'bible', 'screen'].includes(category)) throw new Error('語錄分類或識別碼錯誤');
+  // Older caches can supply their other data while quotes come from the bundled topics.
+  const source = Object.hasOwn(files, legacyQuoteFile) ? bundledQuotes : files;
+  const parsedQuotes = quotePacks.flatMap(({ category, name }) => list(source[name]).map(raw => {
+    const q = object(raw), id = text(q.id);
+    if (ids.has(id) || q.category !== category) throw new Error('語錄分類或識別碼錯誤');
     ids.add(id); return { id, category, text: text(q.text, 5000), source: text(q.source) };
-  });
+  }));
   if (!parsedQuotes.length) throw new Error('語錄不得為空');
   const parsedFestivals = list(files['festivals.json'], 1000).map(raw => {
     const f = object(raw), calendar = text(f.calendar), day = text(f.date, 5);

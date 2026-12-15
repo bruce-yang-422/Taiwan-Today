@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import manifest from '../../manifest.json' with { type: 'json' };
+import updateManifest from '../../data/update-manifest.json' with { type: 'json' };
 
 test('permission denial preserves data and a later grant proceeds with the update', async ({ page, context }) => {
   await page.addInitScript(() => {
@@ -20,7 +21,7 @@ test('permission denial preserves data and a later grant proceeds with the updat
   const remote = release('授權後更新'); let requests = 0;
   await context.route('https://raw.githubusercontent.com/**', async route => {
     requests++;
-    const name = new URL(route.request().url()).pathname.split('/').pop()!;
+    const name = remoteFileName(route.request().url());
     await route.fulfill({ contentType: 'application/json', body: name === 'update-manifest.json' ? JSON.stringify(remote.manifest) : remote.bodies[name] });
   });
   await page.goto('/options.html');
@@ -33,13 +34,15 @@ test('permission denial preserves data and a later grant proceeds with the updat
   await expect(page.locator('#data-update-status')).toContainText('資料更新完成');
 });
 
-const names = ['history-taiwan.json', 'history-world.json', 'history-tech.json', 'history-entertainment.json', 'quotes.json', 'festivals.json', 'holidays.json', 'long-holidays.json', 'calendar-2026.json', 'calendar-2027.json'];
+const publishedNames = updateManifest.files.map(file => file.name);
+const names = [...publishedNames, 'holidays.json', 'long-holidays.json'];
+const remoteFileName = (url: string) => new URL(url).pathname.split('/data/').at(-1)!;
 function release(marker: string, invalid = false) {
   const bodies: Record<string, string> = {};
   for (const name of names) {
     const value = JSON.parse(readFileSync(`data/${name}`, 'utf8'));
     if (name === 'history-taiwan.json') for (const entry of value.data) if (entry.date === '09-21') entry.title = marker;
-    if (name === 'quotes.json') for (const quote of value.data) quote.text = marker;
+    if (name.startsWith('quotes/')) for (const quote of value) quote.text = marker;
     if (invalid && name === 'festivals.json') value.data[0].calendar = 'execute-code';
     bodies[name] = JSON.stringify(value);
   }
@@ -52,7 +55,7 @@ test('public updates commit a complete validated cache and preserve private data
   let remote = release('遠端更新紀事'); let fail = false, corrupt = false;
   const requested: string[] = [];
   await context.route('https://raw.githubusercontent.com/**', async route => {
-    const name = new URL(route.request().url()).pathname.split('/').pop()!; requested.push(name);
+    const name = remoteFileName(route.request().url()); requested.push(name);
     if (fail) { await route.abort(); return; }
     const body = name === 'update-manifest.json' ? JSON.stringify(remote.manifest) : (corrupt ? '{}' : remote.bodies[name]);
     await route.fulfill({ status: body ? 200 : 404, contentType: 'application/json', body: body ?? '{}' });
@@ -71,6 +74,7 @@ test('public updates commit a complete validated cache and preserve private data
   await expect(page.locator('#history')).toContainText('遠端更新紀事');
   await expect(page.locator('#history')).toContainText('我的私人成就');
   await expect(page.locator('#daily-quote blockquote')).toHaveText('遠端更新紀事');
+  expect(requested.filter(name => name.startsWith('quotes/'))).toEqual(publishedNames.filter(name => name.startsWith('quotes/')));
   expect(requested).not.toContain('history-personal.json');
 
   const cached = await options.evaluate(() => localStorage.getItem('publicDataCache'));
@@ -108,7 +112,7 @@ test('public updates commit a complete validated cache and preserve private data
 test('automatic public updates are opt-in and limited to once per day', async ({ page, context }) => {
   const remote = release('自動更新'); let checks = 0;
   await context.route('https://raw.githubusercontent.com/**', async route => {
-    const name = new URL(route.request().url()).pathname.split('/').pop()!;
+    const name = remoteFileName(route.request().url());
     if (name === 'update-manifest.json') checks++;
     await route.fulfill({ contentType: 'application/json', body: name === 'update-manifest.json' ? JSON.stringify(remote.manifest) : remote.bodies[name] });
   });
@@ -121,7 +125,7 @@ test('automatic public updates are opt-in and limited to once per day', async ({
   await expect(page.locator('#about-author')).toHaveText('Bruce Yang');
   await expect(page.locator('#about-version')).toHaveText(manifest.version);
   await page.locator('.about-file-details>summary').click();
-  await expect(page.locator('#about-data-files>div')).toHaveCount(8);
+  await expect(page.locator('#about-data-files>div')).toHaveCount(publishedNames.length);
   await expect(page.locator('#about-data-files dd').first()).toHaveText('v1.2.3');
   await page.reload();
   await page.locator('#settings-tab-data').click();

@@ -4,7 +4,7 @@ import { checkDecoratedText } from './contrastPixels';
 
 // SC 1.4.3: audit rendered colors (including inherited opacity), not just tokens.
 // Image/gradient backgrounds can require manual review; retain those in the report.
-for (const style of ['classic', 'modern', 'traditional', 'workspace', 'reading']) {
+for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading']) {
   for (const theme of ['light', 'dark']) {
     test(`${style} ${theme} text contrast`, async ({ page, context }, testInfo) => {
       test.setTimeout(120_000);

@@ -59,6 +59,7 @@
                     <option value="modern">日常方格</option>
                     <option value="traditional">歲月紙曆</option>
                     <option value="workspace">月序手帖</option>
+                    <option value="frosted">澄窗月曆</option>
                     <option value="reading">時光讀本</option>
                   </select>
                 </div>
@@ -161,7 +162,7 @@
               <h2>每日一句與顯示內容</h2>
               <div class="options-field">
                 <label for="quote-category">每日一句分類</label>
-                <select id="quote-category" disabled>
+                <select id="quote-category" aria-describedby="quote-category-note" disabled>
                   <option value="daily">每日提醒</option>
                   <option value="sheng-yen">佛家智慧</option>
                   <option value="negative">負能量（幽默）</option>
@@ -171,12 +172,13 @@
                   <option value="bible">聖經</option>
                   <option value="screen">影視佳句</option>
                 </select>
+                <p id="quote-category-note" class="settings-note">切換分類會開啟每日一句。下方開關可控制顯示。</p>
               </div>
               <fieldset id="display-options" disabled>
                 <legend>顯示內容</legend>
-                <p class="display-description">五種樣式共用；關閉顯示不會刪除資料。</p>
-                <label><span>歷史上的今天</span><input id="show-history" type="checkbox" role="switch" checked /></label>
+                <p class="display-description">六種樣式共用；關閉顯示不會刪除資料。</p>
                 <label><span>每日一句</span><input id="show-quote" type="checkbox" role="switch" checked /></label>
+                <label><span>歷史上的今天</span><input id="show-history" type="checkbox" role="switch" checked /></label>
                 <label><span>今日待辦</span><input id="show-todos" type="checkbox" role="switch" checked /></label>
                 <label><span>指針時鐘秒針</span><input id="show-second-hand" type="checkbox" role="switch" checked /></label>
                 <label><span>Google 應用程式</span><input id="show-google-apps" type="checkbox" role="switch" checked /></label>

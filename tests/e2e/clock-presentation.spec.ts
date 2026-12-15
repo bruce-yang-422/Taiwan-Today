@@ -7,7 +7,7 @@ test('clock fills the viewport and restores its position in every style', async 
   await options.goto('/options.html');
   const clock = page.locator('.clock-container');
   const presentation = page.locator('#clock-presentation');
-  for (const style of ['classic', 'modern', 'traditional', 'workspace', 'reading']) {
+  for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading']) {
     await options.locator('#calendar-style').selectOption(style);
     await expect(page.locator('html')).toHaveAttribute('data-style', style);
     const original = await clock.boundingBox();

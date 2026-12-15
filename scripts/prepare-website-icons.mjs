@@ -1,9 +1,12 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { parseDocument } from 'yaml';
 
 // Run explicitly when updating the catalog; builds use the checked-in assets.
-const databaseUrl = new URL('../data/websites.json', import.meta.url);
+const databaseUrl = new URL('../data/websites.yaml', import.meta.url);
 const original = await readFile(databaseUrl, 'utf8');
-const database = JSON.parse(original);
+const catalog = parseDocument(original);
+if (catalog.errors.length) throw catalog.errors[0];
+const database = catalog.toJS();
 const directory = new URL('../public/icons/websites/', import.meta.url);
 await mkdir(directory, { recursive: true });
 const bundled = {
@@ -12,6 +15,7 @@ const bundled = {
   maps: 'google/maps.webp', notebooklm: 'google/notebook-symbol.svg',
   pchome: 'pchome.ico', github: 'github.ico',
   'outlook-calendar': 'websites/outlook.ico',
+  'post-zip-code': 'websites/post-tracking.ico',
   'piliapp-symbol': 'websites/piliapp.ico',
   'piliapp-emoji': 'websites/piliapp.ico',
 };
@@ -28,12 +32,22 @@ const direct = {
   mops: 'https://icons.duckduckgo.com/ip3/www.twse.com.tw.ico',
   tpex: 'https://www.tpex.org.tw/rsrc/asset/images/favicon.png',
   investing: 'https://icons.duckduckgo.com/ip3/www.investing.com.ico',
+  'post-tracking': 'https://www.post.gov.tw/favicon.ico',
+  't-cat': 'https://www.t-cat.com.tw/images/favicon.ico',
+  findbiz: 'https://thumb.wikimedia.org/wikipedia/zh/thumb/5/5d/ROC_Administration_of_Commerce_Seal.svg/250px-ROC_Administration_of_Commerce_Seal.svg.png',
+  tdx: 'https://avatars.githubusercontent.com/u/44422898?v=4&s=128',
+  unsplash: 'https://unsplash.com/favicon.ico',
 };
-const sites = database.categories.flatMap(category => category.sites);
-for (const site of sites) {
+const sites = database.categories.flatMap((category, categoryIndex) =>
+  category.sites.map((site, siteIndex) => ({
+    site,
+    iconPath: ['categories', categoryIndex, 'sites', siteIndex, 'icon'],
+  })));
+for (const { site, iconPath } of sites) {
   if (bundled[site.id]) {
-    site.icon = `icons/${bundled[site.id]}`;
-    sources.push(`| ${site.name} | ${site.icon} | Existing bundled asset; see ../SOURCES.md or ../google/SOURCES.md |`);
+    const icon = `icons/${bundled[site.id]}`;
+    catalog.setIn(iconPath, icon);
+    sources.push(`| ${site.name} | ${icon} | Existing bundled asset; see ../SOURCES.md or ../google/SOURCES.md |`);
     continue;
   }
   const source = direct[site.id] || `https://icons.duckduckgo.com/ip3/${new URL(site.url).hostname}.ico`;
@@ -46,17 +60,11 @@ for (const site of sites) {
   if ((!ico && !png && !webp) || bytes.length > 5 * 1024 * 1024) throw new Error(`${site.id}: invalid icon`);
   const filename = `${site.id}.${ico ? 'ico' : png ? 'png' : 'webp'}`;
   await writeFile(new URL(filename, directory), bytes);
-  site.icon = `icons/websites/${filename}`;
+  catalog.setIn(iconPath, `icons/websites/${filename}`);
   sources.push(`| ${site.name} | ${filename} | ${source} |`);
   console.log(`${site.id}: ${bytes.length} bytes`);
 }
 // Only update catalog references after every download has succeeded.
-const icons = new Map(sites.map(site => [site.id, site.icon]));
-await writeFile(databaseUrl, original.replace(/\{ "id": [^\r\n]+? \}/g, line => {
-  const site = JSON.parse(line);
-  if (!icons.has(site.id)) return line;
-  delete site.icon;
-  const content = line.replace(/, "icon": "[^"]+"/, '').slice(0, -2);
-  return `${content}, "icon": ${JSON.stringify(icons.get(site.id))} }`;
-}));
+const updated = catalog.toString({ lineWidth: 0 });
+if (updated !== original) await writeFile(databaseUrl, updated);
 await writeFile(new URL('SOURCES.md', directory), `# 常用網站圖示來源\n\n取得日期：${new Date().toISOString().slice(0, 10)}。網站 favicon 從官方網站或透過 DuckDuckGo 圖示服務預先下載，隨擴充功能離線提供；商標與圖像權利屬於各網站權利人。執行 scripts/prepare-website-icons.mjs 可更新。\n\n| 網站 | 檔案 | 來源 |\n| --- | --- | --- |\n${sources.join('\n')}\n`);

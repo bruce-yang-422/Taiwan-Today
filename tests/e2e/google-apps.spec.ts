@@ -20,7 +20,7 @@ test('Google app launcher supports keyboard, dismissal and mobile layouts', asyn
   const options = await context.newPage();
   await options.goto('/options.html');
   await page.setViewportSize({ width: 360, height: 800 });
-  for (const style of ['classic', 'modern', 'traditional', 'workspace', 'reading']) {
+  for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading']) {
     await options.getByLabel('日曆樣式').selectOption(style);
     await expect(page.locator('html')).toHaveAttribute('data-style', style);
     await toggle.click(); await expect(panel).toBeVisible();

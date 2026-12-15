@@ -22,18 +22,17 @@ export async function loadShortcuts(): Promise<Shortcut[]> {
     return items;
   });
 }
-export function shortcutIcon(item: Shortcut): string | undefined {
-  if (validIcon(item.icon)) return item.icon;
+export function resolveShortcutIcon(item: Shortcut): { src?: string; allowAutomatic: boolean } {
+  if (validIcon(item.icon)) return { src: item.icon, allowAutomatic: false };
   const key = websiteKey(item.url);
   const site = catalogSites.find(site => websiteKey(site.url) === key);
-  if (site?.icon) return `./${site.icon}`;
+  if (site?.icon) return { src: `./${site.icon}`, allowAutomatic: !site.preferBundledIcon };
   const bundled: Record<string, string> = {
     'www.youtube.com': 'youtube.png', 'youtube.com': 'youtube.png',
     '24h.pchome.com.tw': 'pchome.ico', 'github.com': 'github.ico',
   };
   const file = bundled[new URL(item.url).hostname];
-  if (file) return `./icons/${file}`;
-  return undefined;
+  return { src: file ? `./icons/${file}` : undefined, allowAutomatic: true };
 }
 export function parseShortcuts(value: unknown): Shortcut[] {
   if (value === undefined) return structuredClone(defaults);

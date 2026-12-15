@@ -1,10 +1,10 @@
 # SVG 與圖片版權及來源聲明
 
-最後更新：2026 年 12 月 14 日 · 維護者：Bruce Yang · 網頁版：[copyright.html](copyright.html)（[today.stack-base.com/copyright.html](https://today.stack-base.com/copyright.html)）
+最後更新：2026 年 12 月 15 日 · 維護者：Bruce Yang · 網頁版：[copyright.html](copyright.html)（[today.stack-base.com/copyright.html](https://today.stack-base.com/copyright.html)）
 
 本專案程式碼依 [ISC License](LICENSE.md) 授權釋出，但**第三方品牌商標、Google 服務圖示與各網站 Favicon 之著作權及商標權均屬各原權利人所有，不適用本專案的 ISC 授權**。
 
-本聲明完整盤點「台灣今日曆 Taiwan Today」儲存庫中全部 **142 個 SVG 與圖片檔**（7 個 `.svg`、69 個 `.png`、40 個 `.ico`、16 個 `.webp`、10 個 `.jpg`）及 **12 處介面內嵌 SVG** 的用途、來源與權利歸屬。
+本聲明完整盤點「台灣今日曆 Taiwan Today」儲存庫中全部 **148 個 SVG 與圖片檔**（7 個 `.svg`、71 個 `.png`、44 個 `.ico`、16 個 `.webp`、10 個 `.jpg`）及 **12 處介面內嵌 SVG** 的用途、來源與權利歸屬。
 
 ## 1. 資產總覽
 
@@ -14,8 +14,8 @@
 | 專案背景與裝飾圖像 | 8 | 4 SVG、4 PNG | SVG 採 ISC License；PNG 背景圖歸專案與原創作者所有 |
 | 官網截圖與商店宣傳素材 | 17 | 10 JPG、7 PNG | 截圖與排版歸 Bruce Yang；圖中第三方商標仍歸各權利人 |
 | Google 服務官方圖示 | 41 | 2 SVG、24 PNG、15 WebP | 著作權與商標權屬 Google LLC（不適用 ISC 授權） |
-| 預設捷徑與常用網站 Favicon | 72 | 32 PNG、39 ICO、1 WebP | 著作權與商標權屬各網站權利人（不適用 ISC 授權） |
-| **合計** | **142** | **7 SVG、69 PNG、40 ICO、16 WebP、10 JPG** | 另含 12 處程式碼內嵌介面 SVG（ISC License） |
+| 預設捷徑與常用網站 Favicon | 78 | 34 PNG、43 ICO、1 WebP | 著作權與商標權屬各網站權利人（不適用 ISC 授權） |
+| **合計** | **148** | **7 SVG、71 PNG、44 ICO、16 WebP、10 JPG** | 另含 12 處程式碼內嵌介面 SVG（ISC License） |
 
 ## 2. 專案原創品牌圖示與自製 SVG
 
@@ -76,13 +76,13 @@
 
 | 項目 | 檔案 | 格式 | 權利／來源 |
 | --- | --- | --- | --- |
-| 商店截圖 01：留白日常（暗色 1280×800） | `store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-01-classic-dark-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
-| 商店截圖 02：日常方格（亮色 1280×800） | `store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-02-modern-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
-| 商店截圖 03：歲月紙曆（亮色 1280×800） | `store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-03-traditional-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
-| 商店截圖 04：月序手帖（亮色 1280×800） | `store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-04-workspace-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
-| 商店截圖 05：時光讀本（亮色 1280×800） | `store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-05-reading-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
-| 商店小型宣傳圖塊（440×280） | `store-assets/chrome-web-store/zh_TW/v1.1.0/promo-small-440x280.png` | PNG | 商店宣傳圖 · Bruce Yang |
-| 商店跑馬燈宣傳圖塊（1400×560） | `store-assets/chrome-web-store/zh_TW/v1.1.0/promo-marquee-1400x560.png` | PNG | 商店宣傳圖 · Bruce Yang |
+| 商店截圖 01：留白日常（暗色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-01-classic-dark-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
+| 商店截圖 02：日常方格（亮色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-02-modern-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
+| 商店截圖 03：歲月紙曆（亮色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-03-traditional-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
+| 商店截圖 04：月序手帖（亮色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-04-workspace-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
+| 商店截圖 05：時光讀本（亮色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-05-reading-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
+| 商店小型宣傳圖塊（440×280） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/promo-small-440x280.png` | PNG | 商店宣傳圖 · Bruce Yang |
+| 商店跑馬燈宣傳圖塊（1400×560） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/promo-marquee-1400x560.png` | PNG | 商店宣傳圖 · Bruce Yang |
 
 ## 5. Google 服務官方圖示
 
@@ -134,7 +134,7 @@
 
 ## 6. 預設捷徑與常用網站第三方 Favicon
 
-以下 72 個圖示隨擴充功能離線提供，僅用於識別預設捷徑與常用網站選單所連結之網站。各網站名稱、商標與 Favicon 圖像之著作權及商標權均屬各該網站／公司權利人所有，**不適用本專案的 ISC 授權**，亦不代表任何合作、隸屬或背書關係。
+以下 78 個圖示隨擴充功能離線提供，僅用於識別預設捷徑與常用網站選單所連結之網站。各網站名稱、商標與 Favicon 圖像之著作權及商標權均屬各該網站／公司權利人所有，**不適用本專案的 ISC 授權**，亦不代表任何合作、隸屬或背書關係。
 
 ### 6.1 內建預設捷徑圖示（3 個檔案）
 
@@ -146,7 +146,7 @@
 | PChome 24h（網路家庭國際資訊） | `public/icons/pchome.ico` | ICO | [來源連結](https://24h.pchome.com.tw/favicon.ico) |
 | GitHub（GitHub, Inc.） | `public/icons/github.ico` | ICO | [來源連結](https://github.com/favicon.ico) |
 
-### 6.2 常用網站目錄圖示（69 個檔案）
+### 6.2 常用網站目錄圖示（75 個檔案）
 
 自 2026-10-14 起陸續從官方網站或透過 DuckDuckGo 圖示服務預先下載（維護腳本為 `scripts/prepare-website-icons.mjs`，來源紀錄見 [public/icons/websites/SOURCES.md](public/icons/websites/SOURCES.md)）。其中 `outlook.ico` 由「Outlook 郵件」與「Outlook 行事曆」共用；其餘常用網站項目（Google、YouTube、PChome 24h、Gemini、NotebookLM、Gmail、Google 雲端硬碟、Google 文件、GitHub、Google 地圖）共用第 5 節或第 6.1 節之既有圖示。
 
@@ -176,6 +176,7 @@
 | DuckDuckGo | `public/icons/websites/duckduckgo.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/duckduckgo.com.ico) |
 | Facebook | `public/icons/websites/facebook.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/www.facebook.com.ico) |
 | Figma | `public/icons/websites/figma.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/www.figma.com.ico) |
+| 經濟部商業發展署署徽 | `public/icons/websites/findbiz.png` | PNG | [維基百科署徽圖檔](https://zh.wikipedia.org/wiki/File:ROC_Administration_of_Commerce_Seal.svg) |
 | Microsoft Forms | `public/icons/websites/forms.ico` | ICO | [來源連結](https://forms.cloud.microsoft/cdn/images/favicon.ico) |
 | Grammarly | `public/icons/websites/grammarly.png` | PNG | [來源連結](https://icons.duckduckgo.com/ip3/app.grammarly.com.ico) |
 | iLovePDF | `public/icons/websites/ilovepdf.png` | PNG | [來源連結](https://icons.duckduckgo.com/ip3/www.ilovepdf.com.ico) |
@@ -195,7 +196,9 @@
 | OneDrive | `public/icons/websites/onedrive.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/onedrive.live.com.ico) |
 | Outlook 郵件、Outlook 行事曆 | `public/icons/websites/outlook.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/outlook.live.com.ico) |
 | Perplexity | `public/icons/websites/perplexity.png` | PNG | [來源連結](https://icons.duckduckgo.com/ip3/www.perplexity.ai.ico) |
+| Pexels | `public/icons/websites/pexels.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/www.pexels.com.ico) |
 | PiliApp 特殊符號、PiliApp Emoji 大全 | `public/icons/websites/piliapp.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/tw.piliapp.com.ico) |
+| 中華郵政（郵件追蹤、郵遞區號查詢） | `public/icons/websites/post-tracking.ico` | ICO | [來源連結](https://www.post.gov.tw/favicon.ico) |
 | 公視新聞網 | `public/icons/websites/pts.png` | PNG | [來源連結](https://icons.duckduckgo.com/ip3/news.pts.org.tw.ico) |
 | 樂天市場 | `public/icons/websites/rakuten.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/www.rakuten.com.tw.ico) |
 | Reddit | `public/icons/websites/reddit.png` | PNG | [來源連結](https://icons.duckduckgo.com/ip3/www.reddit.com.ico) |
@@ -203,7 +206,9 @@
 | 露天市集 | `public/icons/websites/ruten.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/www.ruten.com.tw.ico) |
 | 蝦皮購物 | `public/icons/websites/shopee.png` | PNG | [來源連結](https://icons.duckduckgo.com/ip3/shopee.tw.ico) |
 | Spotify | `public/icons/websites/spotify.png` | PNG | [來源連結](https://icons.duckduckgo.com/ip3/open.spotify.com.ico) |
+| 黑貓宅急便 | `public/icons/websites/t-cat.ico` | ICO | [來源連結](https://www.t-cat.com.tw/images/favicon.ico) |
 | 台灣期貨交易所 TAIFEX | `public/icons/websites/taifex.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/www.taifex.com.tw.ico) |
+| TDX 運輸資料流通服務平臺 | `public/icons/websites/tdx.png` | PNG | [官方 GitHub 頭像](https://avatars.githubusercontent.com/u/44422898?v=4&s=128) |
 | Microsoft Teams | `public/icons/websites/teams.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/teams.live.com.ico) |
 | Threads | `public/icons/websites/threads.ico` | ICO | [來源連結](https://www.threads.com/favicon.ico) |
 | 台灣高鐵 | `public/icons/websites/thsrc.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/www.thsrc.com.tw.ico) |
@@ -216,6 +221,7 @@
 | Twitch | `public/icons/websites/twitch.png` | PNG | [來源連結](https://icons.duckduckgo.com/ip3/www.twitch.tv.ico) |
 | 臺灣證券交易所 TWSE | `public/icons/websites/twse.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/www.twse.com.tw.ico) |
 | 聯合新聞網 | `public/icons/websites/udn.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/udn.com.ico) |
+| Unsplash | `public/icons/websites/unsplash.ico` | ICO | [來源連結](https://unsplash.com/favicon.ico) |
 | WeTransfer | `public/icons/websites/wetransfer.ico` | ICO | [來源連結](https://wetransfer.com/favicon.ico) |
 | 維基百科 | `public/icons/websites/wikipedia.ico` | ICO | [來源連結](https://icons.duckduckgo.com/ip3/zh.wikipedia.org.ico) |
 | X | `public/icons/websites/x.png` | PNG | [來源連結](https://icons.duckduckgo.com/ip3/x.com.ico) |

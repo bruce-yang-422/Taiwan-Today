@@ -9,6 +9,7 @@ import './concepts.css';
 import './identity.css';
 import './readability.css';
 import './compact.css';
+import './frosted.css';
 import './traditionalLayout.css';
 import './googleApps.css';
 import './websiteCatalog.css';
@@ -29,7 +30,7 @@ import { initializeTodos } from './todos';
 import { initializePersonalHistorySync } from './personalHistory';
 import { dailyCalendar, setHistorySources } from '../calendar/dailyCalendar';
 import { normalizeUrl, searchWeb, initializeSearch } from '../search/search';
-import { defaults, parseShortcuts, loadShortcuts, shortcutIcon, validIcon, type Shortcut } from '../shortcuts/shortcuts';
+import { defaults, parseShortcuts, loadShortcuts, resolveShortcutIcon, type Shortcut } from '../shortcuts/shortcuts';
 import { importShortcutIcon } from '../shortcuts/importIcon';
 import { automaticShortcutIcon, cachedAutomaticShortcutIcon } from '../shortcuts/automaticIcon';
 import { applyIconContrast } from '../shortcuts/iconContrast';
@@ -186,14 +187,14 @@ function renderShortcuts() {
     const wrapper = node('div', 'shortcut'); wrapper.draggable = true;
     const link = node('a', 'shortcut-link'); link.href = item.url; link.title = item.url; link.draggable = false;
     const icon = node('span', 'shortcut-icon', item.name.slice(0, 1).toUpperCase()); icon.setAttribute('aria-hidden', 'true');
-    const iconUrl = shortcutIcon(item);
+    const { src: iconUrl, allowAutomatic } = resolveShortcutIcon(item);
     if (iconUrl) {
       const image = node('img'); image.src = iconUrl; image.alt = ''; image.width = 24; image.height = 24;
       applyIconContrast(image, icon);
       image.addEventListener('error', () => { icon.textContent = item.name.slice(0, 1).toUpperCase(); });
       icon.replaceChildren(image);
     }
-    if (shortcutsReady && !validIcon(item.icon)) {
+    if (shortcutsReady && allowAutomatic) {
       const showIcon = (resolvedUrl: string | undefined) => {
         if (!resolvedUrl || !icon.isConnected) return;
         const image = node('img'); image.src = resolvedUrl; image.alt = ''; image.width = 24; image.height = 24;

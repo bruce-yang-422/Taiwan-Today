@@ -11,7 +11,7 @@ export const homeTranslations = {
     '#features h2': ['Keep track of the dates that matter', 'Your everyday tools at hand', 'Find something new each day'],
     '#features p': [
       'Gregorian and lunar dates, 24 solar terms, traditional festivals, and a Taiwan-time clock. Includes 2026 and 2027 Taiwanese government holidays and long weekends, plus international observances and elections with country labels where applicable.',
-      'To-dos carry over to the next day. Search the web and add shortcuts from 81 popular sites. Use Settings to choose which Google apps appear and in what order.',
+      'To-dos carry over to the next day. Search the web and add shortcuts from 88 popular sites. Use Settings to choose which Google apps appear and in what order.',
       'Explore Taiwanese and world history on this day and choose a quote category. Toggle history, quotes, to-dos, and the clock’s second hand.',
     ],
     '#styles-title': ['Five layouts for your new tab'],
@@ -59,7 +59,7 @@ export const homeTranslations = {
     '#features h2': ['大切な日を確認', 'よく使う機能を手元に', '毎日、新しい発見を'],
     '#features p': [
       '新暦、旧暦、二十四節気、伝統行事、台湾時間の時計を表示します。台湾の行政機関の2026年・2027年の休日と連休に加え、国際行事や選挙も収録し、対象国がある場合は国名を表示します。',
-      'ToDo は翌日も残ります。ウェブ検索や、よく使う81サイトからのショートカット追加ができます。設定で Google アプリの表示と順序を変更できます。',
+      'ToDo は翌日も残ります。ウェブ検索や、よく使う88サイトからのショートカット追加ができます。設定で Google アプリの表示と順序を変更できます。',
       '台湾と世界の「今日は何の日」や、お好みの名言を読めます。歴史、名言、ToDo、秒針は表示を切り替えられます。',
     ],
     '#styles-title': ['新しいタブを彩る5つのレイアウト'],

@@ -29,6 +29,8 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
   quote.append(quoteHeading, quoteText, quoteSource);
   const selectionLabel = document.createElement('p'); selectionLabel.className = 'selected-date-label'; selectionLabel.id = 'selected-date-label'; selectionLabel.setAttribute('role', 'status');
   const todayContext = document.createElement('p'); todayContext.className = 'today-context'; todayContext.id = 'today-context';
+  const selectionBar = document.createElement('div'); selectionBar.className = 'frosted-selection-bar';
+  const contextTrigger = document.createElement('button'); contextTrigger.type = 'button'; contextTrigger.className = 'today-context-trigger'; contextTrigger.textContent = 'i'; contextTrigger.setAttribute('aria-label', t("日期說明")); contextTrigger.setAttribute('aria-describedby', 'today-context');
   const dateSection = calendar.querySelector<HTMLElement>('.calendar')!;
   const monthView = document.createElement('section'); monthView.id = 'month-view'; monthView.setAttribute('aria-label', t("月曆"));
   const toolbar = document.createElement('div'); toolbar.className = 'month-toolbar';
@@ -37,6 +39,7 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
     const element = document.createElement('button'); element.type = 'button'; element.textContent = text; element.setAttribute('aria-label', label); element.addEventListener('click', action); return element;
   };
   let currentStyle = '', selected = '', todayKey = '';
+  const isMonthStyle = (style: string) => style === 'workspace' || style === 'frosted';
   let weekStart: 0 | 1 = 0;
   let quoteCategory = 'daily';
   let year = calendarDate().year, month = calendarDate().month;
@@ -107,7 +110,7 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
     const item = matchingQuotes[Math.floor(Date.UTC(date.year, date.month - 1, date.day) / 86400000) % matchingQuotes.length];
     quoteText.textContent = item?.text ?? t("每日一句尚未收錄。");
     quoteSource.textContent = item?.source ? `— ${item.source}` : '';
-    if (currentStyle === 'workspace') renderMonth();
+    if (isMonthStyle(currentStyle)) renderMonth();
   }
   return {
     refresh,
@@ -120,18 +123,30 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
     setWeekStart(value: 0 | 1) {
       if (weekStart === value) return;
       weekStart = value;
-      if (currentStyle === 'workspace') renderMonth();
+      if (isMonthStyle(currentStyle)) renderMonth();
     },
     setStyle(style: string) {
       if (currentStyle === style) return;
       currentStyle = style;
       widgets.forEach(({ element, anchor }) => anchor.after(element));
-      monthView.remove(); quote.remove(); selectionLabel.remove(); todayContext.remove();
-      quoteHeading.textContent = style === 'workspace' ? t("今日語錄") : t("每日一句");
+      monthView.remove(); quote.remove(); selectionBar.remove(); selectionLabel.remove(); contextTrigger.remove(); todayContext.remove();
+      todayContext.removeAttribute('role');
+      quoteHeading.textContent = isMonthStyle(style) ? t("今日語錄") : t("每日一句");
       quote.setAttribute('aria-label', quoteHeading.textContent);
-      shell.hidden = !['workspace', 'reading'].includes(style);
+      shell.hidden = !['workspace', 'frosted', 'reading'].includes(style);
+      bottom.hidden = shell.hidden;
+      if (style === 'frosted') {
+        shell.after(bottom);
+      } else {
+        shell.append(bottom);
+      }
       if (style === 'workspace') {
         sidebar.append(shortcuts); stage.append(search, monthView, history); rail.append(selectionLabel, calendar, todayContext, todos, quote);
+        renderMonth();
+      } else if (style === 'frosted') {
+        todayContext.setAttribute('role', 'tooltip');
+        selectionBar.append(selectionLabel, contextTrigger, todayContext);
+        sidebar.append(selectionBar, calendar, todos, quote); stage.append(search, monthView, history); bottom.append(shortcuts);
         renderMonth();
       } else if (style === 'reading') {
         sidebar.append(calendar); stage.append(quote, history, todos); bottom.append(search, shortcuts);
@@ -139,7 +154,7 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
         history.before(quote);
         if (style === 'traditional') calendar.after(todos);
       }
-      if (style !== 'workspace') { selected = ''; onSelect(); }
+      if (!isMonthStyle(style)) { selected = ''; onSelect(); }
       refresh();
     },
   };

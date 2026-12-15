@@ -125,9 +125,13 @@ async function savePreferences(
 }
 
 media.addEventListener('change', applyPreferences);
-for (const id of ['display-options', 'text-size', 'appearance', 'calendar-style', 'week-start', 'quote-category']) {
+for (const id of ['display-options', 'text-size', 'appearance', 'calendar-style', 'week-start']) {
   el(id).addEventListener('change', () => void savePreferences());
 }
+el('quote-category').addEventListener('change', () => {
+  el<HTMLInputElement>('show-quote').checked = true;
+  void savePreferences();
+});
 
 async function loadPreferences() {
   try {
