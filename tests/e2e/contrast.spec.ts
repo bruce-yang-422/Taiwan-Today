@@ -45,6 +45,9 @@ for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted',
       await audit(page, 'shortcut-dialog');
       await page.locator('[data-close="shortcut-dialog"]').click();
       await page.locator('#google-apps-toggle').click();
+      await page.locator('#google-apps-panel').evaluate(async panel => {
+        await Promise.all(panel.getAnimations().map(animation => animation.finished));
+      });
       await audit(page, 'google-apps');
     });
   }

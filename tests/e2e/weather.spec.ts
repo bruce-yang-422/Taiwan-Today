@@ -29,7 +29,7 @@ test('paper header, compact date details and two-day weather fit desktop and mob
   await page.goto('/newtab.html');
   await expect(page.locator('#weather-now-temperature')).toHaveText('26°C');
   await expect(page.locator('#weather-next-temperature')).toHaveText('22–27°C');
-  await expect(page.locator('#weather-rain')).toHaveText('降雨 40%');
+  await expect(page.locator('#weather-rain')).toHaveText('降水機率 40%');
   await expect(page.locator('#paper-weather select')).toHaveCount(0);
   await expect(page.locator('#weather-location-name')).toHaveText('臺北市 信義區');
   const options = await context.newPage();
@@ -52,13 +52,26 @@ test('paper header, compact date details and two-day weather fit desktop and mob
 
 test('Frosted Calendar shows today above air quality and tomorrow, with live readings and an offline fallback', async ({ page, context }) => {
   await prepare(page, 'frosted');
+  await page.emulateMedia({ colorScheme: 'light' });
   let isDay = 1;
   let rainCode = 61;
+  let probability: number | null = 40;
   let airOffline = false;
+  let includeTrend = true;
+  const temperatures = [20, 19, 19, 18, 18, 18, 19, 20, 22, 24, 25, 26, 26, 26, 25, 24, 23, 22, 22, 21, 21, 20, 20, 19];
   await context.route('https://api.open-meteo.com/**', route => {
     const data = forecast();
-    data.daily.weather_code[1] = rainCode;
-    return route.fulfill({ json: { ...data, current: { ...data.current, is_day: isDay } } });
+    expect(new URL(route.request().url()).searchParams.get('hourly')).toBe('temperature_2m');
+    return route.fulfill({ json: {
+      ...data,
+      current: { ...data.current, is_day: isDay },
+      daily: { ...data.daily, weather_code: [2, rainCode], precipitation_probability_max: [10, probability] },
+      hourly_units: includeTrend ? { temperature_2m: '°C' } : undefined,
+      hourly: includeTrend ? {
+        time: temperatures.map((_, hour) => `${data.daily.time[0]}T${String(hour).padStart(2, '0')}:00`),
+        temperature_2m: temperatures,
+      } : undefined,
+    } });
   });
   await context.route('https://air-quality-api.open-meteo.com/**', route => {
     const request = new URL(route.request().url());
@@ -72,11 +85,23 @@ test('Frosted Calendar shows today above air quality and tomorrow, with live rea
   const panel = page.getByRole('region', { name: '今日與明日天氣', exact: true });
   await expect(panel.locator('#weather-now-temperature')).toHaveText('26°C');
   await expect(panel.locator('#weather-next-temperature')).toHaveText('22–27°C');
+  await expect(panel.locator('#weather-now-condition')).toHaveText('多雲時晴');
+  await expect(panel.locator('#weather-next-condition')).toHaveText('有小雨');
   const today = panel.locator('article').filter({ hasText: '今日即時' });
+  const chart = today.getByRole('img', { name: '今日逐時氣溫，最低 18°C，最高 26°C' });
+  const marker = today.locator('#weather-temperature-marker');
+  await expect(chart).toBeVisible();
+  await expect(chart.locator('path')).toHaveAttribute('d', /^M.*L/);
+  await expect(marker).toBeVisible();
+  await expect(marker).toHaveCSS('background-color', 'rgb(200, 40, 32)');
   const tomorrow = panel.locator('article').filter({ hasText: '明日預報' });
   const environment = panel.locator('#weather-environment');
   await expect(environment.locator('#weather-uv-index')).toHaveText('2.4');
+  await expect(environment.locator('#weather-uv-level')).toHaveText('低量級');
+  await expect(environment.locator('#weather-uv-level')).toHaveAttribute('data-color', 'green');
   await expect(environment.locator('#weather-air-index')).toHaveText('62');
+  await expect(environment.locator('#weather-air-level')).toHaveText('普通');
+  await expect(environment.locator('#weather-air-level')).toHaveAttribute('data-color', 'yellow');
   await expect(panel.getByRole('link', { name: 'CAMS' })).toBeVisible();
   const todayIcon = today.locator('img');
   const tomorrowIcon = tomorrow.locator('img');
@@ -90,6 +115,8 @@ test('Frosted Calendar shows today above air quality and tomorrow, with live rea
     const calendarBox = (await month.boundingBox())!;
     const weatherBox = (await panel.boundingBox())!;
     const todayBox = (await today.boundingBox())!;
+    const trendBox = (await chart.boundingBox())!;
+    const markerBox = (await marker.boundingBox())!;
     const tomorrowBox = (await tomorrow.boundingBox())!;
     const environmentBox = (await environment.boundingBox())!;
     const historyBox = (await history.boundingBox())!;
@@ -101,6 +128,10 @@ test('Frosted Calendar shows today above air quality and tomorrow, with live rea
       expect(weatherBox.y).toBeGreaterThan(calendarBox.y + calendarBox.height);
     }
     expect(environmentBox.x).toBe(todayBox.x);
+    expect(trendBox.y).toBeGreaterThan((await today.locator('#weather-now-condition').boundingBox())!.y);
+    expect(trendBox.width).toBeGreaterThan(todayBox.width * .8);
+    expect(markerBox.width).toBe(7);
+    expect(markerBox.height).toBe(markerBox.width);
     expect(tomorrowBox.x).toBeGreaterThan(environmentBox.x + environmentBox.width);
     expect(tomorrowBox.y).toBe(environmentBox.y);
     expect(tomorrowBox.x + tomorrowBox.width).toBeCloseTo(todayBox.x + todayBox.width, 0);
@@ -109,28 +140,52 @@ test('Frosted Calendar shows today above air quality and tomorrow, with live rea
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
   }
 
+  const heightWithTrend = (await environment.boundingBox())!.height;
+  includeTrend = false;
+  await panel.getByRole('button', { name: '更新天氣' }).click();
+  await expect(chart).toBeHidden();
+  await expect(environment.locator('#weather-environment-status')).toBeEmpty();
+  expect((await environment.boundingBox())!.height).toBeCloseTo(heightWithTrend, 0);
+  expect((await tomorrow.boundingBox())!.height).toBeCloseTo(heightWithTrend, 0);
+  includeTrend = true;
+
   isDay = 0;
   rainCode = 63;
   airOffline = true;
   await panel.getByRole('button', { name: '更新天氣' }).click();
   await expect(todayIcon).toHaveAttribute('src', './icons/weather/partly-cloudy-night.svg');
   await expect(tomorrowIcon).toHaveAttribute('src', './icons/weather/rain.svg');
+  await expect(panel.locator('#weather-next-condition')).toHaveText('有中雨');
   await expect(environment.locator('#weather-environment-status')).toHaveText('顯示上次的環境資料');
   await expect(environment.locator('#weather-uv-index')).toHaveText('2.4');
   for (const icon of [todayIcon, tomorrowIcon]) {
     await expect.poll(() => icon.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
   }
+  rainCode = 51;
+  probability = 0;
+  await panel.getByRole('button', { name: '更新天氣' }).click();
+  await expect(panel.locator('#weather-next-condition')).toHaveText('有小毛毛雨');
+  await expect(panel.locator('#weather-rain')).toBeHidden();
+
+  rainCode = 82;
+  probability = null;
+  await panel.getByRole('button', { name: '更新天氣' }).click();
+  await expect(panel.locator('#weather-next-condition')).toHaveText('強陣雨');
+  await expect(panel.locator('#weather-rain')).toBeHidden();
 
   const options = await context.newPage();
   await options.goto('/options.html');
   await options.getByRole('radio', { name: '暗色', exact: true }).check();
   await expect(page.locator('html')).toHaveClass(/\bdark\b/);
+  await expect(marker).toHaveCSS('background-color', 'rgb(255, 105, 97)');
   await expect(tomorrow).toBeVisible();
   await options.locator('#calendar-style').selectOption('traditional');
   await expect(page.locator('.calendar #paper-weather')).toBeVisible();
   await expect(environment).toBeHidden();
+  await expect(chart).toBeHidden();
   await options.locator('#calendar-style').selectOption('frosted');
   await expect(page.locator('.frosted-overview #paper-weather')).toBeVisible();
+  await expect(chart).toBeVisible();
   await expect(today).toContainText('26°C');
 });
 
@@ -150,12 +205,15 @@ test('air readings retry a connection failure and identify an empty provider res
   await page.clock.fastForward(10_000);
   await expect(status).toHaveText('資料來源暫未提供讀值');
   await expect(page.locator('#weather-air-index')).toHaveText('—');
+  await expect(page.locator('#weather-air-level')).toBeHidden();
+  await expect(page.locator('#weather-uv-level')).toBeHidden();
   await expect(page.locator('#weather-now-temperature')).toHaveText('26°C');
   expect(airRequests).toBe(2);
 
   await page.getByRole('button', { name: '更新天氣' }).click();
   await expect(page.locator('#weather-uv-index')).toHaveText('0');
   await expect(page.locator('#weather-air-index')).toHaveText('45');
+  await expect(page.locator('#weather-air-level')).toHaveText('良好');
   await expect(status).toBeEmpty();
 });
 

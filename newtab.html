@@ -58,12 +58,27 @@
               <h2 id="weather-now-heading">今日即時</h2>
               <div class="weather-value"><img id="weather-now-icon" class="weather-icon" alt="" width="28" height="28"><strong id="weather-now-temperature"></strong></div>
               <p class="weather-condition" id="weather-now-condition"></p>
+              <figure id="weather-temperature-trend" class="weather-temperature-trend" hidden>
+                <div class="weather-temperature-plot">
+                  <svg id="weather-temperature-chart" viewBox="0 0 240 44" preserveAspectRatio="none" role="img" aria-label="今日氣溫走勢">
+                    <path id="weather-temperature-line" fill="none" />
+                  </svg>
+                  <span id="weather-temperature-marker" class="weather-temperature-marker" aria-hidden="true" hidden></span>
+                </div>
+                <figcaption aria-hidden="true"><span>00:00</span><span>今日氣溫走勢</span><span>23:00</span></figcaption>
+              </figure>
             </article>
             <article id="weather-environment" class="weather-environment" hidden>
               <h2>今日環境</h2>
               <dl>
-                <div><dt>紫外線指數</dt><dd id="weather-uv-index">—</dd></div>
-                <div><dt>空氣品質（US AQI）</dt><dd id="weather-air-index">—</dd></div>
+                <div>
+                  <dt>紫外線指數</dt>
+                  <dd><span id="weather-uv-index">—</span><span id="weather-uv-level" class="weather-index-level" hidden></span></dd>
+                </div>
+                <div>
+                  <dt>空氣品質（US AQI）</dt>
+                  <dd><span id="weather-air-index">—</span><span id="weather-air-level" class="weather-index-level" hidden></span></dd>
+                </div>
               </dl>
               <p id="weather-environment-status" role="status"></p>
             </article>
@@ -71,7 +86,7 @@
               <h2 id="weather-next-heading">明日預報</h2>
               <div class="weather-value"><img id="weather-next-icon" class="weather-icon" alt="" width="28" height="28"><strong id="weather-next-temperature"></strong></div>
               <p class="weather-condition" id="weather-next-condition"></p>
-              <p id="weather-rain"></p>
+              <p id="weather-rain" hidden></p>
             </article>
           </div>
           <p id="weather-status" class="weather-status" role="status" aria-live="polite">正在讀取天氣…</p>

@@ -45,6 +45,36 @@ test('Frosted Calendar header controls align with the calendar window across vie
   }
 });
 
+test('Frosted Calendar app menu receives clicks above the calendar and weather', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('preferences', JSON.stringify({ style: 'frosted', appearance: 'dark' })));
+  await page.goto('/newtab.html');
+  await expect(page.locator('html')).toHaveAttribute('data-style', 'frosted');
+  const toggle = page.getByRole('button', { name: 'Google 應用程式', exact: true });
+  const panel = page.getByRole('navigation', { name: 'Google 常用應用程式' });
+  const links = panel.getByRole('link');
+
+  for (const [width, height] of [[1920, 1080], [1920, 1200], [1280, 640], [360, 800]]) {
+    await test.step(`${width}×${height}`, async () => {
+      await page.setViewportSize({ width, height });
+      await page.evaluate(() => window.scrollTo(0, 0));
+      await toggle.click();
+      await expect(panel).toBeInViewport({ ratio: 1 });
+      for (const atEnd of [false, true]) {
+        await panel.evaluate((element, atEnd) => { element.scrollTop = atEnd ? element.scrollHeight : 0; }, atEnd);
+        const link = atEnd ? links.last() : links.first();
+        await expect.poll(() => link.evaluate(element => {
+          const { x, y, width, height } = element.getBoundingClientRect();
+          return element.contains(document.elementFromPoint(x + width / 2, y + height / 2));
+        })).toBe(true);
+      }
+      expect(await page.evaluate(() => window.scrollY)).toBe(0);
+      await page.keyboard.press('Escape');
+      await expect(panel).toBeHidden();
+      await expect(toggle).toBeFocused();
+    });
+  }
+});
+
 test('Google app order, visibility, bulk actions and reset persist and sync from settings', async ({ page, context }) => {
   await page.goto('/newtab.html');
   const other = await context.newPage();

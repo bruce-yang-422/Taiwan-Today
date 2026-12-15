@@ -17,6 +17,10 @@ export function initializeWeatherDisplay() {
   const panel = el('paper-weather');
   const status = el('weather-status');
   const refreshButton = el<HTMLButtonElement>('weather-refresh');
+  const trend = el('weather-temperature-trend');
+  const chart = trend.querySelector('svg')!;
+  const temperatureLine = chart.querySelector('path')!;
+  const temperatureMarker = el('weather-temperature-marker');
   const airQuality = initializeAirQualityDisplay();
   const forecastCards = panel.querySelectorAll<HTMLElement>('.weather-forecast');
   let location: WeatherLocation = defaultLocation;
@@ -30,6 +34,32 @@ export function initializeWeatherDisplay() {
   function schedule(delay = WEATHER_INTERVAL) {
     clearTimeout(timer);
     if (needsWeather() && !document.hidden) timer = setTimeout(() => void refresh(), Math.max(1000, delay));
+  }
+
+  function renderTemperatureTrend(temperatures: readonly (number | null)[], currentHour: number) {
+    const points = temperatures.flatMap((temperature, hour) => temperature === null ? [] : [{ hour, temperature }]);
+    trend.hidden = !points.some(({ hour }, index) => points[index - 1]?.hour === hour - 1);
+    if (trend.hidden) return;
+
+    const values = points.map(point => point.temperature);
+    const low = Math.min(...values), high = Math.max(...values);
+    const range = Math.max(2, high - low), midpoint = (low + high) / 2;
+    const { width, height } = chart.viewBox.baseVal;
+    const positions = points.map(({ hour, temperature }) => ({
+      hour,
+      x: 4 + hour * (width - 8) / 23,
+      y: height / 2 - (temperature - midpoint) * (height - 12) / range,
+    }));
+    const line = positions.map(({ hour, x, y }, index) =>
+      `${positions[index - 1]?.hour === hour - 1 ? 'L' : 'M'}${x.toFixed(2)} ${y.toFixed(2)}`).join(' ');
+    temperatureLine.setAttribute('d', line);
+    const marker = positions.find(point => point.hour === currentHour);
+    temperatureMarker.hidden = !marker;
+    if (marker) {
+      temperatureMarker.style.left = `${marker.x / width * 100}%`;
+      temperatureMarker.style.top = `${marker.y / height * 100}%`;
+    }
+    chart.setAttribute('aria-label', t('今日逐時氣溫，最低 {0}°C，最高 {1}°C', [Math.round(low), Math.round(high)]));
   }
 
   function render() {
@@ -54,7 +84,12 @@ export function initializeWeatherDisplay() {
     el('weather-next-temperature').textContent = `${Math.round(snapshot.tomorrow.minimum)}–${Math.round(snapshot.tomorrow.maximum)}°C`;
     el('weather-now-condition').textContent = t(current.name);
     el('weather-next-condition').textContent = t(tomorrow.name);
-    el('weather-rain').textContent = snapshot.tomorrow.rain === null ? '' : t('降雨 {0}%', [snapshot.tomorrow.rain]);
+    renderTemperatureTrend(showEnvironment && snapshot.date === currentDay ? snapshot.todayTemperatures : [], Number(snapshot.current.time.slice(11, 13)));
+    const probability = snapshot.tomorrow.maxPrecipitationProbability;
+    const rain = el('weather-rain');
+    const showProbability = probability !== null && probability > 0;
+    rain.hidden = !showProbability;
+    rain.textContent = showProbability ? t('降水機率 {0}%', [probability]) : '';
     el('weather-days').title = `${snapshot.date} / ${snapshot.tomorrow.date} · ${snapshot.timezone}`;
   }
 

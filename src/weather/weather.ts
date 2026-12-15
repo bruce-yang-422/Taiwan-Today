@@ -34,6 +34,7 @@ export function weatherUrl(location: WeatherLocation) {
   const { latitude, longitude } = coordinates(location);
   const params = new URLSearchParams({ latitude: String(latitude), longitude: String(longitude),
     current: 'temperature_2m,weather_code,is_day',
+    hourly: 'temperature_2m',
     daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max',
     forecast_days: '2', temperature_unit: 'celsius', timezone: location.kind === 'city' ? 'Asia/Taipei' : 'auto' });
   return `https://api.open-meteo.com/v1/forecast?${params}`;
@@ -42,45 +43,73 @@ export function weatherUrl(location: WeatherLocation) {
 export const conditions: Record<number, { name: string; icon: string; nightIcon?: string }> = {
   0: { name: '晴', icon: 'clear-day', nightIcon: 'clear-night' },
   1: { name: '晴時多雲', icon: 'mainly-clear-day', nightIcon: 'mainly-clear-night' },
-  2: { name: '多雲', icon: 'partly-cloudy-day', nightIcon: 'partly-cloudy-night' },
+  2: { name: '多雲時晴', icon: 'partly-cloudy-day', nightIcon: 'partly-cloudy-night' },
   3: { name: '陰', icon: 'overcast' },
-  45: { name: '霧', icon: 'fog' },
-  48: { name: '霧淞', icon: 'rime-fog' },
-  51: { name: '小毛毛雨', icon: 'drizzle' },
-  53: { name: '毛毛雨', icon: 'moderate-drizzle' },
-  55: { name: '強毛毛雨', icon: 'dense-drizzle' },
-  56: { name: '小凍毛毛雨', icon: 'light-freezing-drizzle' },
-  57: { name: '強凍毛毛雨', icon: 'dense-freezing-drizzle' },
-  61: { name: '小雨', icon: 'light-rain' },
-  63: { name: '中雨', icon: 'rain' },
-  65: { name: '大雨', icon: 'heavy-rain' },
-  66: { name: '小凍雨', icon: 'freezing-rain' },
-  67: { name: '強凍雨', icon: 'heavy-freezing-rain' },
-  71: { name: '小雪', icon: 'light-snow' },
-  73: { name: '中雪', icon: 'snow' },
-  75: { name: '大雪', icon: 'heavy-snow' },
-  77: { name: '雪粒', icon: 'snow-grains' },
-  80: { name: '小陣雨', icon: 'showers', nightIcon: 'showers-night' },
-  81: { name: '陣雨', icon: 'rain-showers', nightIcon: 'rain-showers-night' },
+  45: { name: '有霧', icon: 'fog' },
+  48: { name: '有霧伴霧淞', icon: 'rime-fog' },
+  51: { name: '有小毛毛雨', icon: 'drizzle' },
+  53: { name: '有毛毛雨', icon: 'moderate-drizzle' },
+  55: { name: '有強毛毛雨', icon: 'dense-drizzle' },
+  56: { name: '有小凍毛毛雨', icon: 'light-freezing-drizzle' },
+  57: { name: '有強凍毛毛雨', icon: 'dense-freezing-drizzle' },
+  61: { name: '有小雨', icon: 'light-rain' },
+  63: { name: '有中雨', icon: 'rain' },
+  65: { name: '有大雨', icon: 'heavy-rain' },
+  66: { name: '有小凍雨', icon: 'freezing-rain' },
+  67: { name: '有大凍雨', icon: 'heavy-freezing-rain' },
+  71: { name: '有小雪', icon: 'light-snow' },
+  73: { name: '有雪', icon: 'snow' },
+  75: { name: '有大雪', icon: 'heavy-snow' },
+  77: { name: '有雪粒', icon: 'snow-grains' },
+  80: { name: '短暫陣雨', icon: 'showers', nightIcon: 'showers-night' },
+  81: { name: '有陣雨', icon: 'rain-showers', nightIcon: 'rain-showers-night' },
   82: { name: '強陣雨', icon: 'violent-rain-showers', nightIcon: 'violent-rain-showers-night' },
-  85: { name: '小陣雪', icon: 'light-snow-showers' },
+  85: { name: '短暫陣雪', icon: 'light-snow-showers' },
   86: { name: '強陣雪', icon: 'heavy-snow-showers' },
-  95: { name: '雷雨', icon: 'thunderstorm' },
-  96: { name: '雷雨伴小冰雹', icon: 'hail' },
-  97: { name: '強雷雨', icon: 'heavy-thunderstorm' },
-  99: { name: '雷雨伴大冰雹', icon: 'heavy-hail' },
+  95: { name: '雷陣雨', icon: 'thunderstorm' },
+  96: { name: '雷陣雨伴小冰雹', icon: 'hail' },
+  97: { name: '大雷雨', icon: 'heavy-thunderstorm' },
+  99: { name: '大雷雨伴冰雹', icon: 'heavy-hail' },
 };
 
 export interface WeatherSnapshot {
   key: string; fetchedAt: number; timezone: string; date: string;
   current: { time: string; temperature: number; code: number; isDay: boolean };
-  tomorrow: { date: string; minimum: number; maximum: number; code: number; rain: number | null };
+  todayTemperatures: readonly (number | null)[];
+  tomorrow: { date: string; minimum: number; maximum: number; code: number; maxPrecipitationProbability: number | null };
 }
 export interface WeatherCache { key: string; fetchedAt: number; payload: unknown }
 export type AirQualitySnapshot = Pick<WeatherSnapshot, 'key' | 'fetchedAt' | 'timezone' | 'date'> & {
   uvIndex: number | null;
   aqi: number | null;
 };
+
+// Integer reporting bands from Taiwan CWA for UV and the US EPA for AQI.
+const indexLevels = {
+  uv: [
+    { max: 2, label: '低量級', color: 'green' },
+    { max: 5, label: '中量級', color: 'yellow' },
+    { max: 7, label: '高量級', color: 'orange' },
+    { max: 10, label: '過量級', color: 'red' },
+    { max: Infinity, label: '危險級', color: 'purple' },
+  ],
+  aqi: [
+    { max: 50, label: '良好', color: 'green' },
+    { max: 100, label: '普通', color: 'yellow' },
+    { max: 150, label: '對敏感族群不健康', color: 'orange' },
+    { max: 200, label: '對所有族群不健康', color: 'red' },
+    { max: 300, label: '非常不健康', color: 'purple' },
+    { max: Infinity, label: '危害', color: 'maroon' },
+  ],
+} as const;
+
+export function weatherIndexReading(kind: keyof typeof indexLevels, reading: number | null | undefined) {
+  if (!numeric(reading, 0, Number.MAX_SAFE_INTEGER)) return;
+  const rounded = Math.round(reading);
+  const { label, color } = indexLevels[kind].find(level => rounded <= level.max)!;
+  return { value: kind === 'uv' ? reading : rounded, label, color };
+}
+
 const numeric = (value: unknown, min: number, max: number): value is number => typeof value === 'number' && Number.isFinite(value) && value >= min && value <= max;
 const date = (value: unknown): value is string => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && new Date(`${value}T00:00:00Z`).toISOString().slice(0, 10) === value;
 export function localDate(timezone: string, now = Date.now()) {
@@ -99,11 +128,21 @@ export function parseWeather(cache: unknown, key: string): WeatherSnapshot | und
       || Date.parse(daily.time[1]) - Date.parse(daily.time[0]) !== 86400000) return;
     const minimum = daily.temperature_2m_min?.[1], maximum = daily.temperature_2m_max?.[1];
     if (!numeric(minimum, -100, 70) || !numeric(maximum, -100, 70) || minimum > maximum || !conditions[daily.weather_code?.[1]]) return;
-    const rain = daily.precipitation_probability_max?.[1];
-    if (rain !== null && !numeric(rain, 0, 100)) return;
-    return { key, fetchedAt: c.fetchedAt, timezone: p.timezone, date: daily.time[0],
+    const probability = daily.precipitation_probability_max?.[1];
+    if (probability !== null && !numeric(probability, 0, 100)) return;
+    const day = daily.time[0];
+    const todayTemperatures = Array<number | null>(24).fill(null);
+    if (p.hourly_units?.temperature_2m === '°C' && Array.isArray(p.hourly?.time) && Array.isArray(p.hourly?.temperature_2m)) {
+      for (const [index, time] of p.hourly.time.entries()) {
+        if (typeof time !== 'string' || !time.startsWith(`${day}T`)) continue;
+        const hour = Number(/^([01]\d|2[0-3]):00(?::00)?$/.exec(time.slice(11))?.[1]);
+        const temperature = p.hourly.temperature_2m[index];
+        if (Number.isInteger(hour) && numeric(temperature, -100, 70)) todayTemperatures[hour] = temperature;
+      }
+    }
+    return { key, fetchedAt: c.fetchedAt, timezone: p.timezone, date: day, todayTemperatures,
       current: { temperature: current.temperature_2m, code: current.weather_code, time: current.time, isDay: current.is_day === 1 },
-      tomorrow: { date: daily.time[1], minimum, maximum, code: daily.weather_code[1], rain } };
+      tomorrow: { date: daily.time[1], minimum, maximum, code: daily.weather_code[1], maxPrecipitationProbability: probability } };
   } catch { return; }
 }
 export function parseAirQuality(cache: unknown, key: string): AirQualitySnapshot | undefined {

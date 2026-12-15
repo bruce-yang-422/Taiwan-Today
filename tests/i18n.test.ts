@@ -9,6 +9,7 @@ import { errorMessage } from '../src/i18n/errors';
 import { dailyCalendar } from '../src/calendar/dailyCalendar';
 import { getPublicData } from '../src/data/publicData';
 import { websiteCategories } from '../src/shortcuts/websiteCatalog';
+import { conditions } from '../src/weather/weather';
 import { Solar } from 'lunar-typescript';
 
 afterEach(() => setLocale('zh-TW'));
@@ -63,6 +64,7 @@ describe('language selection and message safety', () => {
       }
     }
     for (const category of websiteCategories) expect(english, category.name).toHaveProperty(category.name);
+    for (const condition of Object.values(conditions)) expect(english, condition.name).toHaveProperty(condition.name);
   });
 });
 

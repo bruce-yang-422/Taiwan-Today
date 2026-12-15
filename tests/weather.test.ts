@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { readdirSync } from 'node:fs';
 import { calendarDate, calendarNoon, calendarTimezone, clockTimezone, defaultContext, setCalendarContext, setGpsTimezone } from '../src/calendar/context';
 import { dailyCalendar } from '../src/calendar/dailyCalendar';
-import { cities, conditions, coordinates, freshWeather, locationKey, parseAirQuality, parseLocation, parseWeather, WEATHER_INTERVAL, weatherUrl } from '../src/weather/weather';
+import { cities, conditions, coordinates, freshWeather, locationKey, parseAirQuality, parseLocation, parseWeather, WEATHER_INTERVAL, weatherIndexReading, weatherUrl } from '../src/weather/weather';
 
 afterEach(() => { setCalendarContext(defaultContext); setGpsTimezone(undefined); });
 const now = Date.parse('2026-10-20T08:00:00Z');
@@ -43,11 +43,25 @@ describe('weather data', () => {
     expect(url.origin).toBe('https://api.open-meteo.com');
     expect(url.searchParams.get('timezone')).toBe('auto');
     expect(url.searchParams.get('forecast_days')).toBe('2');
+    expect(url.searchParams.get('hourly')).toBe('temperature_2m');
+  });
+  it('places temperatures from the forecast location’s current day in their hourly slots', () => {
+    const base = payload();
+    const hourly = {
+      time: ['2026-10-19T23:00', '2026-10-20T00:00', '2026-10-20T01:00', '2026-10-20T08:00', '2026-10-20T23:00', '2026-10-21T00:00'],
+      temperature_2m: [50, 21, null, 24, 20, 60],
+    };
+    const data = { ...base, hourly, hourly_units: { temperature_2m: '°C' } };
+    const temperatures = parseWeather({ key: 'test', fetchedAt: now, payload: data }, 'test')!.todayTemperatures;
+    expect(temperatures).toHaveLength(24);
+    expect(temperatures.filter(value => value !== null)).toEqual([21, 24, 20]);
+    expect([temperatures[0], temperatures[1], temperatures[8], temperatures[23]]).toEqual([21, null, 24, 20]);
+    expect(parseWeather({ key: 'test', fetchedAt: now, payload: base }, 'test')!.todayTemperatures.every(value => value === null)).toBe(true);
   });
   it('rejects missing or invalid API data instead of presenting it as zero', () => {
     const key = locationKey({ kind: 'city', id: 'taipei' });
     const cache = () => ({ key, fetchedAt: now, payload: payload() });
-    expect(parseWeather(cache(), key)?.tomorrow.rain).toBe(40);
+    expect(parseWeather(cache(), key)?.tomorrow.maxPrecipitationProbability).toBe(40);
     for (const mutate of [
       (p: any) => p.current.temperature_2m = null,
       (p: any) => p.daily.temperature_2m_min[1] = null,
@@ -57,7 +71,6 @@ describe('weather data', () => {
       (p: any) => p.timezone = 'Invalid/Timezone',
       (p: any) => p.current_units.temperature_2m = '°F',
     ]) { const value = cache(); mutate(value.payload); expect(parseWeather(value, key)).toBeUndefined(); }
-    expect(conditions[99].name).toBe('雷雨伴大冰雹');
   });
   it('expires at ten minutes and at the forecast location midnight', () => {
     const key = 'test', value = parseWeather({ key, fetchedAt: now, payload: payload() }, key)!;
@@ -75,6 +88,16 @@ describe('weather data', () => {
     expect(parseAirQuality(cache, 'tokyo')).toBeUndefined();
     cache.payload.current.uv_index = -1;
     expect(parseAirQuality(cache, 'taipei')).toBeUndefined();
+  });
+  it('uses integer thresholds while preserving the decimal UV reading', () => {
+    expect([0.2, 2.49, 2.5, 5.49, 5.5, 7.5, 10.5].map(value => weatherIndexReading('uv', value)?.label))
+      .toEqual(['低量級', '低量級', '中量級', '中量級', '高量級', '過量級', '危險級']);
+    expect([0, 50, 51, 100, 101, 150, 151, 200, 201, 300, 301].map(value => weatherIndexReading('aqi', value)?.color))
+      .toEqual(['green', 'green', 'yellow', 'yellow', 'orange', 'orange', 'red', 'red', 'purple', 'purple', 'maroon']);
+    expect(weatherIndexReading('uv', 0.2)).toEqual({ value: 0.2, label: '低量級', color: 'green' });
+    expect(weatherIndexReading('aqi', 46)).toEqual({ value: 46, label: '良好', color: 'green' });
+    expect(weatherIndexReading('uv', null)).toBeUndefined();
+    expect(weatherIndexReading('aqi', NaN)).toBeUndefined();
   });
 });
 

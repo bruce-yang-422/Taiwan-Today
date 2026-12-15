@@ -151,7 +151,7 @@
   :root[data-text-size][data-style=workspace] .month-detail { line-height:1.4; }
   [data-style=workspace] .month-number { line-height:1.2; }
 }
-@media(min-width:1100px) and (max-height:850px) {
+@media(min-width:1100px) and (max-height:960px) {
   [data-style=workspace] header { height:52px; }
   [data-style=workspace] main { margin-top:6px; }
   [data-style=workspace] footer { padding-block:2px; }
@@ -189,7 +189,7 @@
   [data-style=classic] .history-source { margin-top:4px; }
   [data-style=classic] footer { padding-block:12px; }
 }
-@media(min-width:1100px) and (max-height:820px) {
+@media(min-width:1100px) and (max-height:960px) {
   [data-style=classic] header { padding-block:4px; }
   [data-style=classic] .eyebrow { margin-bottom:4px; }
   [data-style=classic] .day { font-size:80px; line-height:1; }
