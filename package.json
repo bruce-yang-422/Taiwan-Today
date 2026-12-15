@@ -1,10 +1,10 @@
 {
   "name": "taiwan_daily_chrome",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "main": "index.js",
   "scripts": {
     "prebuild": "npm run data:prepare-update",
-    "test": "vitest run tests/core.test.ts tests/i18n.test.ts tests/weather.test.ts",
+    "test": "vitest run tests/core.test.ts tests/i18n.test.ts tests/weather.test.ts tests/settingsBackup.test.ts",
     "dev": "vite --host 127.0.0.1 --open /newtab.html",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1",

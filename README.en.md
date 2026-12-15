@@ -6,7 +6,7 @@
 
 [Website](https://today.stack-base.com/) · [Chrome Web Store](https://chromewebstore.google.com/detail/adgohcafbfdmkkllmphehaeainhbeigp) · [Latest release](https://github.com/bruce-yang-422/Taiwan-Today/releases/latest) · [Privacy policy](https://today.stack-base.com/privacy.html)
 
-[v1.2.1 release notes (Traditional Chinese)](V1.2.1.md)
+[v1.2.2 release notes (Traditional Chinese)](V1.2.2.md)
 
 ## Why use Taiwan Today?
 
@@ -67,6 +67,7 @@ All six layouts adapt to different screen sizes and offer **System**, **Light**,
 
 - **Customize the new tab** by opening **Settings** in the upper-right corner. Use **Appearance**, **Content**, **Google apps**, **Data**, and **About** on the dedicated settings page (`options.html`) to access layout, theme, language, calendar mode, weather location, widget visibility, Google app order, and history source settings. Changes save immediately and sync to open new tabs.
 - **Import and back up personal events.** Fill out a [personal events template](templates/README.md), then choose the file under **Settings → Data → Import personal events** and review the preview. **Import & replace** replaces your entire personal event list. Public history is stored separately. Use **Export events backup** on the same page before switching devices or removing the extension.
+- **Back up and move your personalization.** Under **Settings → Data → Personalization backup**, select **Export settings backup** to save appearance, language, calendar context, weather location, displayed content, event sources, Google apps and shortcuts as JSON. You can also include today’s to-dos and personal events. On a new computer or after reinstalling, choose the file, review the preview, and select **Import & apply**.
 - **Update public data** through **Settings → Data**. Select **Update now** or turn on **Check daily when opening a new tab**, which is off by default. The first update prompts for access to `raw.githubusercontent.com`. The extension checks each download’s size, SHA-256 hash, and format before applying it. If an update fails, it keeps your existing data.
 
 ## Data and privacy

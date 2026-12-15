@@ -3,7 +3,7 @@ import { extensionStorage, readStorage, writeStorage } from '../shortcuts/storag
 
 type Todo = { id: string; text: string; done: boolean };
 const key = 'todos';
-function parse(value: unknown): Todo[] {
+export function parseTodos(value: unknown): Todo[] {
   if (value === undefined) return [];
   if (!Array.isArray(value) || value.some(item => !item || typeof item.id !== 'string' || typeof item.text !== 'string' || typeof item.done !== 'boolean')) {
     throw new Error('Invalid todos');
@@ -45,7 +45,7 @@ export async function initializeTodos() {
     try {
       // Serialize edits across new tabs so two additions do not overwrite each other.
       await navigator.locks.request('taiwan-today-todos', async () => {
-        const next = update(parse(await readStorage(key)));
+        const next = update(parseTodos(await readStorage(key)));
         await writeStorage(key, next);
         todos = next;
       });
@@ -63,7 +63,7 @@ export async function initializeTodos() {
     input.focus();
   });
   async function reload() {
-    try { todos = parse(await readStorage(key)); ready = true; error.textContent = ''; }
+    try { todos = parseTodos(await readStorage(key)); ready = true; error.textContent = ''; }
     catch { ready = false; error.textContent = t("待辦讀取失敗，請重新載入後再試。"); }
     render();
   }

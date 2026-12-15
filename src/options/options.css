@@ -506,14 +506,16 @@ button:disabled { opacity: .45; cursor: not-allowed; }
 .data-update-auto input { width: 17px; height: 17px; accent-color: var(--accent); }
 .options-actions-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 .options-actions-row + .options-field { margin-top: 16px; }
-#personal-history-preview {
+#personal-history-preview,
+#settings-backup-preview {
   margin: 12px 0 0;
   padding-left: 20px;
   font-size: var(--reading-small);
   display: grid;
   gap: 6px;
 }
-#personal-history-preview:empty { display: none; }
+#personal-history-preview:empty,
+#settings-backup-preview:empty { display: none; }
 
 /* About */
 .about-info {

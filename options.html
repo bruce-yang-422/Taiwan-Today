@@ -224,6 +224,26 @@
 
           <section class="options-panel" role="tabpanel" id="settings-panel-data" aria-labelledby="settings-tab-data" tabindex="0" hidden>
             <div class="options-card">
+              <div class="options-card-head">
+                <h2 id="settings-backup-heading">個人化設定備份</h2>
+              </div>
+              <p class="settings-note">將外觀、日曆情境、天氣地點、顯示內容、紀事來源、Google 應用程式、捷徑與語言匯出成 JSON；換電腦或重新安裝後匯入即可還原。不含天氣快取與公共資料。</p>
+              <label class="data-update-auto"><input id="settings-backup-personal" type="checkbox" />同時包含今日待辦與私人紀事</label>
+              <div class="options-actions-row">
+                <button id="settings-backup-export" class="options-secondary-button" type="button">匯出設定備份</button>
+              </div>
+              <div class="options-field">
+                <label for="settings-backup-file">選擇設定備份檔（JSON，最大 5 MB）</label>
+                <input id="settings-backup-file" type="file" accept=".json,application/json" />
+              </div>
+              <ul id="settings-backup-preview" aria-label="備份內容預覽"></ul>
+              <p id="settings-backup-status" class="settings-note" role="status" aria-live="polite">選取備份檔後會先列出內容，按下「匯入並套用」才會覆蓋目前設定。</p>
+              <div class="options-actions-row">
+                <button class="options-primary-button" id="settings-backup-import" type="button" disabled>匯入並套用</button>
+              </div>
+            </div>
+
+            <div class="options-card">
               <section class="data-update-settings" aria-labelledby="data-update-heading">
                 <h2 id="data-update-heading">公共資料更新</h2>
                 <p class="display-description">從 Taiwan-Today 的 GitHub 下載歷史、語錄、節日與年度日曆。只更新公共 JSON，不上傳或覆蓋私人紀事。</p>
