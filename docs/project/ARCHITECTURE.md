@@ -1,7 +1,7 @@
 # 台灣今日曆 技術架構與維護指南（ARCHITECTURE.md）
 
 > 對象：接手維護的工程師與未來的 AI Agent。
-> 本文內容皆依據 1.2.2 版（`manifest.json` / `package.json`）時的原始碼與設定檔整理。尚未實作的項目統一收在[第 6 節](#6-尚未實作與未來規劃另行標註)，不和現況混寫。
+> 本文內容皆依據 1.3.0 版（`manifest.json` / `package.json`）時的原始碼與設定檔整理。尚未實作的項目統一收在[第 6 節](#6-尚未實作與未來規劃另行標註)，不和現況混寫。
 > 若本文與程式碼不一致，以程式碼為準，並請順手更新本文。
 
 ---
@@ -305,7 +305,7 @@ flowchart TD
 
 ## 3. 擴充與修改指南（How to Extend）
 
-### 3.1 新增一種樣式主題（以 1.2.2 的 `linen` 為範本）
+### 3.1 新增一種樣式主題（以 1.3.0 的 `linen` 為範本）
 
 | 步驟 | 檔案 | 說明 |
 | --- | --- | --- |
@@ -316,7 +316,7 @@ flowchart TD
 | 5 | `public/art/` | 圖片素材（相對 dist 根目錄，以 `url('/art/...')` 引用），並在 `COPYRIGHT.md` 登錄來源與檔案計數。 |
 | 6 | `src/i18n/en.json`、`ja.json` | 樣式名稱與新文字的譯文。 |
 | 7 | `tests/e2e/*.spec.ts` | 共 12 支 spec 有寫死的樣式陣列：contrast、desktop-layout、display、readability、i18n、search、history-expansion、clock-presentation、weather 等。用 `grep -rn "'frosted'" tests/e2e` 找出來，全部補上新樣式。 |
-| 8 | 文件 | `README.md` / `README.en.md` 的樣式表與「N 種樣式」字樣、`docs/project/taiwan_daily_chrome_newtab_plan.md`、官網樣式區（`index.html`、`docs/site/images/<id>-{light,dark}.jpg`、`docs/site/home-translations.js`）。 |
+| 8 | 文件 | `README.md` / `README-en.md` 的樣式表與「N 種樣式」字樣、`docs/project/taiwan_daily_chrome_newtab_plan.md`、官網樣式區（`index.html`、`docs/site/images/<id>-{light,dark}.jpg`、`docs/site/home-translations.js`）。 |
 
 ### 3.2 新增一個偏好設定（布林開關或列舉）
 
@@ -467,7 +467,7 @@ flowchart TD
 | `manifest.json` | `version` |
 | `package.json`、`package-lock.json` | `version` |
 | `index.html` | JSON-LD `softwareVersion` |
-| `README.md`、`README.en.md` | 版本連結 |
+| `README.md`、`README-en.md` | 版本連結 |
 | `docs/project/taiwan_daily_chrome_newtab_plan.md` | 日期與版本 |
 | `VX.Y.Z.md` | 新增發布說明 |
 | `browser-extension/store-assets/` | 商店素材（`scripts/capture-store-assets.mjs`） |

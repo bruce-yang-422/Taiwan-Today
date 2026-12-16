@@ -9,8 +9,8 @@
 :root.dark[data-style=classic] { background:#1c2939; --ink:#e9e7e1; --accent:#c1ccd3; --paper:#2a2e31; --muted:#b9bdbd; --line:#4b5053; --soft:#373d40; }
 /* The 21:9 artwork fills each viewport without stretching. Narrower screens
    crop the sides; the night scene is aligned right to keep the moon visible. */
-[data-style=classic] body { background: url('/art/classic-light.png') center bottom / cover no-repeat fixed; min-height:100vh; }
-.dark[data-style=classic] body { background-image:url('/art/classic-dark.png'); background-position:right bottom; }
+[data-style=classic] body { background: url('/art/classic-light.webp') center bottom / cover no-repeat fixed; min-height:100vh; }
+.dark[data-style=classic] body { background-image:url('/art/classic-dark.webp'); background-position:right bottom; }
 /* Slightly translucent reading panels stop at the content edges. */
 [data-style=classic] :is(.history-section,main>.daily-quote,footer) { background:color-mix(in srgb,var(--paper) 75%,transparent); }
 [data-style=classic] footer { width:min(624px,calc(100% - 48px)); margin-inline:auto; }
@@ -42,10 +42,10 @@
 :root.dark[data-style=traditional] { background:#252729; --ink:#e6e3dd; --accent:#c1cbd2; --vermilion:#cfaca4; --paper:#333537; --muted:#bcc0c0; --line:#5c5f61; --soft:#404344; --paper-edge:#474949; }
 [data-style=traditional] header { border-bottom-color:var(--vermilion); }
 [data-style=traditional] body {
-  --calendar-scene:url('/art/traditional-light.png');
+  --calendar-scene:url('/art/traditional-light.webp');
   background:none; min-height:100vh; isolation:isolate;
 }
-.dark[data-style=traditional] body { --calendar-scene:url('/art/traditional-dark.png'); }
+.dark[data-style=traditional] body { --calendar-scene:url('/art/traditional-dark.webp'); }
 /* Keep the paper and controls in focus above a softly defocused scene.
    Overscan prevents the blur from exposing a halo at viewport edges. */
 [data-style=traditional] body::before {

@@ -9,7 +9,7 @@ export const copyrightTranslations = {
     language: 'Language',
     footerBrand: 'Taiwan Today · Copyright & Attributions',
     lead: 'The project source code is released under the ISC License, but copyrights and trademarks for third-party brand logos, Google service icons, and website favicons belong to their respective owners and are not covered by the ISC License.',
-    introHtml: 'This page catalogs <strong>156 SVG and image files</strong> (7 <code>.svg</code>, 71 <code>.png</code>, 44 <code>.ico</code>, 18 <code>.webp</code>, 16 <code>.jpg</code>) and <strong>12 inline UI SVGs</strong> used by Taiwan Today, along with their usage, sources, and rights. See <a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/COPYRIGHT.md" target="_blank" rel="noopener noreferrer">COPYRIGHT.md</a> for the Markdown version.',
+    introHtml: 'This page catalogs <strong>156 SVG and image files</strong> (7 <code>.svg</code>, 67 <code>.png</code>, 44 <code>.ico</code>, 22 <code>.webp</code>, 16 <code>.jpg</code>) and <strong>12 inline UI SVGs</strong> used by Taiwan Today, along with their usage, sources, and rights. See <a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/COPYRIGHT.md" target="_blank" rel="noopener noreferrer">COPYRIGHT.md</a> for the Markdown version.',
     h2: [
       '1. Asset overview',
       '2. Original brand icons & custom SVG',
@@ -33,7 +33,7 @@ export const copyrightTranslations = {
     ],
     sectionCopy: {
       own: 'These 4 icons were created for this project and are licensed under the <a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">ISC License</a>.',
-      art: 'The four vector <code>.svg</code> files and 12 inline SVGs were authored for this project under the <a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">ISC License</a>. The four raster <code>.png</code> theme backgrounds, two <code>.jpg</code> linen textures and two <code>.webp</code> calligraphy tagline images are bundled offline with the extension; rights remain with the project and original creators.',
+      art: 'The four vector <code>.svg</code> files and 12 inline SVGs were authored for this project under the <a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">ISC License</a>. The four raster <code>.webp</code> theme backgrounds, two <code>.jpg</code> linen textures and two <code>.webp</code> calligraphy tagline images are bundled offline with the extension; rights remain with the project and original creators.',
       screenshots: 'These 21 files include real screenshots and promotional tiles created with <code>scripts/capture-store-assets.mjs</code> using project backgrounds and brand icons. Screenshot composition copyright belongs to Bruce Yang; third-party names, logos, and favicons shown remain the property of their respective owners.',
       google1: 'These 41 icons were retrieved from official Google resources (verified September 21, 2026) and bundled offline to identify Google services in the apps menu and website catalog (see <a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/public/icons/google/SOURCES.md" target="_blank" rel="noopener noreferrer">public/icons/google/SOURCES.md</a>).',
       google2: '<strong>Trademark & rights notice:</strong> All Google product names, logos, and icons are the copyrights and trademarks of <strong>Google LLC</strong> and are not covered by the ISC License. Taiwan Today is an independent open-source project and is not affiliated with or endorsed by Google.',
@@ -46,11 +46,11 @@ export const copyrightTranslations = {
     summaryHeaders: ['Category', 'Files', 'Formats', 'Rights & license'],
     summaryRows: [
       ['Original brand & custom icons', '4', '2 PNG, 1 ICO, 1 SVG', 'Copyright © 2026 Bruce Yang · ISC License'],
-      ['Backgrounds & decorative artwork', '12', '4 SVG, 4 PNG, 2 JPG, 2 WebP', 'SVGs under ISC License; raster backgrounds & tagline art owned by project & creators'],
+      ['Backgrounds & decorative artwork', '12', '4 SVG, 2 JPG, 6 WebP', 'SVGs under ISC License; raster backgrounds & tagline art owned by project & creators'],
       ['Website & Chrome Web Store assets', '21', '14 JPG, 7 PNG', 'Screenshots by Bruce Yang; depicted third-party marks remain with owners'],
       ['Official Google service icons', '41', '2 SVG, 24 PNG, 15 WebP', 'Copyright & trademarks of Google LLC (excluded from ISC)'],
       ['Default & catalog website favicons', '78', '34 PNG, 43 ICO, 1 WebP', 'Copyright & trademarks of respective owners (excluded from ISC)'],
-      ['Total', '156', '7 SVG, 71 PNG, 44 ICO, 18 WebP, 16 JPG', 'Plus 12 inline UI SVGs in source code (ISC License)'],
+      ['Total', '156', '7 SVG, 67 PNG, 44 ICO, 22 WebP, 16 JPG', 'Plus 12 inline UI SVGs in source code (ISC License)'],
     ],
     assetHeaders: ['Item', 'File', 'Format', 'Rights / source'],
     linkOfficial: 'Official source ↗',
@@ -67,7 +67,7 @@ export const copyrightTranslations = {
     language: '言語',
     footerBrand: '台湾今日暦 · 著作権・出典表示',
     lead: '本プロジェクトのソースコードは ISC License で公開されていますが、第三者のブランド商標、Google サービスアイコン、各サイトの favicon の著作権および商標権は各権利者に帰属し、ISC License の対象外です。',
-    introHtml: 'このページでは、台湾今日暦で使用する <strong>156 個の SVG・画像ファイル</strong>（<code>.svg</code> 7、<code>.png</code> 71、<code>.ico</code> 44、<code>.webp</code> 18、<code>.jpg</code> 16）と <strong>12 箇所のインライン UI SVG</strong> の用途、出典、権利帰属をまとめています。Markdown 版は <a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/COPYRIGHT.md" target="_blank" rel="noopener noreferrer">COPYRIGHT.md</a> をご覧ください。',
+    introHtml: 'このページでは、台湾今日暦で使用する <strong>156 個の SVG・画像ファイル</strong>（<code>.svg</code> 7、<code>.png</code> 67、<code>.ico</code> 44、<code>.webp</code> 22、<code>.jpg</code> 16）と <strong>12 箇所のインライン UI SVG</strong> の用途、出典、権利帰属をまとめています。Markdown 版は <a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/COPYRIGHT.md" target="_blank" rel="noopener noreferrer">COPYRIGHT.md</a> をご覧ください。',
     h2: [
       '1. アセット概要',
       '2. オリジナルブランド・自作 SVG アイコン',
@@ -91,7 +91,7 @@ export const copyrightTranslations = {
     ],
     sectionCopy: {
       own: '以下の 4 つのアイコンは本プロジェクトのために制作され、<a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">ISC License</a> のもとで提供されます。',
-      art: '4 つのベクター <code>.svg</code> ファイルおよび 12 箇所のインライン SVG は本プロジェクトで制作され、<a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">ISC License</a> が適用されます。4 つのラスター <code>.png</code> テーマ背景、2 つの <code>.jpg</code> 麻布テクスチャ、2 つの <code>.webp</code> 書道タグライン画像は拡張機能に同梱されており、権利はプロジェクトおよび原制作者に帰属します。',
+      art: '4 つのベクター <code>.svg</code> ファイルおよび 12 箇所のインライン SVG は本プロジェクトで制作され、<a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">ISC License</a> が適用されます。4 つのラスター <code>.webp</code> テーマ背景、2 つの <code>.jpg</code> 麻布テクスチャ、2 つの <code>.webp</code> 書道タグライン画像は拡張機能に同梱されており、権利はプロジェクトおよび原制作者に帰属します。',
       screenshots: '以下の 21 ファイルは実機画面のキャプチャ、または <code>scripts/capture-store-assets.mjs</code> により生成されたストア素材です。構成・スクリーンショットの著作権は Bruce Yang に帰属しますが、画面内に表示される第三者の商標・アイコンの権利は各権利者に帰属します。',
       google1: '以下の 41 個のアイコンは Google 公式リソースから取得し（確認日：2026年9月21日）、オフライン表示用に同梱しています（出典一覧：<a href="https://github.com/bruce-yang-422/Taiwan-Today/blob/main/public/icons/google/SOURCES.md" target="_blank" rel="noopener noreferrer">public/icons/google/SOURCES.md</a>）。',
       google2: '<strong>商標・権利表示：</strong>すべての Google 製品名、ロゴ、アイコンの著作権および商標権は <strong>Google LLC</strong> に帰属し、ISC License の対象外です。本プロジェクトは独立したオープンソース拡張機能であり、Google の公式製品ではありません。',
@@ -104,11 +104,11 @@ export const copyrightTranslations = {
     summaryHeaders: ['分類', '件数', '形式', '権利・ライセンス'],
     summaryRows: [
       ['オリジナルブランド・自作アイコン', '4', 'PNG 2・ICO 1・SVG 1', 'Copyright © 2026 Bruce Yang · ISC License'],
-      ['背景画像・装飾アートワーク', '12', 'SVG 4・PNG 4・JPG 2・WebP 2', 'SVG は ISC License、ラスター背景・タグライン画像はプロジェクト・制作者に帰属'],
+      ['背景画像・装飾アートワーク', '12', 'SVG 4・JPG 2・WebP 6', 'SVG は ISC License、ラスター背景・タグライン画像はプロジェクト・制作者に帰属'],
       ['公式サイト・ストア用素材', '21', 'JPG 14・PNG 7', '画面著作権は Bruce Yang、表示される第三者商標は各権利者に帰属'],
       ['Google サービス公式アイコン', '41', 'SVG 2・PNG 24・WebP 15', '著作権・商標権は Google LLC に帰属（ISC 対象外）'],
       ['ショートカット・サイト favicon', '78', 'PNG 34・ICO 43・WebP 1', '著作権・商標権は各サイト権利者に帰属（ISC 対象外）'],
-      ['合計', '156', 'SVG 7・PNG 71・ICO 44・WebP 18・JPG 16', '別途ソースコード内にインライン UI SVG 12 箇所（ISC License）'],
+      ['合計', '156', 'SVG 7・PNG 67・ICO 44・WebP 22・JPG 16', '別途ソースコード内にインライン UI SVG 12 箇所（ISC License）'],
     ],
     assetHeaders: ['項目', 'ファイル', '形式', '権利・出典'],
     linkOfficial: '公式リソース ↗',

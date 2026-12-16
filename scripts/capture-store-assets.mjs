@@ -80,9 +80,9 @@ try {
     await context.close();
   }
 
-  const dataURL = async file => `data:image/png;base64,${(await readFile(file)).toString('base64')}`;
+  const dataURL = async file => `data:image/${path.extname(file) === '.webp' ? 'webp' : 'png'};base64,${(await readFile(file)).toString('base64')}`;
   const screenshot = await dataURL(path.join(output, 'screenshot-01-frosted-dark-1280x800.png'));
-  const art = await dataURL('public/art/classic-dark.png');
+  const art = await dataURL('public/art/classic-dark.webp');
   const icon = await dataURL('public/icons/taiwan-today.png');
   for (const [width, height, name] of [[440, 280, 'promo-small-440x280'], [1400, 560, 'promo-marquee-1400x560']]) {
     const small = width === 440;

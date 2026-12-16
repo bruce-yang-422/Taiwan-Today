@@ -6,7 +6,7 @@ export const homeTranslations = {
     '.hero .intro': ['See the date, lunar calendar, solar terms, and time at a glance. Keep a to-do list, open your favorite sites, and start the day with a quote or a moment from history.'],
     '.hero .actions a': ['Get Taiwan Today ↗', 'Explore the seven layouts'],
     '.hero .quiet': ['Chrome / Edge · No account required · Settings stay on your device'],
-    '.hero figcaption': ['Minimal Daily · Open the image to view it at full size'],
+    '.hero figcaption': ['Quiet Day · Open the image to view it at full size'],
     '#features article span': ['01 / Taiwanese calendar', '02 / Everyday tools', '03 / Daily reading'],
     '#features h2': ['Keep track of the dates that matter', 'Your everyday tools at hand', 'Find something new each day'],
     '#features p': [
@@ -17,7 +17,7 @@ export const homeTranslations = {
     '#styles-title': ['Seven layouts for your new tab'],
     '#styles .privacy': ['Seven layouts · Screenshots'],
     '.screenshot-controls button': ['Light theme', 'Dark theme'],
-    '.style-grid h3': ['Minimal Daily', 'Daily Grid', 'Paper Calendar', 'Monthly Journal', 'Frosted Calendar', 'Time Reader', 'Linen Days'],
+    '.style-grid h3': ['Quiet Day', 'Daily Grid', 'Paper Calendar', 'Monthly Journal', 'Frosted Calendar', 'Daily Reader', 'Linen Days'],
     '.style-grid p': ['A centered date with plenty of breathing room.', 'Rounded cards organize your day.', 'Paper tones and red borders recall a wall calendar.', 'Browse the month and select a date for solar terms and history.', 'See the month and temperature trend side by side, with shortcuts below.', 'A cover-like date with room for quotes and history.', 'Linen textures and open space, with solar terms and a vertical tagline.'],
     '#styles > .quiet': ['Screenshots captured on December 16, 2026. Select an image to view the full screenshot. Dates, events, and shortcuts vary by day and settings.'],
     '#install-title': ['Try it in your next tab'],

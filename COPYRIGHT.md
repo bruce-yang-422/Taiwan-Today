@@ -4,18 +4,18 @@
 
 本專案程式碼依 [ISC License](LICENSE.md) 授權釋出，但**第三方品牌商標、Google 服務圖示與各網站 Favicon 之著作權及商標權均屬各原權利人所有，不適用本專案的 ISC 授權**。
 
-本聲明完整盤點「台灣今日曆 Taiwan Today」使用的 **156 個 SVG 與圖片檔**（7 個 `.svg`、71 個 `.png`、44 個 `.ico`、18 個 `.webp`、16 個 `.jpg`）及 **12 處介面內嵌 SVG** 的用途、來源與權利歸屬。
+本聲明完整盤點「台灣今日曆 Taiwan Today」使用的 **156 個 SVG 與圖片檔**（7 個 `.svg`、67 個 `.png`、44 個 `.ico`、22 個 `.webp`、16 個 `.jpg`）及 **12 處介面內嵌 SVG** 的用途、來源與權利歸屬。
 
 ## 1. 資產總覽
 
 | 分類 | 數量 | 格式 | 權利與授權 |
 | --- | ---: | --- | --- |
 | 專案原創品牌與自製圖示 | 4 | 2 PNG、1 ICO、1 SVG | Copyright © 2026 Bruce Yang · ISC License |
-| 專案背景與裝飾圖像 | 12 | 4 SVG、4 PNG、2 JPG、2 WebP | SVG 採 ISC License；點陣背景與標語圖歸專案與原創作者所有 |
+| 專案背景與裝飾圖像 | 12 | 4 SVG、2 JPG、6 WebP | SVG 採 ISC License；點陣背景與標語圖歸專案與原創作者所有 |
 | 官網截圖與商店宣傳素材 | 21 | 14 JPG、7 PNG | 截圖與排版歸 Bruce Yang；圖中第三方商標仍歸各權利人 |
 | Google 服務官方圖示 | 41 | 2 SVG、24 PNG、15 WebP | 著作權與商標權屬 Google LLC（不適用 ISC 授權） |
 | 預設捷徑與常用網站 Favicon | 78 | 34 PNG、43 ICO、1 WebP | 著作權與商標權屬各網站權利人（不適用 ISC 授權） |
-| **合計** | **156** | **7 SVG、71 PNG、44 ICO、18 WebP、16 JPG** | 另含 12 處程式碼內嵌介面 SVG（ISC License） |
+| **合計** | **156** | **7 SVG、67 PNG、44 ICO、22 WebP、16 JPG** | 另含 12 處程式碼內嵌介面 SVG（ISC License） |
 
 ## 2. 專案原創品牌圖示與自製 SVG
 
@@ -30,7 +30,7 @@
 
 ## 3. 專案背景、裝飾圖像與介面內嵌 SVG
 
-四個向量 `.svg` 檔與 12 處內嵌 SVG 皆由本專案撰寫，依 [LICENSE.md](LICENSE.md) 授權；四個點陣 `.png` 主題背景圖、兩個 `.jpg` 亞麻底紋與兩個 `.webp` 書法標語圖隨擴充功能離線提供，權利歸專案與原創作者所有，未經授權請勿另作商業再散布。
+四個向量 `.svg` 檔與 12 處內嵌 SVG 皆由本專案撰寫，依 [LICENSE.md](LICENSE.md) 授權；四個點陣 `.webp` 主題背景圖、兩個 `.jpg` 亞麻底紋與兩個 `.webp` 書法標語圖隨擴充功能離線提供，權利歸專案與原創作者所有，未經授權請勿另作商業再散布。
 
 ### 3.1 背景與裝飾圖檔（12 個檔案）
 
@@ -40,10 +40,10 @@
 | 日常方格（暗色幾何細格背景） | `public/art/modern-dark.svg` | SVG | 專案原創 · ISC License |
 | 月序手帖與時光讀本（潮汐線條裝飾） | `public/art/tide.svg` | SVG | 專案原創 · ISC License |
 | 山景線條裝飾（保留素材） | `public/art/mountains.svg` | SVG | 專案原創 · ISC License |
-| 留白日常（亮色晨光山景背景） | `public/art/classic-light.png` | PNG | 專案隨附主題背景圖 |
-| 留白日常（暗色月夜山景背景） | `public/art/classic-dark.png` | PNG | 專案隨附主題背景圖 |
-| 歲月紙曆（亮色晨光花卉背景） | `public/art/traditional-light.png` | PNG | 專案隨附主題背景圖 |
-| 歲月紙曆（暗色暖燈花卉背景） | `public/art/traditional-dark.png` | PNG | 專案隨附主題背景圖 |
+| 留白日常（亮色晨光山景背景） | `public/art/classic-light.webp` | WebP | 專案隨附主題背景圖 |
+| 留白日常（暗色月夜山景背景） | `public/art/classic-dark.webp` | WebP | 專案隨附主題背景圖 |
+| 歲月紙曆（亮色晨光花卉背景） | `public/art/traditional-light.webp` | WebP | 專案隨附主題背景圖 |
+| 歲月紙曆（暗色暖燈花卉背景） | `public/art/traditional-dark.webp` | WebP | 專案隨附主題背景圖 |
 | 素箋閒日（亮色米白亞麻無縫平鋪細紋） | `public/art/linen-light-tile.jpg` | JPG | 專案隨附主題背景圖（萃取細紋、無縫處理） |
 | 素箋閒日（暗色炭灰亞麻無縫平鋪細紋） | `public/art/linen-dark-tile.jpg` | JPG | 專案隨附主題背景圖（萃取細紋、無縫處理） |
 | 素箋閒日（亮色書法直書標語與印章） | `public/art/linen-tagline-light.webp` | WebP | 以 Google Gemini 生成，專案隨附 |
