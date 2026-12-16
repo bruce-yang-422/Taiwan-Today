@@ -9,7 +9,7 @@ test('all styles reveal public history beyond three personal entries', async ({ 
   await page.goto('/newtab.html');
   const options = await context.newPage();
   await options.goto('/options.html');
-  for (const style of ['classic', 'modern', 'traditional', 'reading', 'workspace', 'frosted']) {
+  for (const style of ['classic', 'modern', 'traditional', 'reading', 'linen', 'workspace', 'frosted']) {
     await options.getByLabel('日曆樣式').selectOption(style);
     await expect(page.locator('html')).toHaveAttribute('data-style', style);
     await expect(page.locator('#history .history-card')).toHaveCount(3);

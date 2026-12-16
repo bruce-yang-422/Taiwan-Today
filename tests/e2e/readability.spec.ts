@@ -8,7 +8,7 @@ for (const scale of [1, 1.25, 1.5]) {
     await page.goto('/newtab.html');
     const options = await context.newPage();
     await options.goto('/options.html');
-    for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading']) {
+    for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading', 'linen']) {
       for (const size of ['standard', 'large']) {
         await options.locator('#calendar-style').selectOption(style);
         await expect(options.locator('#text-size')).toBeEnabled();

@@ -85,7 +85,8 @@ test('real screenshots switch themes and preserve their aspect ratio', async ({p
  await page.setViewportSize({width:1366,height:768});
  await page.goto('/');
  const screenshots = page.locator('[data-screenshot]');
- await expect(screenshots).toHaveCount(6);
+ await expect(screenshots).toHaveCount(7);
+ await expect(page.locator('[data-screenshot="frosted"]')).toHaveCount(1);
  for (const theme of ['dark', 'light']) {
   const button = page.locator(`[data-screenshot-theme="${theme}"]`);
   await button.click();
@@ -93,6 +94,7 @@ test('real screenshots switch themes and preserve their aspect ratio', async ({p
   for (const img of await screenshots.all()) {
    await img.scrollIntoViewIfNeeded();
    await expect(img).toHaveAttribute('src',new RegExp(`-${theme}\\.jpg$`));
+   await expect(img.locator('..')).toHaveAttribute('href', await img.getAttribute('src'));
    await expect.poll(() => img.evaluate(el => el.complete && el.naturalWidth === 1280)).toBe(true);
    expect(await img.evaluate(el => Math.abs(el.clientWidth / el.clientHeight - el.naturalWidth / el.naturalHeight))).toBeLessThan(.04);
    expect(await img.evaluate(el => el.clientWidth > el.parentElement.clientWidth)).toBe(true);

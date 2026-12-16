@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-const styles = ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading'];
+const styles = ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading', 'linen'];
 const viewports = [
   { width: 1920, height: 1200 },
   { width: 1920, height: 1080 },
@@ -61,7 +61,7 @@ for (const style of styles) {
       await expect(page.locator('#shortcuts .shortcut-catalog')).toBeEnabled();
 
       const monthView = style === 'frosted' || style === 'workspace';
-      const hasWeather = style === 'frosted' || style === 'traditional';
+      const hasWeather = true;
       if (monthView) await expect(page.locator('.month-grid > :is(.month-cell,.month-blank)')).toHaveCount(weeks * 7);
       if (hasWeather) await expect(page.locator('#weather-next-temperature')).toHaveText('17–22°C');
       if (style === 'frosted') {

@@ -34,6 +34,8 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
   const dateSection = calendar.querySelector<HTMLElement>('.calendar')!;
   const monthView = document.createElement('section'); monthView.id = 'month-view'; monthView.setAttribute('aria-label', t("月曆"));
   const overview = document.createElement('div'); overview.className = 'frosted-overview';
+  const workspaceTop = document.createElement('div'); workspaceTop.className = 'workspace-top';
+  const readingMasthead = document.createElement('div'); readingMasthead.className = 'reading-masthead';
   const toolbar = document.createElement('div'); toolbar.className = 'month-toolbar';
   const title = document.createElement('h2'); title.id = 'month-view-title'; title.setAttribute('aria-live', 'polite');
   const button = (text: string, label: string, action: () => void) => {
@@ -130,7 +132,7 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
       if (currentStyle === style) return;
       currentStyle = style;
       widgets.forEach(({ element, anchor }) => anchor.after(element));
-      overview.remove(); monthView.remove(); quote.remove(); selectionBar.remove(); selectionLabel.remove(); contextTrigger.remove(); todayContext.remove();
+      overview.remove(); workspaceTop.remove(); readingMasthead.remove(); monthView.remove(); quote.remove(); selectionBar.remove(); selectionLabel.remove(); contextTrigger.remove(); todayContext.remove();
       todayContext.removeAttribute('role');
       quoteHeading.textContent = isMonthStyle(style) ? t("今日語錄") : t("每日一句");
       quote.setAttribute('aria-label', quoteHeading.textContent);
@@ -142,7 +144,8 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
         shell.append(bottom);
       }
       if (style === 'workspace') {
-        sidebar.append(shortcuts); stage.append(search, monthView, history); rail.append(selectionLabel, calendar, todayContext, todos, quote);
+        workspaceTop.append(search, weather);
+        sidebar.append(shortcuts); stage.append(workspaceTop, monthView, history); rail.append(selectionLabel, calendar, todayContext, todos, quote);
         renderMonth();
       } else if (style === 'frosted') {
         todayContext.setAttribute('role', 'tooltip');
@@ -151,10 +154,14 @@ export function createConceptLayouts(onSelect: (date?: Date) => void) {
         sidebar.append(selectionBar, calendar, todos, quote); stage.append(search, overview, history); bottom.append(shortcuts);
         renderMonth();
       } else if (style === 'reading') {
-        sidebar.append(calendar); stage.append(quote, history, todos); bottom.append(search, shortcuts);
+        readingMasthead.append(quote, weather);
+        sidebar.append(calendar); stage.append(readingMasthead, history, todos); bottom.append(search, shortcuts);
       } else {
         history.before(quote);
         if (style === 'traditional') calendar.after(todos);
+        else if (style === 'classic') calendar.after(weather);
+        else if (style === 'modern') calendar.append(weather);
+        else if (style === 'linen') { calendar.after(weather); calendar.append(todos); }
       }
       if (!isMonthStyle(style)) { selected = ''; onSelect(); }
       refresh();

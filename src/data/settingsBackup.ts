@@ -2,6 +2,7 @@ import { parseContext } from '../calendar/context';
 import { parsePersonalHistory } from '../calendar/personalHistory';
 import { parsePreferences } from '../newtab/preferences';
 import { parseTodos } from '../newtab/todos';
+import { parseClassicPositions } from '../newtab/classicFloat';
 import { parseShortcuts } from '../shortcuts/shortcuts';
 import { parseLocation } from '../weather/weather';
 
@@ -10,7 +11,7 @@ export const BACKUP_KIND = 'settings';
 export const BACKUP_VERSION = 1;
 
 /** Personalization stored in chrome.storage.local. Caches and update timestamps are intentionally excluded. */
-export const settingKeys = ['preferences', 'language', 'calendarContext', 'weatherLocation', 'shortcuts', 'autoDataUpdate'] as const;
+export const settingKeys = ['preferences', 'language', 'calendarContext', 'weatherLocation', 'shortcuts', 'autoDataUpdate', 'classicWidgetPositions'] as const;
 /** Personal content, exported only on request. */
 export const personalKeys = ['todos', 'personalHistory'] as const;
 export type BackupKey = typeof settingKeys[number] | typeof personalKeys[number];
@@ -50,6 +51,10 @@ const validators: Record<BackupKey, (value: unknown) => unknown> = {
   autoDataUpdate: value => {
     if (typeof value !== 'boolean') throw new Error('自動更新設定格式錯誤。');
     return value;
+  },
+  classicWidgetPositions: value => {
+    if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('卡片位置格式錯誤。');
+    return parseClassicPositions(value);
   },
   todos: value => {
     try { return parseTodos(value); } catch { throw new Error('今日待辦格式錯誤。'); }

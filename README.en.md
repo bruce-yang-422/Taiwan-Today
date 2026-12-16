@@ -24,9 +24,9 @@ Taiwan Today shows what makes today significant, with search and website shortcu
 - Browse Taiwan’s official government office holidays and long weekends for 2026 and 2027.
 - See international observances and Taiwan’s elections and referendums. Country-specific entries show the country name. See [observances.json](data/observances.json) for the full list.
 
-### Six layouts and reading options
+### Seven layouts and reading options
 
-All six layouts adapt to different screen sizes and offer **System**, **Light**, and **Dark** themes and **Standard** and **Large** text sizes.
+All seven layouts adapt to different screen sizes and offer **System**, **Light**, and **Dark** themes and **Standard** and **Large** text sizes.
 
 | Layout | Features |
 | --- | --- |
@@ -36,12 +36,13 @@ All six layouts adapt to different screen sizes and offer **System**, **Light**,
 | **Monthly Journal** | Browse Gregorian and lunar dates month by month. Select a date to see its calendar details and historical events. |
 | **Frosted Calendar** | A translucent menu bar, a date widget sidebar, and a frosted Dock. The weather panel puts current conditions above UV, air quality, and tomorrow’s forecast. The panel moves below the month on narrow screens. |
 | **Daily Reader** | A date sidebar leaves room to focus on the daily quote and the historical timeline. |
+| **Linen Days** | A wabi-sabi layout with linen and sandstone textures and generous open space. The solar term and lunar date frame the day in vertical script, and the tagline hangs in the margin with a seal. Weather becomes a single ruled line and the clock a single ensō stroke. |
 
 ### Clock, time zones, and weather
 
 - **Analog and digital clocks** are available, and you can show or hide the analog clock’s second hand. Double-click the clock, or focus it and press `Enter` or `Space`, to enter full-screen presentation mode. Press `Esc` to exit.
 - **Three calendar modes** cover different stays. **In Taiwan** shows the Taiwan calendar. **Short trip** keeps it and lets you choose Taiwan time or the time at your weather location. **Living abroad** shows the local Gregorian date and clock using your device’s time zone or one you select.
-- **Today’s weather and tomorrow’s forecast** are available in **Paper Calendar** and **Frosted Calendar**. See current conditions and temperature, tomorrow’s high and low, and the chance of rain. The extension checks for updates every 10 minutes. Choose from 368 districts and townships across Taiwan’s 22 counties and cities, or enter coordinates for any location. The extension uses the location you choose, so it does not need browser location permission.
+- **Today’s weather and tomorrow’s forecast** are tailored to all seven layouts and can be toggled on or off in **Settings → Content** with automatic layout reflow. See current conditions and temperature, tomorrow’s high and low, and the chance of rain, while **Frosted Calendar** also adds a 24-hour temperature trend, UV index, and US AQI. The extension checks for updates every 10 minutes. Choose from 368 districts and townships across Taiwan’s 22 counties and cities, or enter coordinates for any location. The extension uses the location you choose, so it does not need browser location permission.
 
 ### On This Day and daily quotes
 

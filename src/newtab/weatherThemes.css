@@ -1,0 +1,899 @@
+/* Tailored weather module UI/UX for 留白日常 (classic), 日常方格 (modern),
+   月序手帖 (workspace), and 時光讀本 (reading). */
+
+/* Shared crisp refresh button interaction across all themed weather cards */
+:is([data-style=classic],[data-style=modern],[data-style=workspace],[data-style=reading]) #paper-weather[hidden],
+:is([data-style=classic],[data-style=modern],[data-style=workspace],[data-style=reading]) #paper-weather [hidden] {
+  display:none!important;
+}
+:is([data-style=classic],[data-style=modern],[data-style=workspace],[data-style=reading]) #paper-weather {
+  color:var(--ink);
+  min-width:0;
+}
+:is([data-style=classic],[data-style=modern],[data-style=workspace],[data-style=reading]) #paper-weather .weather-heading button {
+  display:inline-grid;
+  place-items:center;
+  width:28px;
+  height:28px;
+  padding:0;
+  flex:none;
+  font-size:16px;
+  line-height:1;
+  color:var(--accent);
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:999px;
+}
+:is([data-style=classic],[data-style=modern],[data-style=workspace],[data-style=reading]) #paper-weather .weather-heading button:hover:not(:disabled) {
+  background:var(--soft);
+  border-color:var(--accent);
+}
+:is([data-style=classic],[data-style=modern],[data-style=workspace],[data-style=reading]) #paper-weather .weather-rain-badge,
+:is([data-style=classic],[data-style=modern],[data-style=workspace],[data-style=reading]) #paper-weather #weather-rain {
+  color:var(--accent);
+}
+:is([data-style=classic],[data-style=modern],[data-style=workspace],[data-style=reading]) #paper-weather :is(.weather-status,.weather-source,.weather-coordinate) {
+  font-size:11px;
+  color:var(--muted);
+}
+
+/* ==========================================================================
+   1. 留白日常 (classic) — Quiet floating ivory card balancing the right note
+   ========================================================================== */
+[data-style=classic] main > #paper-weather {
+  margin:0 auto 16px;
+  padding:14px 16px;
+  background:color-mix(in srgb,var(--paper) 88%,transparent);
+  border:1px solid var(--line);
+  border-radius:3px;
+  box-shadow:-4px 5px 0 #7b828510;
+  text-align:left;
+}
+[data-style=classic] #paper-weather .weather-heading {
+  margin-bottom:10px;
+  padding-bottom:8px;
+  border-bottom:1px solid var(--line);
+}
+[data-style=classic] #paper-weather .weather-heading strong {
+  font-size:var(--reading-control,14px);
+  font-weight:600;
+  letter-spacing:.05em;
+  color:var(--accent);
+}
+[data-style=classic] #paper-weather .weather-days {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+}
+[data-style=classic] #paper-weather .weather-days article {
+  padding:0 8px 0 0;
+  text-align:left;
+}
+[data-style=classic] #paper-weather .weather-days article:first-child {
+  border-right:1px solid var(--line);
+}
+[data-style=classic] #paper-weather .weather-days article:last-child {
+  padding:0 0 0 4px;
+}
+[data-style=classic] #paper-weather .weather-days h2 {
+  font-size:11px;
+  letter-spacing:.12em;
+  color:var(--muted);
+  margin:0 0 6px;
+}
+[data-style=classic] #paper-weather .weather-value {
+  justify-content:flex-start;
+  gap:6px;
+}
+[data-style=classic] #paper-weather .weather-icon {
+  width:26px;
+  height:26px;
+}
+[data-style=classic] #paper-weather .weather-value strong {
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:21px;
+  font-weight:500;
+  letter-spacing:0;
+  color:var(--ink);
+}
+[data-style=classic] #paper-weather .weather-tomorrow .weather-value strong {
+  font-size:16px;
+}
+[data-style=classic] #paper-weather .weather-days p {
+  font-size:var(--reading-small,12px);
+  color:var(--muted);
+  margin:4px 0 0;
+}
+[data-style=classic] #paper-weather #weather-rain {
+  display:inline-block;
+  margin-top:5px;
+  padding:1px 7px;
+  border-radius:999px;
+  background:var(--soft);
+  color:var(--accent);
+  font-size:11px;
+}
+[data-style=classic] #paper-weather :is(.weather-status,.weather-source,.weather-coordinate) {
+  text-align:left;
+  margin-top:8px;
+}
+[data-style=classic] #paper-weather .weather-source {
+  margin-top:3px;
+}
+
+@media(min-width:1100px) {
+  [data-style=classic] body {
+    overflow-x:clip;
+  }
+  [data-style=classic] main > #paper-weather {
+    position:absolute;
+    top:28px;
+    left:calc(50% - min(760px,50vw - 40px));
+    width:clamp(220px,calc(50vw - 332px),264px);
+    margin:0;
+    z-index:3;
+    transform:translate3d(var(--float-x,0px),var(--float-y,0px),0);
+  }
+  [data-style=classic] .todo-note {
+    position:absolute;
+    top:84px;
+    bottom:auto;
+    right:max(40px,calc((100vw - 1520px)/2));
+    width:clamp(220px,calc(50vw - 332px),264px);
+    z-index:3;
+    transform:translate3d(var(--float-x,0px),var(--float-y,0px),0);
+  }
+  [data-style=classic] #paper-weather .weather-days {
+    grid-template-columns:minmax(0,1fr);
+    gap:0;
+  }
+  [data-style=classic] #paper-weather .weather-days article:first-child {
+    border-right:0;
+    border-bottom:1px solid var(--line);
+    padding:0 0 10px;
+  }
+  [data-style=classic] #paper-weather .weather-days article:last-child {
+    padding:10px 0 0;
+  }
+  [data-style=classic] #paper-weather .weather-forecast:where(:not([hidden])) {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    align-items:center;
+    column-gap:8px;
+  }
+  [data-style=classic] #paper-weather .weather-days h2 {
+    grid-column:1 / -1;
+    margin-bottom:4px;
+  }
+  [data-style=classic] #paper-weather .weather-condition {
+    margin:0;
+    text-align:right;
+  }
+  [data-style=classic] #paper-weather #weather-rain {
+    grid-column:1 / -1;
+    justify-self:start;
+    margin-top:4px;
+  }
+}
+@media(min-width:1100px) and (max-height:820px) {
+  [data-style=classic] main > #paper-weather {
+    top:12px;
+    padding:10px 12px;
+  }
+  [data-style=classic] .todo-note {
+    top:60px;
+  }
+  [data-style=classic] #paper-weather .weather-heading {
+    margin-bottom:6px;
+    padding-bottom:6px;
+  }
+  [data-style=classic] #paper-weather .weather-days article:first-child {
+    padding-bottom:6px;
+  }
+  [data-style=classic] #paper-weather .weather-days article:last-child {
+    padding-top:6px;
+  }
+  [data-style=classic] #paper-weather .weather-value strong {
+    font-size:18px;
+  }
+  [data-style=classic] #paper-weather .weather-tomorrow .weather-value strong {
+    font-size:15px;
+  }
+  [data-style=classic] #paper-weather .weather-icon {
+    width:22px;
+    height:22px;
+  }
+  [data-style=classic] #paper-weather :is(.weather-status,.weather-source) {
+    margin-top:4px;
+    font-size:10px;
+    line-height:1.35;
+  }
+}
+
+/* Classic draggable floating widgets & quick reset icon UI */
+.classic-drag-grip,
+.classic-reset-pos,
+.classic-layout-reset {
+  display:none;
+}
+@media(min-width:1100px) {
+  [data-style=classic] .classic-drag-grip {
+    display:inline-grid;
+    place-items:center;
+    flex:none;
+    width:18px;
+    height:18px;
+    color:var(--muted);
+    opacity:.7;
+    cursor:grab;
+  }
+  [data-style=classic] #paper-weather .weather-heading,
+  [data-style=classic] .todo-note summary {
+    cursor:grab;
+    user-select:none;
+    touch-action:none;
+  }
+  [data-style=classic] .todo-note summary {
+    display:flex;
+    align-items:center;
+    gap:6px;
+    list-style:none;
+  }
+  [data-style=classic] .todo-note summary::-webkit-details-marker {
+    display:none;
+  }
+  [data-style=classic] .todo-note summary::before {
+    content:'▸';
+    font-size:11px;
+    color:var(--muted);
+    flex:none;
+  }
+  [data-style=classic] .todo-note #todo-panel[open] > summary::before {
+    content:'▾';
+  }
+  [data-style=classic] .todo-note #todo-count {
+    float:none;
+    margin-left:auto;
+  }
+  [data-style=classic] :is(#paper-weather,.todo-note).is-dragging {
+    z-index:25;
+    box-shadow:0 16px 36px rgba(24,34,56,.22);
+  }
+  [data-style=classic] :is(#paper-weather,.todo-note).is-dragging :is(.weather-heading,summary,.classic-drag-grip) {
+    cursor:grabbing;
+  }
+  [data-style=classic] :is(#paper-weather,.todo-note).classic-resetting {
+    transition:transform .26s cubic-bezier(.22,1,.36,1);
+  }
+  [data-style=classic] .classic-reset-pos:not([hidden]) {
+    display:inline-grid;
+    place-items:center;
+    flex:none;
+    width:24px;
+    height:24px;
+    padding:0;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:var(--paper);
+    color:var(--accent);
+    cursor:pointer;
+  }
+  [data-style=classic] #paper-weather .weather-heading .classic-reset-pos:not([hidden]) {
+    width:28px;
+    height:28px;
+  }
+  [data-style=classic] .classic-reset-pos:hover,
+  [data-style=classic] .classic-layout-reset:hover {
+    background:var(--soft);
+    border-color:var(--accent);
+  }
+  [data-style=classic] .classic-layout-reset:not([hidden]) {
+    display:inline-grid;
+    place-items:center;
+    width:36px;
+    height:36px;
+    padding:0;
+    border:1px solid var(--line);
+    border-radius:50%;
+    background:color-mix(in srgb,var(--paper) 88%,transparent);
+    color:var(--accent);
+  }
+}
+
+/* ==========================================================================
+   2. 日常方格 (modern) — Fourth rounded mist-blue Bento tile in the top deck
+   ========================================================================== */
+[data-style=modern] #paper-weather {
+  margin:14px auto 0;
+  padding:14px 16px;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:18px;
+  box-shadow:0 5px 18px #485a7610;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  text-align:left;
+}
+[data-style=modern] #paper-weather[hidden] { display:none; }
+[data-style=modern] #paper-weather .weather-heading {
+  margin:0;
+}
+[data-style=modern] #paper-weather .weather-heading strong {
+  font-size:var(--reading-control,14px);
+  font-weight:650;
+  color:var(--ink);
+}
+[data-style=modern] #paper-weather .weather-days {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+}
+[data-style=modern] #paper-weather .weather-days article {
+  padding:10px;
+  border:0;
+  border-radius:14px;
+  background:var(--soft);
+  text-align:left;
+}
+[data-style=modern] #paper-weather .weather-days h2 {
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:.03em;
+  color:var(--muted);
+  margin:0 0 6px;
+}
+[data-style=modern] #paper-weather .weather-value {
+  justify-content:flex-start;
+  gap:6px;
+}
+[data-style=modern] #paper-weather .weather-icon {
+  width:28px;
+  height:28px;
+}
+[data-style=modern] #paper-weather .weather-value strong {
+  font-size:22px;
+  font-weight:700;
+  color:var(--ink);
+}
+[data-style=modern] #paper-weather .weather-tomorrow .weather-value strong {
+  font-size:16px;
+}
+[data-style=modern] #paper-weather .weather-days p {
+  font-size:var(--reading-small,12px);
+  color:var(--muted);
+  margin:4px 0 0;
+}
+[data-style=modern] #paper-weather #weather-rain {
+  display:inline-block;
+  margin-top:5px;
+  padding:2px 8px;
+  border-radius:999px;
+  background:var(--paper);
+  color:var(--accent);
+  font-size:11px;
+  font-weight:600;
+}
+[data-style=modern] #paper-weather :is(.weather-status,.weather-source,.weather-coordinate) {
+  margin:0;
+  text-align:left;
+  line-height:1.4;
+}
+[data-style=modern] #paper-weather .weather-status {
+  margin-top:auto;
+}
+
+@media(min-width:1100px) {
+  /* Promote top row from 3 Bento columns to 4 harmonious Bento columns */
+  [data-style=modern] .calendar-clock-group {
+    grid-template-columns:31% 17% 24% 25%;
+    column-gap:1%;
+  }
+  [data-style=modern] .calendar-clock-group .calendar {
+    padding-inline:20px;
+  }
+  [data-style=modern] .day {
+    font-size:116px;
+  }
+  [data-style=modern] .weekday {
+    font-size:23px;
+    padding-left:16px;
+  }
+  [data-style=modern] .lunar {
+    font-size:14px;
+    padding-left:16px;
+  }
+  [data-style=modern] .analog-clock {
+    width:min(100%,172px);
+    height:auto;
+  }
+  [data-style=modern] .digital-clock {
+    font-size:24px;
+  }
+  [data-style=modern] #paper-weather {
+    grid-column:3;
+    grid-row:1 / 3;
+    margin:0;
+    height:100%;
+    border-radius:22px;
+    padding:16px;
+  }
+  [data-style=modern] .todo-note {
+    width:min(calc((100vw - 96px)*.25),410px);
+  }
+}
+@media(min-width:1100px) and (max-height:1000px) {
+  [data-style=modern] .day {
+    font-size:84px;
+  }
+  [data-style=modern] .weekday {
+    font-size:19px;
+    padding:8px 0 0 12px;
+  }
+  [data-style=modern] .lunar {
+    font-size:13px;
+    padding:0 0 4px 12px;
+  }
+  [data-style=modern] .analog-clock {
+    width:min(100%,134px);
+    height:auto;
+  }
+  [data-style=modern] .digital-clock {
+    font-size:20px;
+  }
+  [data-style=modern] #paper-weather {
+    padding:12px 14px;
+    gap:6px;
+    border-radius:18px;
+  }
+  [data-style=modern] #paper-weather .weather-days {
+    gap:6px;
+  }
+  [data-style=modern] #paper-weather .weather-days article {
+    padding:8px;
+    border-radius:12px;
+  }
+  [data-style=modern] #paper-weather .weather-icon {
+    width:22px;
+    height:22px;
+  }
+  [data-style=modern] #paper-weather .weather-value strong {
+    font-size:18px;
+  }
+  [data-style=modern] #paper-weather .weather-tomorrow .weather-value strong {
+    font-size:14px;
+  }
+  [data-style=modern] #paper-weather :is(.weather-status,.weather-source) {
+    font-size:10px;
+    line-height:1.3;
+  }
+}
+
+/* ==========================================================================
+   3. 月序手帖 (workspace) — Olive stationery weather strip paired with search
+   ========================================================================== */
+[data-style=workspace] .workspace-top {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:12px;
+  align-items:center;
+}
+[data-style=workspace] #paper-weather {
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr);
+  align-items:center;
+  gap:3px 12px;
+  padding:8px 14px;
+  background:var(--soft);
+  border:1px solid var(--line);
+  border-radius:10px;
+  text-align:left;
+}
+[data-style=workspace] #paper-weather .weather-heading {
+  grid-column:1;
+  grid-row:1;
+  margin:0;
+  gap:6px;
+}
+[data-style=workspace] #paper-weather .weather-heading strong {
+  font-family:var(--serif);
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:.04em;
+  color:var(--accent);
+  white-space:nowrap;
+}
+[data-style=workspace] #paper-weather .weather-coordinate {
+  grid-column:1;
+  margin:0;
+  text-align:left;
+}
+[data-style=workspace] #paper-weather .weather-days {
+  grid-column:2;
+  grid-row:1 / 3;
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  gap:12px;
+  flex-wrap:wrap;
+}
+[data-style=workspace] #paper-weather .weather-days article:not([hidden]) {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:0;
+  border:0;
+  text-align:left;
+}
+[data-style=workspace] #paper-weather .weather-days .weather-tomorrow:not([hidden]) {
+  padding-left:12px;
+  border-left:1px solid var(--line);
+}
+[data-style=workspace] #paper-weather .weather-days h2 {
+  margin:0;
+  font-size:11px;
+  letter-spacing:.04em;
+  color:var(--muted);
+  white-space:nowrap;
+}
+[data-style=workspace] #paper-weather .weather-value {
+  gap:4px;
+  flex-wrap:nowrap;
+}
+[data-style=workspace] #paper-weather .weather-icon {
+  width:22px;
+  height:22px;
+}
+[data-style=workspace] #paper-weather .weather-value strong {
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:16px;
+  font-weight:600;
+  color:var(--ink);
+}
+[data-style=workspace] #paper-weather .weather-tomorrow .weather-value strong {
+  font-size:14px;
+}
+[data-style=workspace] #paper-weather .weather-days p {
+  margin:0;
+  font-size:11px;
+  color:var(--muted);
+  white-space:nowrap;
+}
+[data-style=workspace] #paper-weather #weather-rain {
+  padding:1px 6px;
+  border-radius:999px;
+  background:var(--paper);
+  color:var(--accent);
+  font-weight:500;
+}
+[data-style=workspace] #paper-weather .weather-status,
+[data-style=workspace] #paper-weather .weather-source {
+  grid-column:1;
+  margin:0;
+  text-align:left;
+  font-size:10px;
+  line-height:1.35;
+}
+[data-style=workspace] #paper-weather .weather-source {
+  grid-column:1 / -1;
+}
+
+@media(min-width:1100px) {
+  [data-style=workspace] .workspace-top {
+    grid-template-columns:minmax(220px,1fr) auto;
+    gap:12px;
+  }
+  [data-style=workspace] .workspace-top .search {
+    padding-block:10px;
+  }
+}
+@media(min-width:1100px) and (max-height:850px) {
+  [data-style=workspace] .workspace-top .search {
+    padding-block:6px;
+  }
+  [data-style=workspace] #paper-weather {
+    padding:4px 10px;
+    gap:1px 10px;
+  }
+  [data-style=workspace] #paper-weather .weather-heading button {
+    width:22px;
+    height:22px;
+    font-size:13px;
+  }
+  [data-style=workspace] #paper-weather .weather-days {
+    gap:8px;
+  }
+  [data-style=workspace] #paper-weather .weather-days .weather-tomorrow:not([hidden]) {
+    padding-left:8px;
+  }
+  [data-style=workspace] #paper-weather .weather-condition {
+    display:none;
+  }
+  [data-style=workspace] #paper-weather :is(.weather-status,.weather-source) {
+    font-size:9px;
+    line-height:1.2;
+  }
+}
+@media(min-width:1100px) and (max-height:700px) {
+  [data-style=workspace] .month-cell,
+  [data-style=workspace] .month-blank {
+    min-height:44px;
+    padding-block:2px;
+  }
+}
+@media(max-width:699px) {
+  [data-style=workspace] #paper-weather {
+    grid-template-columns:minmax(0,1fr);
+    gap:8px;
+  }
+  [data-style=workspace] #paper-weather .weather-days {
+    grid-column:1;
+    grid-row:auto;
+    justify-content:flex-start;
+  }
+  [data-style=workspace] #paper-weather .weather-days article:last-child {
+    padding-left:0;
+    border-left:0;
+  }
+}
+
+/* ==========================================================================
+   4. 時光讀本 (reading) — Broadsheet editorial weather column beside quote
+   ========================================================================== */
+[data-style=reading] .reading-masthead {
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  padding-bottom:14px;
+  border-bottom:1px solid var(--line);
+}
+[data-style=reading] .reading-masthead .daily-quote {
+  padding:0;
+  border-bottom:0;
+}
+[data-style=reading] #paper-weather {
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  padding:10px 14px;
+  background:var(--soft);
+  border-radius:4px;
+  text-align:left;
+}
+[data-style=reading] #paper-weather[hidden] { display:none; }
+[data-style=reading] #paper-weather .weather-heading {
+  margin:0;
+}
+[data-style=reading] #paper-weather .weather-heading strong {
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.12em;
+  color:var(--accent);
+}
+[data-style=reading] #paper-weather .weather-days {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+}
+[data-style=reading] #paper-weather .weather-days article {
+  padding:0;
+  border:0;
+  text-align:left;
+}
+[data-style=reading] #paper-weather .weather-days article:last-child {
+  padding-left:10px;
+  border-left:1px solid var(--line);
+}
+[data-style=reading] #paper-weather .weather-days h2 {
+  font-size:11px;
+  letter-spacing:.12em;
+  color:var(--muted);
+  margin:0 0 4px;
+}
+[data-style=reading] #paper-weather .weather-value {
+  justify-content:flex-start;
+  gap:6px;
+}
+[data-style=reading] #paper-weather .weather-icon {
+  width:24px;
+  height:24px;
+}
+[data-style=reading] #paper-weather .weather-value strong {
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:20px;
+  font-weight:500;
+  color:var(--ink);
+}
+[data-style=reading] #paper-weather .weather-tomorrow .weather-value strong {
+  font-size:15px;
+}
+[data-style=reading] #paper-weather .weather-days p {
+  margin:3px 0 0;
+  font-size:12px;
+  color:var(--muted);
+}
+[data-style=reading] #paper-weather #weather-rain {
+  color:var(--accent);
+  font-weight:500;
+}
+[data-style=reading] #paper-weather :is(.weather-status,.weather-source,.weather-coordinate) {
+  margin:0;
+  text-align:left;
+  font-size:10px;
+  line-height:1.4;
+}
+
+@media(min-width:1100px) {
+  [data-style=reading] .reading-masthead {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(248px,296px);
+    align-items:center;
+    gap:24px;
+    padding-bottom:14px;
+  }
+  [data-style=reading] .reading-masthead:has(.daily-quote[hidden]) {
+    grid-template-columns:minmax(0,1fr);
+  }
+  [data-style=reading] .reading-masthead .daily-quote:not([hidden]) + #paper-weather {
+    background:transparent;
+    border-radius:0;
+    border-left:1px solid var(--line);
+    padding:2px 0 2px 22px;
+  }
+}
+@media(min-width:1100px) and (max-height:1000px) {
+  [data-style=reading] .reading-masthead {
+    padding-bottom:6px;
+    gap:14px;
+  }
+  [data-style=reading] .reading-masthead .daily-quote:not([hidden]) + #paper-weather {
+    padding-block:0;
+  }
+  [data-style=reading] #paper-weather {
+    gap:2px;
+  }
+  [data-style=reading] #paper-weather .weather-heading button {
+    width:22px;
+    height:22px;
+    font-size:13px;
+  }
+  [data-style=reading] #paper-weather .weather-days h2 {
+    margin-bottom:2px;
+  }
+  [data-style=reading] #paper-weather .weather-value strong {
+    font-size:16px;
+    line-height:1.2;
+  }
+  [data-style=reading] #paper-weather .weather-tomorrow .weather-value strong {
+    font-size:13px;
+  }
+  [data-style=reading] #paper-weather .weather-icon {
+    width:18px;
+    height:18px;
+  }
+  [data-style=reading] #paper-weather .weather-days p {
+    margin-top:1px;
+    font-size:11px;
+    line-height:1.25;
+  }
+  [data-style=reading] #paper-weather :is(.weather-status,.weather-source) {
+    font-size:9px;
+    line-height:1.2;
+  }
+}
+
+/* ==========================================================================
+   Weather-hidden visual layout adjustments across all six themes
+   ========================================================================== */
+:root[data-show-weather=false] #paper-weather {
+  display:none!important;
+}
+
+/* 1. 留白日常 (classic): clean centered hero without weather card */
+:root[data-show-weather=false][data-style=classic] main > #paper-weather {
+  margin:0;
+}
+
+/* 2. 日常方格 (modern): restore balanced 3-column Bento top deck */
+@media(min-width:1100px) {
+  :root[data-show-weather=false][data-style=modern] .calendar-clock-group {
+    grid-template-columns:38% 22% 38%;
+    column-gap:1%;
+  }
+  :root[data-show-weather=false][data-style=modern] .calendar-clock-group .calendar {
+    padding-inline:26px;
+  }
+  :root[data-show-weather=false][data-style=modern] .day {
+    font-size:140px;
+  }
+  :root[data-show-weather=false][data-style=modern] .weekday {
+    font-size:27px;
+    padding-left:22px;
+  }
+  :root[data-show-weather=false][data-style=modern] .lunar {
+    font-size:16px;
+    padding-left:22px;
+  }
+  :root[data-show-weather=false][data-style=modern] .analog-clock {
+    width:222px;
+    height:222px;
+  }
+  :root[data-show-weather=false][data-style=modern] .digital-clock {
+    font-size:29px;
+  }
+  :root[data-show-weather=false][data-style=modern] .todo-note {
+    width:min(calc((100vw - 96px)*.38),623.2px);
+  }
+}
+@media(min-width:1100px) and (min-height:1001px) {
+  :root[data-show-weather=false][data-style=modern] .day {
+    font-size:112px;
+  }
+  :root[data-show-weather=false][data-style=modern] .analog-clock {
+    width:180px;
+    height:180px;
+  }
+}
+@media(min-width:1100px) and (max-height:1000px) {
+  :root[data-show-weather=false][data-style=modern] .day {
+    font-size:88px;
+  }
+  :root[data-show-weather=false][data-style=modern] .weekday {
+    font-size:21px;
+    padding:10px 0 0 14px;
+  }
+  :root[data-show-weather=false][data-style=modern] .lunar {
+    font-size:14px;
+    padding:0 0 6px 14px;
+  }
+  :root[data-show-weather=false][data-style=modern] .analog-clock {
+    width:150px;
+    height:150px;
+  }
+  :root[data-show-weather=false][data-style=modern] .digital-clock {
+    font-size:23px;
+  }
+}
+
+/* 3. 歲月紙曆 (traditional): re-balance printed sheet rows & give solar term a clean rule */
+:root[data-show-weather=false][data-style=traditional] .calendar-clock-group .calendar {
+  grid-template-rows:auto minmax(0,1fr) auto auto auto 0 auto;
+}
+:root[data-show-weather=false][data-style=traditional] .day {
+  align-self:center;
+}
+:root[data-show-weather=false][data-style=traditional] .season {
+  border-top:1px solid var(--line);
+  margin-top:14px;
+  padding-top:12px;
+}
+:root[data-show-weather=false][data-calendar-mode=international][data-style=traditional] .calendar-clock-group .calendar {
+  grid-template-rows:auto minmax(0,1fr) auto 0 0 0 0;
+}
+
+/* 4. 月序手帖 (workspace): expand search bar to full stage width */
+:root[data-show-weather=false][data-style=workspace] .workspace-top {
+  grid-template-columns:minmax(0,1fr);
+}
+:root[data-show-weather=false][data-style=workspace] .workspace-top .search {
+  padding-block:12px;
+}
+@media(min-width:1100px) and (max-height:850px) {
+  :root[data-show-weather=false][data-style=workspace] .workspace-top .search {
+    padding-block:10px;
+  }
+}
+
+/* 5. 澄窗月曆 (frosted): expand monthly calendar cleanly across full stage width */
+:root[data-show-weather=false][data-style=frosted] .frosted-overview {
+  grid-template-columns:minmax(0,1fr);
+}
+
+/* 6. 時光讀本 (reading): expand daily quote across full masthead; hide empty masthead */
+:root[data-show-weather=false][data-style=reading] .reading-masthead {
+  grid-template-columns:minmax(0,1fr);
+}
+[data-style=reading] .reading-masthead:not(:has(> :not([hidden]))) {
+  display:none;
+}
+

@@ -239,8 +239,16 @@ test('weather refreshes after ten minutes, shares cache, persists cities and kee
   offline = true; await page.locator('#weather-refresh').click();
   await expect(page.locator('#weather-status')).toContainText('更新失敗');
   await expect(page.locator('#weather-now-temperature')).toHaveText('26°C');
-  await options.locator('#calendar-style').selectOption('modern');
-  await expect(page.locator('html')).toHaveAttribute('data-style', 'modern');
+  for (const style of ['classic', 'modern', 'workspace', 'reading', 'linen']) {
+    await options.locator('#calendar-style').selectOption(style);
+    await expect(page.locator('html')).toHaveAttribute('data-style', style);
+    await expect(page.locator('#paper-weather')).toBeVisible();
+    await expect(page.locator('#weather-now-temperature')).toHaveText('26°C');
+    await expect(page.locator('#weather-environment')).toBeHidden();
+  }
+  await options.getByRole('tab', { name: '內容', exact: true }).click();
+  await options.locator('#show-weather').uncheck();
+  await expect(page.locator('#paper-weather')).toBeHidden();
   const before = requests;
   await page.clock.fastForward(20 * 60 * 1000);
   expect(requests).toBe(before);

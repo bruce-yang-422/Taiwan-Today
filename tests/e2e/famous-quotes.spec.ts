@@ -75,7 +75,7 @@ for (const category of ['famous', 'sheng-yen', 'classics', 'literature', 'bible'
     await options.locator('#settings-tab-content').click();
     await expect(options.locator('#quote-category')).toHaveValue(category);
     await options.locator('#settings-tab-appearance').click();
-    for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading']) {
+    for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading', 'linen']) {
       await options.locator('#calendar-style').selectOption(style);
       await expect(page.locator('html')).toHaveAttribute('data-style', style);
       await expect(quote).toBeVisible();

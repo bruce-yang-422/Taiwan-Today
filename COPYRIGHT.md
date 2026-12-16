@@ -1,21 +1,21 @@
 # SVG 與圖片版權及來源聲明
 
-最後更新：2026 年 12 月 15 日 · 維護者：Bruce Yang · 網頁版：[copyright.html](copyright.html)（[today.stack-base.com/copyright.html](https://today.stack-base.com/copyright.html)）
+最後更新：2026 年 12 月 16 日 · 維護者：Bruce Yang · 網頁版：[copyright.html](copyright.html)（[today.stack-base.com/copyright.html](https://today.stack-base.com/copyright.html)）
 
 本專案程式碼依 [ISC License](LICENSE.md) 授權釋出，但**第三方品牌商標、Google 服務圖示與各網站 Favicon 之著作權及商標權均屬各原權利人所有，不適用本專案的 ISC 授權**。
 
-本聲明完整盤點「台灣今日曆 Taiwan Today」儲存庫中全部 **148 個 SVG 與圖片檔**（7 個 `.svg`、71 個 `.png`、44 個 `.ico`、16 個 `.webp`、10 個 `.jpg`）及 **12 處介面內嵌 SVG** 的用途、來源與權利歸屬。
+本聲明完整盤點「台灣今日曆 Taiwan Today」使用的 **156 個 SVG 與圖片檔**（7 個 `.svg`、71 個 `.png`、44 個 `.ico`、18 個 `.webp`、16 個 `.jpg`）及 **12 處介面內嵌 SVG** 的用途、來源與權利歸屬。
 
 ## 1. 資產總覽
 
 | 分類 | 數量 | 格式 | 權利與授權 |
 | --- | ---: | --- | --- |
 | 專案原創品牌與自製圖示 | 4 | 2 PNG、1 ICO、1 SVG | Copyright © 2026 Bruce Yang · ISC License |
-| 專案背景與裝飾圖像 | 8 | 4 SVG、4 PNG | SVG 採 ISC License；PNG 背景圖歸專案與原創作者所有 |
-| 官網截圖與商店宣傳素材 | 17 | 10 JPG、7 PNG | 截圖與排版歸 Bruce Yang；圖中第三方商標仍歸各權利人 |
+| 專案背景與裝飾圖像 | 12 | 4 SVG、4 PNG、2 JPG、2 WebP | SVG 採 ISC License；點陣背景與標語圖歸專案與原創作者所有 |
+| 官網截圖與商店宣傳素材 | 21 | 14 JPG、7 PNG | 截圖與排版歸 Bruce Yang；圖中第三方商標仍歸各權利人 |
 | Google 服務官方圖示 | 41 | 2 SVG、24 PNG、15 WebP | 著作權與商標權屬 Google LLC（不適用 ISC 授權） |
 | 預設捷徑與常用網站 Favicon | 78 | 34 PNG、43 ICO、1 WebP | 著作權與商標權屬各網站權利人（不適用 ISC 授權） |
-| **合計** | **148** | **7 SVG、71 PNG、44 ICO、16 WebP、10 JPG** | 另含 12 處程式碼內嵌介面 SVG（ISC License） |
+| **合計** | **156** | **7 SVG、71 PNG、44 ICO、18 WebP、16 JPG** | 另含 12 處程式碼內嵌介面 SVG（ISC License） |
 
 ## 2. 專案原創品牌圖示與自製 SVG
 
@@ -30,9 +30,9 @@
 
 ## 3. 專案背景、裝飾圖像與介面內嵌 SVG
 
-四個向量 `.svg` 檔與 12 處內嵌 SVG 皆由本專案撰寫，依 [LICENSE.md](LICENSE.md) 授權；四個點陣 `.png` 主題背景圖隨擴充功能離線提供，權利歸專案與原創作者所有，未經授權請勿另作商業再散布。
+四個向量 `.svg` 檔與 12 處內嵌 SVG 皆由本專案撰寫，依 [LICENSE.md](LICENSE.md) 授權；四個點陣 `.png` 主題背景圖、兩個 `.jpg` 亞麻底紋與兩個 `.webp` 書法標語圖隨擴充功能離線提供，權利歸專案與原創作者所有，未經授權請勿另作商業再散布。
 
-### 3.1 背景與裝飾圖檔（8 個檔案）
+### 3.1 背景與裝飾圖檔（12 個檔案）
 
 | 項目 | 檔案 | 格式 | 權利／來源 |
 | --- | --- | --- | --- |
@@ -44,6 +44,10 @@
 | 留白日常（暗色月夜山景背景） | `public/art/classic-dark.png` | PNG | 專案隨附主題背景圖 |
 | 歲月紙曆（亮色晨光花卉背景） | `public/art/traditional-light.png` | PNG | 專案隨附主題背景圖 |
 | 歲月紙曆（暗色暖燈花卉背景） | `public/art/traditional-dark.png` | PNG | 專案隨附主題背景圖 |
+| 素箋閒日（亮色米白亞麻無縫平鋪細紋） | `public/art/linen-light-tile.jpg` | JPG | 專案隨附主題背景圖（萃取細紋、無縫處理） |
+| 素箋閒日（暗色炭灰亞麻無縫平鋪細紋） | `public/art/linen-dark-tile.jpg` | JPG | 專案隨附主題背景圖（萃取細紋、無縫處理） |
+| 素箋閒日（亮色書法直書標語與印章） | `public/art/linen-tagline-light.webp` | WebP | 以 Google Gemini 生成，專案隨附 |
+| 素箋閒日（暗色書法直書標語與印章） | `public/art/linen-tagline-dark.webp` | WebP | 以 Google Gemini 生成，專案依亮色版改色 |
 
 ### 3.2 介面內嵌 SVG（12 處，非獨立檔案）
 
@@ -55,34 +59,38 @@
 
 ## 4. 官網實機截圖與 Chrome 商店素材
 
-以下 17 個檔案由本專案實際畫面擷取，或透過 `scripts/capture-store-assets.mjs` 搭配本專案背景與品牌圖示自動產生；截圖與排版之著作權屬 Bruce Yang，惟畫面中出現之第三方網站名稱、標誌與 Favicon 權利仍分屬各該權利人。
+這 21 個檔案包含實機截圖及以 `scripts/capture-store-assets.mjs` 搭配專案背景與品牌圖示製作的商店宣傳圖。截圖與排版之著作權屬 Bruce Yang。畫面中出現之第三方網站名稱、標誌與 Favicon 權利仍分屬各該權利人。
 
-### 4.1 官網五種樣式亮／暗截圖（10 個檔案）
+### 4.1 官網七種樣式亮／暗截圖（14 個檔案）
 
 | 項目 | 檔案 | 格式 | 權利／來源 |
 | --- | --- | --- | --- |
-| 留白日常（亮色截圖） | `docs/site/images/classic-light.jpg` | JPG | 實機截圖 · Bruce Yang |
+| 留白日常（亮色截圖／社群預覽圖） | `docs/site/images/classic-light.jpg` | JPG | 實機截圖 · Bruce Yang |
 | 留白日常（暗色截圖） | `docs/site/images/classic-dark.jpg` | JPG | 實機截圖 · Bruce Yang |
-| 日常方格（亮色截圖／社群預覽圖） | `docs/site/images/modern-light.jpg` | JPG | 實機截圖 · Bruce Yang |
+| 日常方格（亮色截圖） | `docs/site/images/modern-light.jpg` | JPG | 實機截圖 · Bruce Yang |
 | 日常方格（暗色截圖） | `docs/site/images/modern-dark.jpg` | JPG | 實機截圖 · Bruce Yang |
 | 歲月紙曆（亮色截圖） | `docs/site/images/traditional-light.jpg` | JPG | 實機截圖 · Bruce Yang |
 | 歲月紙曆（暗色截圖） | `docs/site/images/traditional-dark.jpg` | JPG | 實機截圖 · Bruce Yang |
 | 月序手帖（亮色截圖） | `docs/site/images/workspace-light.jpg` | JPG | 實機截圖 · Bruce Yang |
 | 月序手帖（暗色截圖） | `docs/site/images/workspace-dark.jpg` | JPG | 實機截圖 · Bruce Yang |
+| 澄窗月曆（亮色截圖） | `docs/site/images/frosted-light.jpg` | JPG | 實機截圖 · Bruce Yang |
+| 澄窗月曆（暗色截圖） | `docs/site/images/frosted-dark.jpg` | JPG | 實機截圖 · Bruce Yang |
 | 時光讀本（亮色截圖） | `docs/site/images/reading-light.jpg` | JPG | 實機截圖 · Bruce Yang |
 | 時光讀本（暗色截圖） | `docs/site/images/reading-dark.jpg` | JPG | 實機截圖 · Bruce Yang |
+| 素箋閒日（亮色截圖） | `docs/site/images/linen-light.jpg` | JPG | 實機截圖 · Bruce Yang |
+| 素箋閒日（暗色截圖） | `docs/site/images/linen-dark.jpg` | JPG | 實機截圖 · Bruce Yang |
 
 ### 4.2 Chrome 線上應用程式商店素材（7 個檔案）
 
 | 項目 | 檔案 | 格式 | 權利／來源 |
 | --- | --- | --- | --- |
-| 商店截圖 01：留白日常（暗色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-01-classic-dark-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
-| 商店截圖 02：日常方格（亮色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-02-modern-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
-| 商店截圖 03：歲月紙曆（亮色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-03-traditional-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
-| 商店截圖 04：月序手帖（亮色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-04-workspace-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
-| 商店截圖 05：時光讀本（亮色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/screenshot-05-reading-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
-| 商店小型宣傳圖塊（440×280） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/promo-small-440x280.png` | PNG | 商店宣傳圖 · Bruce Yang |
-| 商店跑馬燈宣傳圖塊（1400×560） | `browser-extension/store-assets/chrome-web-store/zh_TW/v1.1.0/promo-marquee-1400x560.png` | PNG | 商店宣傳圖 · Bruce Yang |
+| 商店截圖 01：澄窗月曆（暗色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/screenshot-01-frosted-dark-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
+| 商店截圖 02：留白日常（暗色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/screenshot-02-classic-dark-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
+| 商店截圖 03：日常方格（亮色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/screenshot-03-modern-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
+| 商店截圖 04：歲月紙曆（亮色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/screenshot-04-traditional-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
+| 商店截圖 05：月序手帖（亮色 1280×800） | `browser-extension/store-assets/chrome-web-store/zh_TW/screenshot-05-workspace-light-1280x800.png` | PNG | 商店截圖 · Bruce Yang |
+| 商店小型宣傳圖塊（440×280） | `browser-extension/store-assets/chrome-web-store/zh_TW/promo-small-440x280.png` | PNG | 商店宣傳圖 · Bruce Yang |
+| 商店跑馬燈宣傳圖塊（1400×560） | `browser-extension/store-assets/chrome-web-store/zh_TW/promo-marquee-1400x560.png` | PNG | 商店宣傳圖 · Bruce Yang |
 
 ## 5. Google 服務官方圖示
 

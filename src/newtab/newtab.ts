@@ -14,7 +14,10 @@ import './traditionalLayout.css';
 import './googleApps.css';
 import './websiteCatalog.css';
 import './weather.css';
+import './weatherThemes.css';
+import './linen.css';
 import { initializeWeatherDisplay } from './weather';
+import { initializeClassicFloatingWidgets } from './classicFloat';
 import { initializeCalendarContextSync } from './calendarContext';
 import { getCalendarContext, usesTaiwanCalendar } from '../calendar/context';
 import { initializeWebsiteCatalog } from './websiteCatalog';
@@ -38,6 +41,7 @@ import { extensionStorage, readStorage, writeStorage } from '../shortcuts/storag
 
 const el = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 const weather = initializeWeatherDisplay();
+const classicFloat = initializeClassicFloatingWidgets();
 const node = <K extends keyof HTMLElementTagNameMap>(tag: K, className = '', text = '') => {
   const element = document.createElement(tag); element.className = className; element.textContent = text; return element;
 };
@@ -122,11 +126,13 @@ function applyPreferences() {
   concepts.setQuoteCategory(preferences.quoteCategory);
   concepts.setStyle(preferences.style);
   const isFrosted = preferences.style === 'frosted';
-  weather.setVisible(preferences.style === 'traditional' || isFrosted, isFrosted);
+  document.documentElement.dataset.showWeather = String(preferences.showWeather);
+  weather.setVisible(preferences.showWeather, preferences.showWeather && isFrosted);
   document.querySelector<HTMLElement>('.history-section')!.hidden = !preferences.showHistory;
   el('daily-quote').hidden = !preferences.showQuote;
   document.querySelector<HTMLElement>('.todo-note')!.hidden = !preferences.showTodos;
   document.documentElement.dataset.showSecondHand = String(preferences.showSecondHand);
+  classicFloat.sync();
 }
 media.addEventListener('change', applyPreferences);
 

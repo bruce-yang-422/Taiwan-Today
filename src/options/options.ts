@@ -53,6 +53,7 @@ const displayOptions = [
   ['show-history', 'showHistory'],
   ['show-quote', 'showQuote'],
   ['show-todos', 'showTodos'],
+  ['show-weather', 'showWeather'],
   ['show-second-hand', 'showSecondHand'],
   ['show-google-apps', 'showGoogleApps'],
 ] as const;
@@ -102,6 +103,7 @@ async function savePreferences(
     showHistory: el<HTMLInputElement>('show-history').checked,
     showQuote: el<HTMLInputElement>('show-quote').checked,
     showTodos: el<HTMLInputElement>('show-todos').checked,
+    showWeather: el<HTMLInputElement>('show-weather').checked,
     showSecondHand: el<HTMLInputElement>('show-second-hand').checked,
     showGoogleApps: el<HTMLInputElement>('show-google-apps').checked,
     textSize: el<HTMLSelectElement>('text-size').value as Preferences['textSize'],

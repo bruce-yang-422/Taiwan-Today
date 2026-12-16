@@ -240,7 +240,7 @@
   "聖經": "Bible",
   "影視佳句": "Film & TV",
   "顯示內容": "Visible content",
-  "六種樣式共用；關閉顯示不會刪除資料。": "Shared across all six styles. Hiding content does not delete data.",
+  "所有樣式共用；關閉顯示不會刪除資料。": "Shared across all styles. Hiding content does not delete data.",
   "指針時鐘秒針": "Clock second hand",
   "紀事來源與順序": "Event sources & order",
   "勾選要顯示的來源，以箭頭調整優先順序。前三則與展開列表皆依此排列，關閉不會刪除紀事。": "Select sources and use the arrows to set priority. This order applies to the first three events and the full list. Disabling a source does not delete events.",
@@ -486,6 +486,9 @@
   "今日與明日天氣": "Current and tomorrow's weather",
   "天氣地點": "Weather location",
   "更新天氣": "Refresh weather",
+  "拖曳以移動位置": "Drag to move",
+  "復原預設位置": "Reset default position",
+  "復原卡片原始位置": "Reset floating cards to default positions",
   "輸入國外 GPS 座標": "Enter overseas GPS coordinates",
   "緯度": "Latitude",
   "經度": "Longitude",
@@ -632,5 +635,8 @@
   "日曆使用情境格式錯誤。": "Invalid calendar context.",
   "天氣地點格式錯誤。": "Invalid weather location.",
   "自動更新設定格式錯誤。": "Invalid automatic update setting.",
-  "今日待辦格式錯誤。": "Invalid to-do data."
+  "今日待辦格式錯誤。": "Invalid to-do data.",
+  "素箋閒日": "Linen Days",
+  "卡片位置格式錯誤。": "Invalid card positions.",
+  "留白日常卡片位置": "Quiet Day card positions"
 }

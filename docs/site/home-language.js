@@ -33,7 +33,7 @@ if (translations) {
   document.querySelector('.screenshot-controls').setAttribute('aria-label', english ? 'Screenshot theme' : '画面テーマ');
   document.querySelector('#conversion-preview').setAttribute('aria-label', english ? 'Preview of the first five events' : '最初の5件のプレビュー');
   const names = translations['.style-grid h3'];
-  const layouts = ['classic', 'modern', 'traditional', 'workspace', 'reading'];
+  const layouts = ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading', 'linen'];
   for (const image of document.querySelectorAll('[data-screenshot]')) {
     image.dataset.styleName = names[layouts.indexOf(image.dataset.screenshot)];
     image.alt = english ? image.dataset.styleName + ' screenshot' : image.dataset.styleName + 'の画面';

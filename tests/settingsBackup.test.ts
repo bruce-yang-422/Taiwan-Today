@@ -22,6 +22,12 @@ describe('settings backup', () => {
     expect(restored.preferences).toMatchObject({ style: 'frosted', appearance: 'dark', weekStart: 1, showQuote: false });
   });
 
+  it('carries Quiet Day card positions and rejects malformed ones', () => {
+    const backup = createSettingsBackup({ classicWidgetPositions: { weather: { x: 120.4, y: -30 }, todos: { x: 0, y: 0 } } });
+    expect(backup.data.classicWidgetPositions).toEqual({ weather: { x: 120, y: -30 } });
+    expect(() => parseSettingsBackup({ app: 'taiwan-today', kind: 'settings', version: 1, data: { classicWidgetPositions: [] } })).toThrow('卡片位置格式錯誤。');
+  });
+
   it('includes personal content on request and skips values never stored', () => {
     const backup = createSettingsBackup({ todos: stored.todos }, { includePersonal: true });
     expect(backup.data).toEqual({ todos: stored.todos });

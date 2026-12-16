@@ -29,7 +29,7 @@ for (const locale of ['zh-TW', 'en', 'ja'] as const) {
       await options.waitForLoadState('domcontentloaded');
       await expect(options.locator('html')).toHaveAttribute('lang', copy.lang);
 
-      for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading']) {
+      for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading', 'linen']) {
         await options.getByRole('tab', { name: copy.tabs[0], exact: true }).click();
         await options.locator('#calendar-style').selectOption(style);
         await expect.poll(() => options.evaluate(() => JSON.parse(localStorage.getItem('preferences')!).style)).toBe(style);

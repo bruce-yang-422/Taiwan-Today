@@ -2,7 +2,7 @@ import { normalizeHistorySources, type HistorySourceSetting } from '../calendar/
 import { normalizeGoogleApps, type GoogleAppSetting } from './googleAppsConfig';
 
 export type Appearance = 'system' | 'light' | 'dark';
-export type CalendarStyle = 'classic' | 'modern' | 'traditional' | 'workspace' | 'frosted' | 'reading';
+export type CalendarStyle = 'classic' | 'modern' | 'traditional' | 'workspace' | 'frosted' | 'reading' | 'linen';
 export type TextSize = 'standard' | 'large';
 export type QuoteCategory = 'daily' | 'sheng-yen' | 'negative' | 'classics' | 'famous' | 'literature' | 'bible' | 'screen';
 
@@ -12,6 +12,7 @@ export interface Preferences {
   showHistory: boolean;
   showQuote: boolean;
   showTodos: boolean;
+  showWeather: boolean;
   showSecondHand: boolean;
   showGoogleApps: boolean;
   textSize: TextSize;
@@ -22,7 +23,7 @@ export interface Preferences {
 }
 
 const APPEARANCES: readonly Appearance[] = ['system', 'light', 'dark'];
-const STYLES: readonly CalendarStyle[] = ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading'];
+const STYLES: readonly CalendarStyle[] = ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading', 'linen'];
 const QUOTES: readonly QuoteCategory[] = ['daily', 'sheng-yen', 'negative', 'classics', 'famous', 'literature', 'bible', 'screen'];
 
 export function defaultPreferences(): Preferences {
@@ -32,6 +33,7 @@ export function defaultPreferences(): Preferences {
     showHistory: true,
     showQuote: true,
     showTodos: true,
+    showWeather: true,
     showSecondHand: true,
     showGoogleApps: true,
     textSize: 'standard',
@@ -50,6 +52,7 @@ export function parsePreferences(value: unknown): Preferences {
     showHistory: p?.showHistory !== false,
     showQuote: p?.showQuote !== false,
     showTodos: p?.showTodos !== false,
+    showWeather: p?.showWeather !== false,
     showSecondHand: p?.showSecondHand !== false,
     showGoogleApps: p?.showGoogleApps !== false,
     textSize: p?.textSize === 'large' ? 'large' : 'standard',

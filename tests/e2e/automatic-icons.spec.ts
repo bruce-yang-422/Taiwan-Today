@@ -116,7 +116,7 @@ test('extension uses Chrome favicons, preserves cached icons and blocks arbitrar
     await expect(black).toHaveClass(/icon-dark-artwork/);
     await expect(opaque).not.toHaveClass(/icon-(light|dark)-artwork/);
     for (const dark of [false, true]) {
-      for (const style of ['classic', 'modern', 'workspace', 'frosted', 'reading', 'traditional']) {
+      for (const style of ['classic', 'modern', 'workspace', 'frosted', 'reading', 'traditional', 'linen']) {
         await page.evaluate(({ appearance, style }) => chrome.storage.local.set({ preferences: { appearance, style } }), {
           appearance: dark ? 'dark' : 'light', style,
         });

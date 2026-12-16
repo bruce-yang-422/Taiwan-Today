@@ -10,6 +10,7 @@ const labels: Record<BackupKey, string> = {
   weatherLocation: '天氣地點',
   shortcuts: '捷徑',
   autoDataUpdate: '公共資料自動更新',
+  classicWidgetPositions: '留白日常卡片位置',
   todos: '今日待辦',
   personalHistory: '私人紀事',
 };

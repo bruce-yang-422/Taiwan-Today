@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { resolve, dirname, basename } from 'node:path';
 import manifest from '../../manifest.json' with { type: 'json' };
 
-for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading']) {
+for (const style of ['classic', 'modern', 'traditional', 'workspace', 'frosted', 'reading', 'linen']) {
   test(`${style} routes text and history searches through Chrome Search API`, async ({ page }) => {
     await page.clock.install({ time: new Date('2026-09-21T12:00:00+08:00') });
     await page.addInitScript(targetStyle => { localStorage.setItem('preferences', JSON.stringify({ style: targetStyle })); }, style);

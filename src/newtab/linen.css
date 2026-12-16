@@ -1,0 +1,250 @@
+/* 素箋閒日 (linen) — wabi-sabi stillness: linen and sandstone paper, generous
+   negative space, vertical lunar and solar-term accents, and the tagline
+   「把今天，留一點給自己。」 set as a brushed vertical column with a seal. */
+
+:root[data-style=linen] {
+  --ink:#3a3530; --accent:#4f473f; --muted:#514a42; --line:#d2c9b8; --soft:#e3dccf;
+  --paper:#f6f2ea; --vermilion:#8c3d2f; --linen-base:#ebe6da; --linen-glow:#f4f0e6;
+  --linen-texture:url('/art/linen-light-tile.jpg'); --linen-blend:multiply; --linen-tagline:url('/art/linen-tagline-light.webp');
+  background:var(--linen-base); color:var(--ink); font-family:var(--serif);
+}
+:root.dark[data-style=linen] {
+  --ink:#e7e0d3; --accent:#d8cebd; --muted:#bdb3a3; --line:#4e4841; --soft:#37332d;
+  --paper:#2f2c28; --vermilion:#f0b6a0; --linen-base:#2a2825; --linen-glow:#34312d;
+  --linen-texture:url('/art/linen-dark-tile.jpg'); --linen-blend:screen; --linen-tagline:url('/art/linen-tagline-dark.webp');
+}
+
+/* Woven linen: a seamless fine-weave tile blended over a soft base colour.
+   The tile carries only the threads (no light or colour), so it stays crisp at
+   any resolution while the base colour sets the ivory or charcoal tone. */
+[data-style=linen] body {
+  min-height:100vh;
+  background-color:var(--linen-base);
+  background-image:var(--linen-texture),radial-gradient(ellipse 80% 70% at 50% 35%,var(--linen-glow),var(--linen-base));
+  background-size:768px 768px,100% 100%;
+  background-repeat:repeat,no-repeat;
+  background-attachment:fixed,fixed;
+  background-blend-mode:var(--linen-blend),normal;
+}
+
+[data-style=linen] .brand { font-size:15px; font-weight:400; letter-spacing:.3em; color:var(--muted); }
+[data-style=linen] .quiet-button,
+[data-style=linen] .google-apps-toggle { background:transparent; color:var(--muted); }
+
+/* --- Main column: one quiet sheet with wide margins ---------------------- */
+[data-style=linen] main { max-width:680px; padding-top:3vh; }
+[data-style=linen] .calendar-clock-group .eyebrow { font-size:11px; letter-spacing:.5em; padding-left:.5em; color:var(--muted); margin-bottom:6px; }
+
+[data-style=linen] main .calendar-clock-group { display:flex; flex-direction:column; align-items:stretch; width:100%; padding-top:0; }
+[data-style=linen] .calendar-clock-group > .eyebrow { order:0; }
+[data-style=linen] .calendar-clock-group .calendar { order:1; width:auto; }
+[data-style=linen] .calendar-clock-group .clock-container { order:2; }
+[data-style=linen] .calendar-clock-group .calendar {
+  display:grid; grid-template-columns:1fr auto 1fr; column-gap:clamp(20px,3vw,40px);
+  align-items:center; padding-top:8px;
+}
+[data-style=linen] .calendar > * { grid-column:1 / -1; }
+[data-style=linen] .calendar h1 { grid-column:2; grid-row:1; margin:0; }
+[data-style=linen] .month { font-size:15px; letter-spacing:.6em; padding-left:.6em; color:var(--muted); font-weight:400; }
+[data-style=linen] .day {
+  font-family:var(--serif); font-weight:300; color:var(--ink);
+  font-size:clamp(132px,22vh,212px); line-height:1; letter-spacing:-.02em; padding:12px .02em 6px 0;
+}
+[data-style=linen] .weekday { font-size:14px; letter-spacing:.7em; padding-left:.7em; color:var(--muted); margin-top:14px; }
+
+/* Vertical accents: the lunar date sits to the right of the day, like a
+   column of brush script beside a hanging scroll. */
+[data-style=linen] .calendar .lunar {
+  grid-column:3; grid-row:1; justify-self:start; align-self:center; margin:0;
+  writing-mode:vertical-rl; text-orientation:upright; font-size:15px; letter-spacing:.32em; line-height:1.8; white-space:nowrap;
+  color:var(--accent); padding:16px 0 16px 20px; border-left:1px solid var(--line);
+}
+[data-style=linen] #festivals { margin-top:16px; }
+[data-style=linen] .badge { background:transparent; color:var(--vermilion); border:1px solid color-mix(in srgb,var(--vermilion) 45%,transparent); border-radius:2px; letter-spacing:.15em; }
+
+/* Solar term: a single vertical phrase on the left, mirroring the lunar column. */
+[data-style=linen] .calendar .season {
+  grid-column:1; grid-row:1; justify-self:end; align-self:center; width:auto; margin:0;
+  writing-mode:vertical-rl; text-orientation:upright; color:var(--muted); font-size:13px; letter-spacing:.36em; line-height:1.9;
+  padding:16px 20px 16px 0; border-right:1px solid var(--line); white-space:nowrap;
+}
+[data-style=linen] .season > div { display:block; }
+[data-style=linen] .season #term-current { color:var(--accent); font-size:15px; letter-spacing:.4em; }
+[data-style=linen] .season progress,
+[data-style=linen] .season #term-next { display:none; }
+[data-style=linen] .season p { margin:0; font-size:12px; color:var(--muted); }
+
+/* Latin scripts read better upright: fall back to horizontal accents. */
+:root[data-style=linen]:lang(en) .calendar :is(.lunar,.season) {
+  grid-column:1 / -1; grid-row:auto; justify-self:center; writing-mode:horizontal-tb;
+  border:0; padding:0; letter-spacing:.12em; max-height:none;
+}
+:root[data-style=linen]:lang(en) .calendar .lunar { margin:18px 0 4px; }
+:root[data-style=linen]:lang(en) .calendar .season { margin:6px auto 0; }
+:root[data-style=linen]:lang(en) .season > div { justify-content:center; }
+
+/* Ensō clock: one thin brushed circle, no numerals. */
+[data-style=linen] .calendar-clock-group .clock-container {
+  display:flex; align-items:center; justify-content:center; gap:14px; width:auto; margin:22px auto 0;
+  background:transparent; border:0; box-shadow:none;
+}
+[data-style=linen] .calendar-clock-group .analog-clock { width:46px; height:46px; flex:none; }
+[data-style=linen] .calendar-clock-group .clock-face { fill:transparent; stroke:var(--accent); stroke-width:1.2; stroke-dasharray:330 34; stroke-linecap:round; opacity:.7; }
+[data-style=linen] .calendar-clock-group .clock-numbers,
+[data-style=linen] .calendar-clock-group #clock-ticks { display:none; }
+[data-style=linen] .calendar-clock-group :is(.clock-hour,.clock-minute) { stroke:var(--ink); }
+[data-style=linen] .calendar-clock-group .clock-second { stroke:var(--vermilion); }
+[data-style=linen] .calendar-clock-group .digital-clock { margin:0; font-family:var(--serif); font-size:14px; letter-spacing:.3em; color:var(--muted); }
+[data-style=linen] .calendar-clock-group .clock-caption { display:none; }
+
+/* --- Weather: a single ruled line of text, no card ---------------------- */
+[data-style=linen] #paper-weather[hidden],
+[data-style=linen] #paper-weather [hidden] { display:none!important; }
+[data-style=linen] main > #paper-weather {
+  display:grid; grid-template-columns:auto auto; justify-content:center; align-items:center; gap:6px 40px;
+  margin:34px auto 0; padding:14px 4px; max-width:560px; color:var(--ink);
+  border-block:1px solid var(--line); background:transparent; text-align:left;
+}
+[data-style=linen] #paper-weather .weather-heading { display:flex; align-items:center; gap:8px; margin:0; padding:0; border:0; }
+[data-style=linen] #paper-weather .weather-heading strong { font-size:14px; font-weight:500; letter-spacing:.2em; color:var(--accent); writing-mode:horizontal-tb; }
+[data-style=linen] #paper-weather .weather-heading button {
+  display:inline-grid; place-items:center; width:24px; height:24px; padding:0; border:0; border-radius:50%;
+  background:transparent; color:var(--muted); font-size:14px; opacity:.55; transition:opacity .2s;
+}
+[data-style=linen] #paper-weather:is(:hover,:focus-within) .weather-heading button { opacity:1; }
+[data-style=linen] #paper-weather .weather-days { display:flex; justify-content:center; gap:28px; margin:0; }
+[data-style=linen] #paper-weather .weather-days article { display:grid; grid-template-columns:auto auto; align-items:center; gap:0 10px; padding:0; border:0; background:transparent; text-align:left; }
+[data-style=linen] #paper-weather .weather-days article + article { padding-left:28px; border-left:1px solid var(--line); }
+[data-style=linen] #paper-weather .weather-days h2 { grid-column:1 / -1; margin:0 0 2px; font-size:11px; font-weight:400; letter-spacing:.3em; color:var(--muted); }
+[data-style=linen] #paper-weather .weather-value { display:flex; align-items:center; gap:6px; }
+[data-style=linen] #paper-weather .weather-icon { width:24px; height:24px; filter:grayscale(.55) sepia(.25); opacity:.9; }
+[data-style=linen] #paper-weather .weather-value strong { font-family:var(--serif); font-size:20px; font-weight:400; color:var(--ink); }
+[data-style=linen] #paper-weather .weather-tomorrow .weather-value strong { font-size:16px; }
+[data-style=linen] #paper-weather .weather-days p { margin:0; font-size:12px; color:var(--muted); letter-spacing:.08em; }
+[data-style=linen] #paper-weather #weather-rain { grid-column:1 / -1; color:var(--accent); }
+@media(min-width:700px) {
+  [data-style=linen] #paper-weather :is(.weather-heading strong,.weather-days p) { white-space:nowrap; }
+}
+[data-style=linen] #paper-weather .weather-temperature-trend { display:none; }
+[data-style=linen] #paper-weather :is(.weather-status,.weather-source,.weather-coordinate) {
+  margin:0; font-size:10px; letter-spacing:.06em; color:var(--muted); text-align:right;
+}
+[data-style=linen] #paper-weather :is(.weather-status,.weather-source) { grid-column:1 / -1; text-align:center; }
+[data-style=linen] #paper-weather .weather-status:empty { display:none; }
+[data-style=linen] #paper-weather .weather-coordinate { grid-column:1 / -1; text-align:left; }
+[data-style=linen] #paper-weather .weather-source a { text-decoration:underline; text-underline-offset:3px; }
+
+/* --- Search, shortcuts, quote and history: hushed, ruled, unboxed -------- */
+[data-style=linen] .search {
+  margin-top:44px; background:transparent; border:0; border-bottom:1px solid var(--line);
+  border-radius:0; box-shadow:none; padding:12px 4px;
+}
+[data-style=linen] .search:focus-within { border-bottom-color:var(--accent); }
+[data-style=linen] .search input { font-family:var(--serif); font-size:15px; letter-spacing:.08em; }
+[data-style=linen] .shortcuts-section { margin:30px 0 40px; }
+[data-style=linen] .shortcut-icon { background:color-mix(in srgb,var(--paper) 38%,transparent); border:0; border-radius:50%; box-shadow:none; color:var(--accent); }
+[data-style=linen] .shortcut-icon img { filter:saturate(.55); transition:filter .25s; }
+[data-style=linen] .shortcut-link:is(:hover,:focus-visible) .shortcut-icon img { filter:none; }
+[data-style=linen] .shortcut-add .shortcut-icon { background:transparent; border:1px dashed var(--line); }
+[data-style=linen] .shortcut-name { letter-spacing:.06em; }
+
+[data-style=linen] main > .daily-quote { background:transparent; border:0; border-radius:0; padding:0; margin:12px auto 48px; max-width:520px; }
+[data-style=linen] main > .daily-quote h2 { font-size:11px; font-weight:400; letter-spacing:.5em; color:var(--muted); }
+[data-style=linen] main > .daily-quote h2::after { content:''; display:block; width:28px; height:1px; margin:14px auto 0; background:var(--vermilion); opacity:.7; }
+[data-style=linen] main > .daily-quote blockquote { font-size:20px; line-height:2; letter-spacing:.1em; color:var(--ink); margin:16px 0 8px; }
+[data-style=linen] main > .daily-quote p { font-size:12px; letter-spacing:.2em; color:var(--muted); }
+
+[data-style=linen] .history-section { background:transparent; }
+[data-style=linen] .section-heading h2 { color:var(--muted); letter-spacing:.5em; font-weight:400; }
+[data-style=linen] .history-card { background:transparent; border:0; box-shadow:none; padding-inline:8px; }
+[data-style=linen] #history { gap:20px 40px; }
+[data-style=linen] .history-card h3 { font-weight:500; letter-spacing:.1em; color:var(--ink); }
+[data-style=linen] .history-year { color:var(--vermilion); letter-spacing:.25em; }
+
+/* --- To-do: an unbleached paper slip beneath the clock ------------------ */
+[data-style=linen] .calendar-clock-group .todo-note {
+  position:static; order:3; width:min(300px,100%); max-height:none; margin:22px auto 0; text-align:left;
+  background:color-mix(in srgb,var(--paper) 30%,transparent); color:var(--ink);
+  border:0; border-block:1px solid var(--line); border-radius:0; box-shadow:none;
+}
+[data-style=linen] .todo-note summary { font-family:var(--serif); letter-spacing:.25em; font-size:14px; padding:16px 12px; }
+[data-style=linen] .todo-note .todo-body { padding-inline:12px; }
+
+/* --- Tagline: brushed vertical column with a seal ------------------------ */
+[data-style=linen] footer { padding:56px 20px 36px; }
+[data-style=linen] footer p {
+  font-family:var(--serif); font-size:clamp(20px,2.4vw,26px); letter-spacing:.32em; padding-left:.32em; color:var(--accent);
+}
+[data-style=linen] footer p::after {
+  content:'閒'; display:inline-grid; place-items:center; width:1.15em; height:1.15em; margin-left:.5em;
+  font-size:.7em; letter-spacing:0; line-height:1; color:var(--vermilion); border:1.5px solid currentColor;
+  border-radius:3px; transform:rotate(-4deg); vertical-align:middle; opacity:.85;
+}
+[data-style=linen] footer span { letter-spacing:.4em; }
+
+@media(min-width:1100px) {
+  /* Two quiet columns: the day on the left, the day's tools on the right. */
+  [data-style=linen] main {
+    display:grid; grid-template-columns:minmax(300px,.7fr) minmax(0,1fr); column-gap:clamp(40px,5vw,96px);
+    align-items:start; max-width:min(1100px,calc(100vw - 2 * (clamp(32px,6vw,120px) + 150px))); padding-top:1vh;
+  }
+  [data-style=linen] main > * { grid-column:2; min-width:0; }
+  [data-style=linen] main > .calendar-clock-group { grid-column:1; grid-row:1 / span 8; position:sticky; top:16px; }
+  [data-style=linen] main > #paper-weather { grid-template-columns:1fr; justify-items:stretch; margin:8px 0 0; max-width:none; padding:12px 4px; }
+  [data-style=linen] #paper-weather .weather-heading { justify-content:center; }
+  [data-style=linen] #paper-weather .weather-days { justify-content:center; }
+  [data-style=linen] main > .history-section { width:auto; left:auto; transform:none; }
+  [data-style=linen] #shortcuts { gap:16px 4px; }
+  [data-style=linen] .search { margin-top:24px; }
+  [data-style=linen] .shortcuts-section { margin:18px 0 24px; }
+  [data-style=linen] main > .daily-quote { margin:0 auto 24px; }
+  [data-style=linen] main > .daily-quote blockquote { font-size:18px; line-height:1.85; margin:12px 0 6px; }
+  [data-style=linen] .history-card { padding-top:20px; }
+  [data-style=linen] .calendar-clock-group .clock-container { margin-top:18px; }
+  [data-style=linen] .calendar-clock-group .todo-note { margin-top:18px; }
+
+  /* The tagline becomes a hanging scroll in the left margin. */
+  [data-style=linen] footer {
+    position:fixed; left:max(clamp(32px,6vw,120px),calc(50vw - 550px - 300px)); top:50%; transform:translateY(-50%);
+    padding:0; display:flex; flex-direction:row-reverse; align-items:flex-start; gap:18px; z-index:1; pointer-events:none;
+  }
+  [data-style=linen] footer > * { pointer-events:auto; }
+  [data-style=linen] footer p {
+    writing-mode:vertical-rl; text-orientation:upright; margin:0; padding:0;
+    font-size:clamp(24px,3.2vh,32px); letter-spacing:.42em; line-height:1.5;
+  }
+  [data-style=linen] footer p::after { margin:.5em 0 0; transform:rotate(-4deg); font-size:.62em; }
+  [data-style=linen] footer span { writing-mode:vertical-rl; margin:0; font-size:10px; letter-spacing:.4em; line-height:1.6; }
+  :root[data-style=linen]:lang(en) footer p { text-orientation:mixed; font-size:20px; letter-spacing:.24em; line-height:1.4; }
+  [data-style=linen] main { padding-bottom:40px; }
+
+  /* Traditional Chinese: the brush-written tagline scroll, with its own seal. */
+  :root[data-style=linen]:lang(zh) footer::before {
+    content:''; display:block; flex:none; height:min(72vh,760px); aspect-ratio:318 / 1400;
+    background:var(--linen-tagline) center / contain no-repeat;
+  }
+  :root[data-style=linen]:lang(zh) footer > * {
+    position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0;
+  }
+}
+
+@media(max-width:600px) {
+  [data-style=linen] .calendar-clock-group .calendar { column-gap:14px; }
+  [data-style=linen] .day { font-size:clamp(104px,30vw,140px); }
+  [data-style=linen] .calendar :is(.lunar,.season) { font-size:13px; letter-spacing:.26em; line-height:1.7; }
+  [data-style=linen] .calendar .lunar { padding-left:10px; }
+  [data-style=linen] .calendar .season { padding-right:10px; }
+  [data-style=linen] main > #paper-weather { grid-template-columns:1fr; justify-items:center; }
+  [data-style=linen] #paper-weather .weather-days { gap:18px; }
+  [data-style=linen] #paper-weather .weather-days article + article { padding-left:18px; }
+}
+
+/* Short desktop windows: tighten the left column so the to-do stays in view. */
+@media(min-width:1100px) and (max-height:760px) {
+  [data-style=linen] .day { font-size:clamp(104px,20vh,150px); padding-top:6px; }
+  [data-style=linen] .weekday { margin-top:8px; }
+  [data-style=linen] .calendar-clock-group .clock-container { margin-top:10px; }
+  [data-style=linen] .calendar-clock-group .analog-clock { width:40px; height:40px; }
+  [data-style=linen] .calendar-clock-group .todo-note { margin-top:10px; }
+  [data-style=linen] .calendar-clock-group .todo-note summary { padding-block:12px; }
+}

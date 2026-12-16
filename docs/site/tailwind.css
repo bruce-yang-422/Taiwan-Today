@@ -22,11 +22,10 @@
 
 [data-screenshot-link]{position:relative;aspect-ratio:var(--crop-width)/var(--crop-height);}
 [data-screenshot-link] img{position:absolute;width:calc(1280 / var(--crop-width) * 100%);max-width:none;height:auto;left:calc(var(--crop-x) / var(--crop-width) * -100%);top:calc(var(--crop-y) / var(--crop-height) * -100%);}
-[data-screenshot-link="classic"]{--crop-x:254;--crop-y:4;--crop-width:834;--crop-height:482;}
-[data-screenshot-link="modern"]{--crop-x:220;--crop-y:5;--crop-width:830;--crop-height:598;}
-[data-screenshot-link="traditional"]{--crop-x:190;--crop-y:5;--crop-width:890;--crop-height:598;}
-[data-screenshot-link="workspace"]{--crop-x:234;--crop-y:5;--crop-width:812;--crop-height:444;}
-[data-screenshot-link="reading"]{--crop-x:234;--crop-y:5;--crop-width:812;--crop-height:594;}
+/* Same crop size for every layout so the gallery cards line up; only the horizontal offset centres each layout. */
+[data-screenshot-link]{--crop-x:195;--crop-y:5;--crop-width:890;--crop-height:598;}
+[data-screenshot-link="modern"],[data-screenshot-link="traditional"]{--crop-x:190;}
+[data-screenshot-link="linen"]{--crop-x:185;}
 
 .privacy-summary{@apply mb-12 flex flex-wrap items-center justify-between gap-6 rounded-2xl border border-solid border-line bg-paper p-7;}
 .privacy-summary div{max-width:700px}.privacy-summary h2{font-size:18px;font-weight:600;margin:8px 0}.privacy-summary p:not(.eyebrow){font-size:14px;color:var(--muted)}
